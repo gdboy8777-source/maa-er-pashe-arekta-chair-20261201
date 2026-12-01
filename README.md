@@ -8,3 +8,6 @@ Audio-first original 2D Remotion production at 1920×1080, 24 fps. This reposito
 - `research/preliminary_sources.md`: incomplete starting-point source log.
 
 Actual shot timing must be measured from the narration. All visual designs and scenes require the approval gates specified by the included skill. Final artwork is original and code-authored. Full production and a render workflow will be added only after the required approvals.
+
+## Remote audio analysis draft
+`Bengali audio analysis draft` is a manually dispatched GitHub Actions CPU job. It generates an **unverified** Bengali automatic transcript with word timestamps; it is not forced alignment, and no timing should be locked without listening and checking against the supplied script. The job downloads a public speech model and Python dependencies on the runner. Results are a temporary workflow artifact; if retained for production they must be backed up and verified separately.

@@ -25,4 +25,4 @@ Status: INTAKE ONLY. No animation, design approvals, shot timing alignment or fi
 2. Build audio/shot timing map, with limitations of alignment method documented.
 3. Expand Bengali/English per-subject photographic research; inspect photographs and document sources before preparing design sheets.
 4. Present character, environment and scene packs for approval before full production.
-5. Remote GitHub production requires a secure credential mechanism; do not store token in project, logs, command arguments, or source.
+5. Remote GitHub production is configured; do not store token in project, logs, command arguments, or source.
