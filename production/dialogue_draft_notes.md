@@ -1,0 +1,5 @@
+# Script-only dialogue attribution draft
+
+`dialogue_script_draft.json` indexes 52 probable direct-speech spans across the supplied script's 78 paragraphs; it is a first-pass review aid, not proof of the recorded words. No audio times or frames have been assigned. Paragraphs can include preceding narration; the recorded `startCharacter` is the exact proposed dialogue start within that paragraph, and `endCharacterExclusive` is its end. Rebuild with `python scripts/build_dialogue_draft.py`. The script raises an error if the text marker is missing or ambiguous.
+
+Policy selected by the user: a character may lip-sync their dialogue even when one narrator reads it; pure narration is not lip-synced. Explicit nested speech needs directorial/listening review—especially Amena's recollection of Anwar (paragraph 66) and her report of Karim's complaint (58). The hypothetical question in paragraph 26 is part of Amena's speech, not automatically another character. This is not a final speaking ledger, phoneme sheet, dialogue sync, or animation.
