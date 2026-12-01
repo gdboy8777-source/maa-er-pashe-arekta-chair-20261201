@@ -1,0 +1,3 @@
+# Environment work in progress
+
+`village_house_early.svg` is an original code-authored *rough wide layout study*, not an approved or final background. It explores a shaded veranda, plausible domestic placement and foreground/midground/background layers. The final location must still be researched against a broader set of actual Bangladeshi documentary photographs, refined for believable construction, shot geography, specific material texture, lighting, staging, and accessibility. All other locations and medium compositions remain outstanding. No environment approval has been obtained. Regenerate with `python scripts/environment_preview.py`.
