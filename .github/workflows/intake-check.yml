@@ -19,3 +19,13 @@ jobs:
           assert all(x['audioStartSec'] is None for x in shots)
           print('84 storyboard panels indexed; no alignment claimed')
           PY
+      - name: Verify reproducible storyboard extraction
+        run: |
+          python scripts/extract_storyboard.py
+          git diff --exit-code production/storyboard_panels.json
+      - name: Verify source integrity
+        run: |
+          echo 'a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce  inputs/narration.wav' | sha256sum --check
+      - name: Document output
+        run: |
+          echo 'Only intake checks performed; no motion or timing QA.'

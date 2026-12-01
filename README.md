@@ -5,6 +5,7 @@ Audio-first original 2D Remotion production at 1920×1080, 24 fps. This reposito
 - `inputs/`: original narration, script and user-supplied creative specifications.
 - `production/intake.md`: verified audio metadata, continuity notes and production status.
 - `production/shot_inventory.json`: inventory of all storyboard panels, not an audio timing map.
+- `production/storyboard_panels.json`: 84 ordered panel bodies preserved from the source; timestamps deliberately empty. Regenerate with `python scripts/extract_storyboard.py`.
 - `research/preliminary_sources.md`: incomplete starting-point source log.
 
 Actual shot timing must be measured from the narration. All visual designs and scenes require the approval gates specified by the included skill. Final artwork is original and code-authored. Full production and a render workflow will be added only after the required approvals.

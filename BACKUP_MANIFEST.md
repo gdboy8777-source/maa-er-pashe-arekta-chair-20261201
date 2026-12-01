@@ -1,13 +1,11 @@
-# Backup manifest — intake
+# Backup manifest
 
-This manifest records expected repository content; remote backup is not verified until the pushed commit is checked on GitHub.
-
-| Input | Planned storage | Status |
+| Item | Storage | Verification |
 |---|---|---|
-| Narration WAV | Git history | Pending remote verification |
-| Original script | Git history | Pending remote verification |
-| Storyboard, style bible, skill | Git history | Pending remote verification |
-| Shot inventory and intake notes | Git history | Pending remote verification |
-| Design approvals, Remotion source, full render | Not produced yet | Not applicable |
-| Remote audio analysis workflow and script | Git history | Pending remote verification |
-| ASR draft | Actions artifact, 30-day retention | Not generated yet; not a durable backup |
+| Original narration WAV | Git history | GitHub contents metadata reported 45,495,884 bytes; local SHA-256 a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce; remote CI source-checksum test is pending in the next push |
+| Script, storyboard, style bible, skill | Git history | Present in verified initial commit; no claims about audio-to-script agreement yet |
+| Shot inventory and production intake | Git history | Present in verified initial commit |
+| Research, audio-debug notes, remote audio-analysis workflow | Git history | Present in verified commit 5ea71699588f78049411750753e669b7df129fd4 |
+| Extracted source panel bodies and extraction script | Git history | Pending verification of next push |
+| Automatic transcript | Actions artifact, 30-day retention | First attempt failed; repaired job running. Not a durable backup, not yet created or reviewed |
+| Approved artwork, Remotion production, final MP4 | Not yet produced | Not applicable |
