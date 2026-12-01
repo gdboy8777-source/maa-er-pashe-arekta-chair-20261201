@@ -10,3 +10,10 @@
 
 ## Chunked re-analysis plan
 A separate remote workflow splits the source into eight nominal two-minute regions with up to 12 seconds overlap on each boundary and generates independent draft transcriptions. Reported times are shifted back to original-audio seconds. Overlap is intentionally retained, not concatenated or silently deduplicated. Compare neighboring chunks and the full-run draft against actual listening; do not treat their agreement as proof of correctness. Chunks are provisional and workflow artifacts expire unless separately backed up.
+
+## First overlapping-chunk audit, run 46763553526
+All eight remote jobs completed and artifacts were retrieved. Chunk 00 reproduces the opening words at 0.00–3.20 seconds, unlike the full-run false 25.98–29.18 placement. Independent ASR comparisons are useful evidence but no timestamps are listening-verified.
+
+Important further failures: chunks 03, 04 and 07 contain only 7, 8 and 8 ASR segments across windows of roughly two minutes. Several individual segments span 25–31 seconds yet have only a short piece of text; some end in Unicode replacement characters. For example, chunk 07 assigns one short spoken phrase to 828.0–859.46 seconds before jumping to the next textual phrase. Chunk 01 has an ASR gap from 224.0–236.24 seconds, partially covered by the adjacent chunk. These anomalies are potential omitted/misaligned speech, not confirmed silence. None of the chunk output can be used directly as a final timing map.
+
+Next comparison: break the audio into independently decoded 20-second core regions with up to 3 seconds of overlap on either side, keeping the model loaded within each remote worker. These smaller unmerged hypotheses may reduce long-span omission; they still require comparison to the audio and are not guaranteed accurate.
