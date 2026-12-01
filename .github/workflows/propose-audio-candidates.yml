@@ -11,7 +11,7 @@ on:
         type: string
 permissions:
   actions: read
-  contents: read
+  contents: write
 jobs:
   candidates:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
@@ -34,3 +34,16 @@ jobs:
           path: audio-analysis/script-match-candidates.json
           if-no-files-found: error
           retention-days: 30
+      - name: Stage unreviewed diagnostic backup
+        run: |
+          MODEL=$(python -c "import json; x=json.load(open('audio-analysis/whisper-draft.json')); print(x['model'].split()[1])")
+          case "$MODEL" in large-v3-turbo|medium|small) ;; *) echo "Unexpected model"; exit 1;; esac
+          mkdir -p "audio-analysis/$MODEL"
+          cp audio-analysis/whisper-draft.json audio-analysis/transcript-draft.txt audio-analysis/script-match-candidates.json "audio-analysis/$MODEL/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "audio-analysis/$MODEL/"
+          if ! git diff --cached --quiet; then
+            git commit -m "Back up unreviewed audio analysis [skip ci]"
+            git push origin HEAD:main
+          fi

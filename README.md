@@ -25,3 +25,5 @@ The first complete ASR returned mostly Latin transliteration and corrupt mixed-s
 `approvals/environment_designs/village_house_early.svg` is a preliminary wide environment study. It is neither a completed location pack nor an approved background; additional documentary photo research, locations, staging and material refinements are required.
 
 A 90-second remote probe found `large-v3-turbo` produced Bengali script more consistently than `medium`, but with substantial recognition errors. See `production/audio_probe_review.md`; the model is not a substitute for human audio/sync review.
+
+On a successful transcription run, the candidate-mapping workflow also attempts to commit unreviewed diagnostic files under `audio-analysis/large-v3-turbo/` on `main` using the scoped Actions token. A push may be blocked by repository settings or concurrent changes; verify the remote commit before assuming the backup succeeded. These files are not picture-lock timings.
