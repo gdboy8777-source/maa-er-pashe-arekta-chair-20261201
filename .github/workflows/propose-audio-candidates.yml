@@ -1,0 +1,36 @@
+name: Draft script and ASR candidate mapping
+on:
+  workflow_run:
+    workflows: ['Bengali audio analysis draft']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: 'Successful audio analysis run ID'
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: read
+jobs:
+  candidates:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download unverified ASR artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: unverified-bengali-audio-analysis
+          path: audio-analysis
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event_name == 'workflow_dispatch' && inputs.source_run || github.event.workflow_run.id }}
+      - name: Propose conservative script matches
+        run: python scripts/propose_alignment.py audio-analysis/whisper-draft.json
+      - name: Upload unreviewed candidates
+        uses: actions/upload-artifact@v4
+        with:
+          name: unreviewed-script-match-candidates
+          path: audio-analysis/script-match-candidates.json
+          if-no-files-found: error
+          retention-days: 30
