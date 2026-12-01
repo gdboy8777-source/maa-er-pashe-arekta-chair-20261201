@@ -1,0 +1,10 @@
+# Maa-er Pashe Arekta Chair — production intake
+
+Audio-first original 2D Remotion production at 1920×1080, 24 fps. This repository is at **intake stage**; it is not a completed video, and no designs, timing map, motion preview or final render are approved yet.
+
+- `inputs/`: original narration, script and user-supplied creative specifications.
+- `production/intake.md`: verified audio metadata, continuity notes and production status.
+- `production/shot_inventory.json`: inventory of all storyboard panels, not an audio timing map.
+- `research/preliminary_sources.md`: incomplete starting-point source log.
+
+Actual shot timing must be measured from the narration. All visual designs and scenes require the approval gates specified by the included skill. Final artwork is original and code-authored. Full production and a render workflow will be added only after the required approvals.

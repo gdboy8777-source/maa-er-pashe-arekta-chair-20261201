@@ -1,0 +1,21 @@
+name: Intake validation
+on: [push, workflow_dispatch]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify WAV and shot inventory
+        run: |
+          python - <<'PY'
+          import json, wave
+          with wave.open('inputs/narration.wav') as w:
+              assert w.getnchannels() == 1
+              assert w.getframerate() == 24000
+              print('duration seconds:', w.getnframes()/w.getframerate())
+          with open('production/shot_inventory.json') as f:
+              shots = json.load(f)
+          assert len(shots) == 84
+          assert all(x['audioStartSec'] is None for x in shots)
+          print('84 storyboard panels indexed; no alignment claimed')
+          PY
