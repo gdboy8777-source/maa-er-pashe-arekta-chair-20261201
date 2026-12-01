@@ -1,0 +1,284 @@
+{
+  "status": "unreviewed script/storyboard coverage outline; not audio timing",
+  "sourceScriptSha256": "7d8f47022ec2ad6d533a2fbf4f61c0c1f1fdf2b4b62ee77087f0403b0bba88a3",
+  "scriptParagraphCount": 78,
+  "storyboardPanelCount": 84,
+  "sequences": [
+    {
+      "name": "Opening and interrupted call",
+      "scriptParagraphStart": 1,
+      "scriptParagraphEnd": 7,
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "semanticSummary": "Mitu washes the old cup; Amena phones; tension is hidden behind care.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "The small shop and childhood gifts",
+      "scriptParagraphStart": 8,
+      "scriptParagraphEnd": 11,
+      "shots": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "semanticSummary": "Anwar’s quiet affection; Rakib discovers a chocolate.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Wedding farewell and hospital loss",
+      "scriptParagraphStart": 12,
+      "scriptParagraphEnd": 14,
+      "shots": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "semanticSummary": "Anwar promises a place to return; hospital glasses hold grief.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "The household scatters",
+      "scriptParagraphStart": 15,
+      "scriptParagraphEnd": 16,
+      "shots": [
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "semanticSummary": "The shop is sold, family moves away and visits thin out.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Rain and ordinary care",
+      "scriptParagraphStart": 16,
+      "scriptParagraphEnd": 17,
+      "shots": [
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "semanticSummary": "Mitu asks about power; Amena listens to rain and reminds her to cover Piu.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Eight years and the proposal",
+      "scriptParagraphStart": 18,
+      "scriptParagraphEnd": 26,
+      "shots": [
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "semanticSummary": "Amena names loneliness; Mitu resists the idea of remarriage.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Departure and family calls",
+      "scriptParagraphStart": 27,
+      "scriptParagraphEnd": 34,
+      "shots": [
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38"
+      ],
+      "semanticSummary": "Mitu leaves, talks to Mahbub and Rakib, and recognises her own absence.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Meeting Karim",
+      "scriptParagraphStart": 35,
+      "scriptParagraphEnd": 39,
+      "shots": [
+        "S39",
+        "S40",
+        "S41",
+        "S42"
+      ],
+      "semanticSummary": "Karim makes space for Anwar’s memory; Mitu is not yet ready.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Shiuli and shared fear",
+      "scriptParagraphStart": 40,
+      "scriptParagraphEnd": 44,
+      "shots": [
+        "S43",
+        "S44",
+        "S45",
+        "S46"
+      ],
+      "semanticSummary": "A sewing machine and the cracked cup connect two daughters’ fears.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Wedding and silence",
+      "scriptParagraphStart": 45,
+      "scriptParagraphEnd": 49,
+      "shots": [
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52"
+      ],
+      "semanticSummary": "The blue sari request goes unanswered; the marriage and distance follow.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Piu asks a question",
+      "scriptParagraphStart": 50,
+      "scriptParagraphEnd": 53,
+      "shots": [
+        "S53",
+        "S54",
+        "S55"
+      ],
+      "semanticSummary": "A child’s question makes Mitu reconsider.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Returning to the house",
+      "scriptParagraphStart": 54,
+      "scriptParagraphEnd": 63,
+      "shots": [
+        "S56",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S64"
+      ],
+      "semanticSummary": "The photo and cups remain; Amena welcomes them; Karim and Amena tease.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Anwar’s anniversary",
+      "scriptParagraphStart": 64,
+      "scriptParagraphEnd": 69,
+      "shots": [
+        "S65",
+        "S66",
+        "S67",
+        "S68",
+        "S69",
+        "S70",
+        "S71"
+      ],
+      "semanticSummary": "Karim makes room for remembrance; a shared memory and quiet care.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "The reframed photograph",
+      "scriptParagraphStart": 70,
+      "scriptParagraphEnd": 71,
+      "shots": [
+        "S72",
+        "S73",
+        "S74",
+        "S75"
+      ],
+      "semanticSummary": "Mother and daughter take the damaged frame to market.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "The blue sari and tea",
+      "scriptParagraphStart": 72,
+      "scriptParagraphEnd": 76,
+      "shots": [
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80"
+      ],
+      "semanticSummary": "Mitu fixes the pallu and receives tea in the new cup.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    },
+    {
+      "name": "Acceptance and the chair",
+      "scriptParagraphStart": 77,
+      "scriptParagraphEnd": 78,
+      "shots": [
+        "S81",
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "semanticSummary": "Anwar remains in the photograph; Amena continues living, with room for another chair.",
+      "audioStartSec": null,
+      "audioEndSec": null,
+      "timingStatus": "not-aligned",
+      "note": "Paragraph references overlap where a scene crosses a paragraph. Coverage is approximate, not a shot-to-sentence alignment."
+    }
+  ]
+}
