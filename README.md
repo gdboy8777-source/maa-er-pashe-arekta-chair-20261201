@@ -27,3 +27,7 @@ The first complete ASR returned mostly Latin transliteration and corrupt mixed-s
 A 90-second remote probe found `large-v3-turbo` produced Bengali script more consistently than `medium`, but with substantial recognition errors. See `production/audio_probe_review.md`; the model is not a substitute for human audio/sync review.
 
 On a successful transcription run, the candidate-mapping workflow also attempts to commit unreviewed diagnostic files under `audio-analysis/large-v3-turbo/` on `main` using the scoped Actions token. A push may be blocked by repository settings or concurrent changes; verify the remote commit before assuming the backup succeeded. These files are not picture-lock timings.
+
+## Remotion technical scaffold
+
+`src/` currently contains only a plainly labelled `SetupOnly` diagnostic composition at 1920×1080, 24 fps, and 22,748 frames (the ceiling of the source audio duration). It contains no story animation or audio and is not a preview or final film. Frame timing, script sync, artwork approval, animation and rendering are unfinished. The GitHub Actions setup workflow installs pinned direct dependencies, typechecks and attempts remote composition discovery. A generated lockfile must be fetched and committed before reproducible `npm ci` is considered backed up.

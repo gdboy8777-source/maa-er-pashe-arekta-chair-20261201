@@ -1,0 +1,35 @@
+name: Remotion setup validation
+on:
+  push:
+    paths:
+      - 'src/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+      - '.github/workflows/remotion-setup.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  setup-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies with lockfile
+        run: |
+          if [ ! -f package-lock.json ]; then npm install --package-lock-only --ignore-scripts --no-audit --no-fund; fi
+          npm ci --no-audit --no-fund
+      - name: Typecheck the technical scaffold
+        run: npm run typecheck
+      - name: Discover diagnostic composition remotely
+        run: npm run compositions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generated-npm-lockfile
+          path: package-lock.json
+          if-no-files-found: error
+          retention-days: 30
