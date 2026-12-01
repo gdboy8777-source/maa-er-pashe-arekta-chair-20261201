@@ -23,3 +23,5 @@ The first complete ASR returned mostly Latin transliteration and corrupt mixed-s
 `approvals/character_designs/early_mitu_amena.svg` is an initial, unapproved original vector exploration of two front views, not a completed approval pack. Character turnarounds, expressions, remaining characters and environments have not been finished or approved.
 
 `approvals/environment_designs/village_house_early.svg` is a preliminary wide environment study. It is neither a completed location pack nor an approved background; additional documentary photo research, locations, staging and material refinements are required.
+
+A 90-second remote probe found `large-v3-turbo` produced Bengali script more consistently than `medium`, but with substantial recognition errors. See `production/audio_probe_review.md`; the model is not a substitute for human audio/sync review.
