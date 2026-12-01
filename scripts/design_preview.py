@@ -43,22 +43,23 @@ def person(kind):
       <circle cx="73" cy="96" r="4" fill="#D5A94F"/><circle cx="171" cy="96" r="4" fill="#D5A94F"/>
     </g>'''
 
-s=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
-<rect width="1600" height="1000" fill="#EDE1CA"/>
-<path d="M0 0 H1600 V235 Q1070 200 780 230 Q420 270 0 220Z" fill="#D5C5A7" opacity=".35"/>
-<text x="90" y="90" fill="{P}" font-family="Georgia,serif" font-size="47" font-weight="bold">A world that feels lived in</text>
-<text x="94" y="132" fill="#52736C" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">MAA-ER PASHE AREKTA CHAIR / EARLY LOOK DEVELOPMENT</text>
-<rect x="75" y="180" width="690" height="600" rx="26" fill="#F4EADD"/>
-<rect x="835" y="180" width="690" height="600" rx="26" fill="#F4EADD"/>
-<path d="M112 700 Q397 676 727 701 M870 701 Q1172 677 1489 701" stroke="#CABCA4" stroke-width="3" fill="none"/>
-<ellipse cx="374" cy="700" rx="153" ry="16" fill="#D6C9B4" opacity=".6"/><ellipse cx="1131" cy="700" rx="153" ry="16" fill="#D6C9B4" opacity=".6"/>
-<g transform="translate(214 208) scale(1.17)">{person('mitu')}</g>
-<g transform="translate(986 253) scale(1.07)">{person('amena')}</g>
-<text x="504" y="349" fill="{P}" font-family="Georgia,serif" font-size="34">Mitu</text><text x="504" y="385" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Narrow silhouette</text><text x="504" y="413" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Teal cotton · rust dupatta</text><text x="504" y="452" fill="#7D8777" font-family="Arial,sans-serif" font-size="17">Guarded → open</text>
-<text x="1260" y="349" fill="{P}" font-family="Georgia,serif" font-size="34">Amena</text><text x="1260" y="385" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Soft, grounded shape</text><text x="1260" y="413" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Worn cotton sari</text><text x="1260" y="452" fill="#7D8777" font-family="Arial,sans-serif" font-size="17">Quiet strength</text>
-<text x="95" y="845" fill="{P}" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">PROPOSED COLOUR SYSTEM</text>
-<g transform="translate(95 872)"><rect width="74" height="42" rx="6" fill="#283B42"/><rect x="90" width="74" height="42" rx="6" fill="#648F89"/><rect x="180" width="74" height="42" rx="6" fill="#B95F49"/><rect x="270" width="74" height="42" rx="6" fill="#D5A94F"/><rect x="360" width="74" height="42" rx="6" fill="#748B5F"/></g>
-<text x="770" y="859" fill="#5B746C" font-family="Arial,sans-serif" font-size="20">Exploration only · not a full character approval pack</text><text x="770" y="895" fill="#5B746C" font-family="Arial,sans-serif" font-size="18">Turnarounds, expressions, props, environments and final rigs still pending.</text>
-</svg>'''
-Path('approvals/character_designs/early_mitu_amena.svg').write_text(s,encoding='utf8')
-print('Draft written: approvals/character_designs/early_mitu_amena.svg')
+if __name__ == '__main__':
+    s=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+    <rect width="1600" height="1000" fill="#EDE1CA"/>
+    <path d="M0 0 H1600 V235 Q1070 200 780 230 Q420 270 0 220Z" fill="#D5C5A7" opacity=".35"/>
+    <text x="90" y="90" fill="{P}" font-family="Georgia,serif" font-size="47" font-weight="bold">A world that feels lived in</text>
+    <text x="94" y="132" fill="#52736C" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">MAA-ER PASHE AREKTA CHAIR / EARLY LOOK DEVELOPMENT</text>
+    <rect x="75" y="180" width="690" height="600" rx="26" fill="#F4EADD"/>
+    <rect x="835" y="180" width="690" height="600" rx="26" fill="#F4EADD"/>
+    <path d="M112 700 Q397 676 727 701 M870 701 Q1172 677 1489 701" stroke="#CABCA4" stroke-width="3" fill="none"/>
+    <ellipse cx="374" cy="700" rx="153" ry="16" fill="#D6C9B4" opacity=".6"/><ellipse cx="1131" cy="700" rx="153" ry="16" fill="#D6C9B4" opacity=".6"/>
+    <g transform="translate(214 208) scale(1.17)">{person('mitu')}</g>
+    <g transform="translate(986 253) scale(1.07)">{person('amena')}</g>
+    <text x="504" y="349" fill="{P}" font-family="Georgia,serif" font-size="34">Mitu</text><text x="504" y="385" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Narrow silhouette</text><text x="504" y="413" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Teal cotton · rust dupatta</text><text x="504" y="452" fill="#7D8777" font-family="Arial,sans-serif" font-size="17">Guarded → open</text>
+    <text x="1260" y="349" fill="{P}" font-family="Georgia,serif" font-size="34">Amena</text><text x="1260" y="385" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Soft, grounded shape</text><text x="1260" y="413" fill="#5B746C" font-family="Arial,sans-serif" font-size="19">Worn cotton sari</text><text x="1260" y="452" fill="#7D8777" font-family="Arial,sans-serif" font-size="17">Quiet strength</text>
+    <text x="95" y="845" fill="{P}" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">PROPOSED COLOUR SYSTEM</text>
+    <g transform="translate(95 872)"><rect width="74" height="42" rx="6" fill="#283B42"/><rect x="90" width="74" height="42" rx="6" fill="#648F89"/><rect x="180" width="74" height="42" rx="6" fill="#B95F49"/><rect x="270" width="74" height="42" rx="6" fill="#D5A94F"/><rect x="360" width="74" height="42" rx="6" fill="#748B5F"/></g>
+    <text x="770" y="859" fill="#5B746C" font-family="Arial,sans-serif" font-size="20">Exploration only · not a full character approval pack</text><text x="770" y="895" fill="#5B746C" font-family="Arial,sans-serif" font-size="18">Turnarounds, expressions, props, environments and final rigs still pending.</text>
+    </svg>'''
+    Path('approvals/character_designs/early_mitu_amena.svg').write_text(s,encoding='utf8')
+    print('Draft written: approvals/character_designs/early_mitu_amena.svg')

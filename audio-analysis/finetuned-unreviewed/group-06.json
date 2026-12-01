@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 6,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 720,
+      "nominalEnd": 730,
+      "audioWindowStart": 719.0,
+      "audioWindowEnd": 731.0,
+      "text": "অনেক দিন পর আমার বাড়িতে বসিয়া মন খুইলা হাসলাম সন্ধ্যায় করিম সাহেব বাজার থেকে ফিরলেন হাতে পিউয়ের লাইগা একটা ছোট্ট পুতুল বাজারে ব্যাগটা রাখতে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 730,
+      "nominalEnd": 740,
+      "audioWindowStart": 729.0,
+      "audioWindowEnd": 741.0,
+      "text": "বাজারে ব্যাগটা রাখতেই আম্মা রান্নাঘর থেকে কহিলেন শুনেন বাজার থেকে কাঁচা মরি চানতে কইছিলাম আনেন নাই কেন হরিম সাহেব মাথা চুলকায় কহিলেন হায় হায়",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 740,
+      "nominalEnd": 750,
+      "audioWindowStart": 739.0,
+      "audioWindowEnd": 751.0,
+      "text": "মাথা চুলকায় কহিলেন হায় হায় আজকেও ভুল লাগেছি দোকানে ভিড় আসিল তবে না মনে আসিল না হাম্মা কহিলেন আপনারই দিয়ে কোনো কাজই ঠিকমত হয় না",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 750,
+      "nominalEnd": 760,
+      "audioWindowStart": 749.0,
+      "audioWindowEnd": 761.0,
+      "text": "কাজই ঠিকমত হয় না দুইজনের খুনসিটি দেখে আমি হাসলাম হাবালগয় আম্মা এমন করেই কথা কইতেন সেদিন বুঝলাম আমার হাসিটা আগের মতোই আছে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 760,
+      "nominalEnd": 770,
+      "audioWindowStart": 759.0,
+      "audioWindowEnd": 771.0,
+      "text": "আমার হাসিটা আগের মতোই আছে শুধু মানুষটা বাসে বদলাইছে মাসখানেক পর আব্বার মৃত্যুবার্ষিকী আসল সকালে আমার বাড়িতে গিয়া দেখি আব্বার ছবিটা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 770,
+      "nominalEnd": 780,
+      "audioWindowStart": 769.0,
+      "audioWindowEnd": 781.0,
+      "text": "হইতে গিয়া দেখি আব্বার ছবির সামনে গন্ধরাজ ফুলের মালা রাখা করিম সাহেব উঠানে বৈশাখিলেন হামারে দেখে আস্তে কহিলেন মিতুমা ভিতরে যাও তোমরা মা মেয়ে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 780,
+      "nominalEnd": 790,
+      "audioWindowStart": 779.0,
+      "audioWindowEnd": 791.0,
+      "text": "ভিতরে যাও তোমরা মা মেয়ে আজকে কথা কও আমি দোকানে যাইতেছি এই বইলা মানুষটা আস্তে কইরা বাইর হইয়া গেলেন আমি আম্মার পাশে গিয়া বসলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 790,
+      "nominalEnd": 800,
+      "audioWindowStart": 789.0,
+      "audioWindowEnd": 801.0,
+      "text": "আমি আম্মার পাশে গিয়া বসলাম আম্মা আব্বার ছবির দিকে তাকাইয়া কহিলেন তোর আব্বা যেদিন মারা গেল সকালে বাজারে যাওয়ার আগে চা চাইছিল চায়ে চিনি বেশি হইছিল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 800,
+      "nominalEnd": 810,
+      "audioWindowStart": 799.0,
+      "audioWindowEnd": 811.0,
+      "text": "চায়ে চিনি বেশি হইছিল খাই আমারে হাইশা কইছিল হামেনা আজকে চা এত মিষ্টি কেন কথাটা কহিয়া আম্মা আঁচলে চোখ মুছলেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 810,
+      "nominalEnd": 820,
+      "audioWindowStart": 809.0,
+      "audioWindowEnd": 821.0,
+      "text": "আম্মা চলে চোখ মুছলেন হামরাও একটু হাসলাম দুপুরের দিকে করিম সাহেব ঠিকই ফিরে আসলেন হোটেল থেকে নাস্তা আনছেন আমার পাশে রাইখা করেছেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 820,
+      "nominalEnd": 830,
+      "audioWindowStart": 819.0,
+      "audioWindowEnd": 831.0,
+      "text": "আম্মার পাশে রাইখা কহিলেন আমেনা কিছু খাইয়া নাও সকাল থেকে তো কিছু খাও নাই মা মিথু তুমিও খাও আমার আবার মসজিদে যাইতে হইব",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 830,
+      "nominalEnd": 840,
+      "audioWindowStart": 829.0,
+      "audioWindowEnd": 841.0,
+      "text": "আমার আবার মসজিদে যাইতে হইব আসরের পর আনোয়ার ভাইয়ের লেগে মিলাদের ব্যবস্থা করছি আমি মানুষটার দিকে তাকায় রইলাম সেই দিন আমার মনে হইল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

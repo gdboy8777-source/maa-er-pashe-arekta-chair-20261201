@@ -1,0 +1,21 @@
+name: Unreviewed script window evidence
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lexical-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify matching utility
+        run: python scripts/test_window_evidence.py
+      - name: Propose lexical review windows only
+        run: python scripts/propose_window_evidence.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unreviewed-script-window-evidence
+          path: audio-analysis/finetuned-window-evidence.json
+          if-no-files-found: error
+          retention-days: 30

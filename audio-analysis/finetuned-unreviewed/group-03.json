@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 3,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 360,
+      "nominalEnd": 370,
+      "audioWindowStart": 359.0,
+      "audioWindowEnd": 371.0,
+      "text": "ভাত না খাইয়াই বাসায় চলে আসলাম রাইতে আমার স্বামী মাহবুবরে সব কহিলাম মাহবুব সবটা শুনা কহিল মিথু ঠান্ডা মাথায় ভাব তোমার আমার মানুষটার সাহায্য",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 370,
+      "nominalEnd": 380,
+      "audioWindowStart": 369.0,
+      "audioWindowEnd": 381.0,
+      "text": "তোমরা মা মানুষটারে কতদিন ধরে চেনেন আগে মানুষটার একটু জান আমি রাগ কইরা কহিলাম তুমিও চাও আম্মা এই বয়সে বিয়া করুক",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 380,
+      "nominalEnd": 390,
+      "audioWindowStart": 379.0,
+      "audioWindowEnd": 391.0,
+      "text": "ভাবুক কহিল আমি কি চাই সেটা বড় কথা না তোমার আম্মা একজন মানুষ উনি কি চান সেটাও একটু ভাবো পরদিন ছোট ভাই রাকিবরে ঢাকায় ফোন দিলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 390,
+      "nominalEnd": 400,
+      "audioWindowStart": 389.0,
+      "audioWindowEnd": 401.0,
+      "text": "ছোট ভাই রাকিবরে ঢাকায় ভুল দিলাম সব সুইনা রাকিব কহিল আপা আমারে বুঝাও সমাজে মুখ থাকব না আমি তো টাকা পাঠাইতেছি দরকার রইলে আরও পাঠামো",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 400,
+      "nominalEnd": 410,
+      "audioWindowStart": 399.0,
+      "audioWindowEnd": 411.0,
+      "text": "দরকার রইলে আরও পাঠামো রাকিবের কথাসই আমার হঠাৎ মন খারাপ হয়ে গেল জি গাইলাম রাকিব তুই শেষ কবে আমার লগ্নে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 410,
+      "nominalEnd": 420,
+      "audioWindowStart": 409.0,
+      "audioWindowEnd": 421.0,
+      "text": "তুই শেষ কবে আমার লগে বসে দুপুরের ভাত খাইছিস মনে আছে রাকিব চুপ হয়ে গেল তারপর কহিল আমি তো ঢাকায় থাকি আপা ছুটি পাওয়া যাব",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 420,
+      "nominalEnd": 430,
+      "audioWindowStart": 419.0,
+      "audioWindowEnd": 431.0,
+      "text": "ঢাকায় থাকি আপা ছুটি পাওয়া যায় না আমি আর কথা বাড়াইলাম না কারণ দোষ তো আমারও আমিও তো নিজের সংসার নিয়া ব্যস্ত",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 430,
+      "nominalEnd": 440,
+      "audioWindowStart": 429.0,
+      "audioWindowEnd": 441.0,
+      "text": "কিছুদিন পর করিম সাহেবরের সামনাসামনি দেখলাম আমার বাড়িতে গিয়া দেখি উনি বারান্দায় বসে আছেন চোখে মোটা চশমা মাথার চুল পাকা উনি আমার আবার",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 440,
+      "nominalEnd": 450,
+      "audioWindowStart": 439.0,
+      "audioWindowEnd": 451.0,
+      "text": "উনি আমার আব্বারও পরিচিত আছিলেন আমার দেখে উনি একটু ঘাবড়াইয়া গেলেন কপালের ঘাম মুছতে মুছতে কহিলেন মিতুমা ভালো আছ",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 450,
+      "nominalEnd": 460,
+      "audioWindowStart": 449.0,
+      "audioWindowEnd": 461.0,
+      "text": "ভাল আছ আমি সালাম দিলাম মানুষটা কানে একটু কম শোনেন আমার ভিতরে গেলে উনি অপরাধীর মতো গলায় কহিলেন মা তোমার আম্মারে আমি খুব সহজ",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 460,
+      "nominalEnd": 470,
+      "audioWindowStart": 459.0,
+      "audioWindowEnd": 471.0,
+      "text": "তোমার আম্মারে আমি খুব সম্মান করি বয়সকালে মানুষের একটা কথাকর সঙ্গী লাগে আমার তো ভুল মন চশমা মাথায় দিয়া সারা ঘর খুঁজি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 470,
+      "nominalEnd": 480,
+      "audioWindowStart": 469.0,
+      "audioWindowEnd": 481.0,
+      "text": "তোমার আম্মা আমারে বকাঝকা করে আমার শুনতে ভালো লাগে উনি রাজি থাকলে বাকি জীবনটা একসঙ্গে কাটাইতে চাই আমি সরাসরি করি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

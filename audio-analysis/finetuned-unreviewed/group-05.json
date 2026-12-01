@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 5,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 600,
+      "nominalEnd": 610,
+      "audioWindowStart": 599.0,
+      "audioWindowEnd": 611.0,
+      "text": "ছবিটার সামনে বসে রইলাম মনে হইতেছিল আমি যদি আমার বিয়েতে যাই তাহলে আব্বারে কষ্ট দেয়া হইব রাকিবও ঢাকা থেকে আসল না ফোনে শুভেচ্ছা জানাইল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 610,
+      "nominalEnd": 620,
+      "audioWindowStart": 609.0,
+      "audioWindowEnd": 621.0,
+      "text": "ফোনে শুভেচ্ছা জানাইল সেই দিন দুপুরে আমার বিয়া হইয়া গেল পরে একটা ছবি দেখছিলাম আমার নীলছাড়ি পৈরা বৈশা আছেন আঁচলটা অগোছালো",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 620,
+      "nominalEnd": 630,
+      "audioWindowStart": 619.0,
+      "audioWindowEnd": 631.0,
+      "text": "আঁচলটা অগোছালো পাশে করিম সাহেব ছবিতে আম্মার একদমই হাসতে দেখা গেল না বিয়ের পর করিম সাহেব আম্মার এই বাড়িতেই চলে আসলেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 630,
+      "nominalEnd": 640,
+      "audioWindowStart": 629.0,
+      "audioWindowEnd": 641.0,
+      "text": "পাম্মার এই বাড়িতেই চলে আসলেন মাঝখানে কিছুদিন আমি কোনো যোগাযোগ করলাম না একদিন বিকেলে আমার মেয়ে পিউ আমারে জিগাইল আম্মু নানু এখন আর",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 640,
+      "nominalEnd": 650,
+      "audioWindowStart": 639.0,
+      "audioWindowEnd": 651.0,
+      "text": "নানু এখন আর আমাগো বাসায় আসে না কেন আমি কহিলাম নানুর নতুন সংসার হইছে মা পিউ বড় বড় চোখ তুইলা কহিল নতুন সংসার হইলে কি পুরো না",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 650,
+      "nominalEnd": 660,
+      "audioWindowStart": 649.0,
+      "audioWindowEnd": 661.0,
+      "text": "নতুন সংসার হইলে কি পুরোনো মানুষদের ভুইলা যাইতে হয় আম্মু নানু কি এখন আর আমার নানু নাই বাচ্চা মেয়ের কথাটা আমার বুকে তীরের মতো বিঁধল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 660,
+      "nominalEnd": 670,
+      "audioWindowStart": 659.0,
+      "audioWindowEnd": 671.0,
+      "text": "আসলেই তো আমি নিজেই কি সেই ভুলটাই করতেছি না পরদিন সকালেই পিউরেনি আম্মার বাড়িতে গেলাম বারান্দায় উঠতেই দেখি আপার ছবিটা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 670,
+      "nominalEnd": 680,
+      "audioWindowStart": 669.0,
+      "audioWindowEnd": 681.0,
+      "text": "আব্বার ছবিটা আগের জায়গাতেই টাঙানো আছে নিচের তাকে আব্বার পুরনো চায়ের কাপ আর তার পাশেই নতুন একটা নীল কাপ",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 680,
+      "nominalEnd": 690,
+      "audioWindowStart": 679.0,
+      "audioWindowEnd": 691.0,
+      "text": "নতুন একটা নীল কাপ আম্মা আমারে দেইখা তাড়াতাড়ি আগায় আসলেন মুখে কোনো অভিযোগ নাই পিউরে কোলে নিলেন আমারে চা দিলেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 690,
+      "nominalEnd": 700,
+      "audioWindowStart": 689.0,
+      "audioWindowEnd": 701.0,
+      "text": "আমি জিগাইলাম আম্মা আব্বার কাপটা এখনও রাখছ আম্মা কহিলেন রাখব না কেন ঐটা তো রাববার কাপ",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 700,
+      "nominalEnd": 710,
+      "audioWindowStart": 699.0,
+      "audioWindowEnd": 711.0,
+      "text": "ওটা তো রাববার কাপ আমি পাশের নতুন কাপটার দিকে তাকাইলাম আম্মা একটু লজ্জা পাইয়া হাসলেন কহিলেন এটা তোর চাচার ওনার ডায়াবেটিস তো",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 710,
+      "nominalEnd": 720,
+      "audioWindowStart": 709.0,
+      "audioWindowEnd": 721.0,
+      "text": "ওনার ডায়াবেটিস তো আমার কাপ থেকে চা খাইলেই চিল্লাপাল্লা করেন কয় চায়ে এত চিনি দিস কেন কথাটা শুইনা আমি হাঁইসা ফেললাম অনেক দিন পর",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

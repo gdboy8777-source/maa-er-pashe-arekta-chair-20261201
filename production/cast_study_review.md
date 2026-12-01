@@ -1,0 +1,5 @@
+# Cast exploration review — early, unapproved
+
+`early_cast_lineup.svg` is a first-pass vector-only visual study, visually inspected in the browser. It now includes Mitu, Amena, Anwar, Karim, adult Rakib, Mahbub, Shiuli and Piu, but the card scale is independent and cannot establish their relative sizes. Layout text was moved beneath figures, and Piu's feet were moved onto the floor line.
+
+Outstanding problems: hands and feet are placeholder-like, many faces and bodies still share a generic construction, age and silhouette distinctions need improvement, men's poses are overly similar, sari drape and blouse need deeper photo grounding, and figures are not animatable rigs. Shiuli now has a braid and fewer elder facial creases but still needs a more distinct face and posture. Child Rakib, child/younger Mitu, coherent turnarounds, articulation layers, facial/mouth and body acting studies, prop-contact poses and a proper shared scale chart remain absent. Research pools still fail the requested 8–12 references per major category. No artwork has been approved and this is not a complete approval pack.

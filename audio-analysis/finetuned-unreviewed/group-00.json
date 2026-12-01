@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 0,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 0,
+      "nominalEnd": 10,
+      "audioWindowStart": 0.0,
+      "audioWindowEnd": 11.0,
+      "text": "আমি নিজের আমার দ্বিতীয় বিয়েতে যাইনি আমার বিয়ের দিন সকালবেলা আমি নিজের রান্নাঘরে দাঁড়াইয়া আবার একটা পুরনো চায়ের কাপ ধুইতেছিলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 10,
+      "nominalEnd": 20,
+      "audioWindowStart": 9.0,
+      "audioWindowEnd": 21.0,
+      "text": "সবার একটা পুরনো চায়ের কাপ ধুইতেছিলাম কাপটা অনেক পুরনো একপাশে একটু ফাটলও ধরছে এই কাপে কেউ চা খায় না তবু ফালাইতে মন চায় নাই",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 20,
+      "nominalEnd": 30,
+      "audioWindowStart": 19.0,
+      "audioWindowEnd": 31.0,
+      "text": "তবু ফালাইতে মন চায় নাই মাঝেমধ্যে আলমারি থেকে বাইর কইরা ধুইয়া আবার রাইখা দিই মনে হইত এই ভাঙা কাপটা যতদিন আসে আমার আব্বাও বুঝি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 30,
+      "nominalEnd": 40,
+      "audioWindowStart": 29.0,
+      "audioWindowEnd": 41.0,
+      "text": "আমার আব্বাও বুঝি ততদিন আমাগো বাড়িতে আছেন সেদিন দুপুর বারোটার দিকে আম্মা আমারে ফোন দিছিলেন ফোনটা কানে দিতেই ওপাশ থেকে আম্মার গলা শুনলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 40,
+      "nominalEnd": 50,
+      "audioWindowStart": 39.0,
+      "audioWindowEnd": 51.0,
+      "text": "ওপাশ থেকে আমার গলা শুনলাম মৃত তুই কি আসতেছিস না মা আমি জানাদা দিয়া বাইরে তাকাইয়া কহিলাম না আম্মা আজকে শরীরটা ভালো লাগে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 50,
+      "nominalEnd": 60,
+      "audioWindowStart": 49.0,
+      "audioWindowEnd": 61.0,
+      "text": "আম্মা আজকে শরীরটা ভালো লাগতেছে না আমি যাইতে পারব না আম্মা ওপাশে কিছুক্ষণ একদম চুপ কইরা রইলেন তারপর খুব শান্ত গলায় কহিলেন আচ্ছা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 60,
+      "nominalEnd": 70,
+      "audioWindowStart": 59.0,
+      "audioWindowEnd": 71.0,
+      "text": "গলায় কহিলেন আচ্ছা রোদের মধ্যে বাইর হওয়ার দরকার নাই পিউরে সময়মতো সময় মতো খাওয়ায়া দিস আস শোন ফ্রিজে মাছ রাখা আছে তোর জামাইরে রান্না করে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 70,
+      "nominalEnd": 80,
+      "audioWindowStart": 69.0,
+      "audioWindowEnd": 81.0,
+      "text": "তোর জামাইরে রান্না কইরা দিস ফোনটা রাইক্ষা দেওয়ার পর আমার বুকটা হো হো করে উঠল প্রচণ্ড রাগ হইতেছিল অথচ সেই রাগটা কা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 80,
+      "nominalEnd": 90,
+      "audioWindowStart": 79.0,
+      "audioWindowEnd": 91.0,
+      "text": "অথচ সেইরাকটা কার উপর আমার উপর নাকি নিজের উপর আমি নিজেই বুঝতেছিলাম না আমার আব্বার নাম আনোয়ার হোসেন বাজারে অন্য কিছু",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 90,
+      "nominalEnd": 100,
+      "audioWindowStart": 89.0,
+      "audioWindowEnd": 101.0,
+      "text": "বাজারে ওনার ছোট্ট একটা মুদি দোকান আছিল দোকানে তেমন লাভ হইত না তবু আমাগো সংসার কোনো মতে চইলা যাইত আব্বার একটা অভ্যাস আছিল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 100,
+      "nominalEnd": 110,
+      "audioWindowStart": 99.0,
+      "audioWindowEnd": 111.0,
+      "text": "আব্বার একটা অভ্যাস আছিল প্রতিদিন দোকান বন্ধ করে বাড়ি ফেরার সময় হামার লেগে কিছু না কিছু আনতেন কখনো গরম জিলাপি কখনো কমলা কখনো ছোট্ট একটা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 110,
+      "nominalEnd": 120,
+      "audioWindowStart": 109.0,
+      "audioWindowEnd": 121.0,
+      "text": "কমলা কখনো ছোট্ট একটা চকলেট আমার ছোট ভাই রাকিব একদিন গাল ফুলাইয়া আব্বারে কইছিল আব্বা আপার লাইকা প্রতিদিন কিছু আনো আমার লাইকা আনো না কেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

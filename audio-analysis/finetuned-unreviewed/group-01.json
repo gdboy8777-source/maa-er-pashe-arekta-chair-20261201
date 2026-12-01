@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 1,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 120,
+      "nominalEnd": 130,
+      "audioWindowStart": 119.0,
+      "audioWindowEnd": 131.0,
+      "text": "আমার লাইগে আনো না কেন আব্বা হাইশা কইছিলেন বোকা ছেলে তোল্লাইগাও তো আনি আগে পাঞ্জাবির পকেটটা দেখ রাকিব পকেটে হাড় ঢুকাইয়া চক্রেট পাইয়া",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 130,
+      "nominalEnd": 140,
+      "audioWindowStart": 129.0,
+      "audioWindowEnd": 141.0,
+      "text": "পকেটে হাড় ঢুকাইয়া চক্রেট পাইয়া খুশিতে লাফ দিছিল আপা মানুষটাই এমন আছিলেন মুখে বেশি আদর দেখাইতেন না কিন্তু আমাগো ছোট ছোট আবদারগুলা মনে রাখতেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 140,
+      "nominalEnd": 150,
+      "audioWindowStart": 139.0,
+      "audioWindowEnd": 151.0,
+      "text": "ছোট আবদারগুলা মনে রাখতেন আমার বিয়ের দিন বিদায় দেওয়ার সময় আব্বা রিকশার হুটটা ধইরা আমার মাথায় হাতড়াইক্ষা কইছিলেন মা রে কখনো যদি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 150,
+      "nominalEnd": 160,
+      "audioWindowStart": 149.0,
+      "audioWindowEnd": 161.0,
+      "text": "মা রে কখনো যদি মনে খুব কষ্ট পাস সোজা আব্বার কাছে চলে আসবে দিন হোক বা মাঝরাত হোক আব্বার ঘরের দরজা কোন দিন তোর লাইগা বন্ধ পাবি না",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 160,
+      "nominalEnd": 170,
+      "audioWindowStart": 159.0,
+      "audioWindowEnd": 171.0,
+      "text": "কোনো দিন তোর লাইগা বন্ধ পাবি না অথচ আব্বা মারা যাওয়ার দিন আমি স্বামীর বাড়ি থেকে হাসপাতালে পৌঁছানোর আগেই সব শেষ হইয়া গেল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 170,
+      "nominalEnd": 180,
+      "audioWindowStart": 169.0,
+      "audioWindowEnd": 181.0,
+      "text": "আম্মা হাসপাতালের লম্বা বারান্দার এক কোনায় চুপচাপ বৈশাখিলেন চোখে এক ফোঁটা পানি নাই আমি আম্মারে জড়াইয়া ধইরা পাগলের মতো কাঁদি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 180,
+      "nominalEnd": 190,
+      "audioWindowStart": 179.0,
+      "audioWindowEnd": 191.0,
+      "text": "জড়াইয়া ধইরা পাগলের মতো কাঁদতেছিলাম আর আম্মা ফিসফিস কইরা কইতেছিলেন মেতু তোর আব্বার চশমাটা আমার ব্যাগে রাইখা দিসি মা ডাটিটা একটু নড়বড়",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 190,
+      "nominalEnd": 200,
+      "audioWindowStart": 189.0,
+      "audioWindowEnd": 201.0,
+      "text": "ডাটিটা একটু নড়বড়ে হইয়া গেছে তুই একটু দেখা রাখিস আমা তখনো বিশ্বাস করতে পারতেছিলেন না যে মানুষটার আর কোনোদিন চশমার দরকার হইব না",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 200,
+      "nominalEnd": 210,
+      "audioWindowStart": 199.0,
+      "audioWindowEnd": 211.0,
+      "text": "কোনোদিন চশমার দরকার হইব না আব্বা মারা যাওয়ার পর দোকানটা শেষ পর্যন্ত বিক্রিই কইরা দিতে হইল রাকিব চাকরির জন্য ঢাকায় চলে গেল আমিও নিজের সংসার আর মেয়েবাড়ি",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 210,
+      "nominalEnd": 220,
+      "audioWindowStart": 209.0,
+      "audioWindowEnd": 221.0,
+      "text": "আমিও নিজের সংসার আর মেয়ে পিউরেনিয়া ব্যস্ত হইয়া পড়লাম গ্রামের সেই পুরোনো বাড়িতে আম্মা একদম একা হয়ে গেলেন প্রথম দিকে আমি প্রায় প্রতি সপ্তাহেই যাইতাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 220,
+      "nominalEnd": 230,
+      "audioWindowStart": 219.0,
+      "audioWindowEnd": 231.0,
+      "text": "প্রতি সপ্তাহেই যাইতাম পরে মাসে একবার কখনো দুই মাসে একবার আমা কখনো অভিযোগ করতেন না শুধু বর্ষাকালে ঝড় বৃষ্টি হইলে আমার লাগে মনটা পোড়াত",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 230,
+      "nominalEnd": 240,
+      "audioWindowStart": 229.0,
+      "audioWindowEnd": 241.0,
+      "text": "ষ্টি হইলে আমার লাগে মনটা পোড়া তো এক রাতে বাইরে তুমুল বৃষ্টি আমি ফোন দিয়া জিগাইলাম আম্মা কারেন্ট আছে একা অন্ধকারে কি করো",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 4,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 480,
+      "nominalEnd": 490,
+      "audioWindowStart": 479.0,
+      "audioWindowEnd": 491.0,
+      "text": "আমি সরাসরি কহিলাম আমার আব্বার জায়গা কিন্তু আপনি কোনো দিন নিতে পারবেন না তিনি মৃদু হাইশা কহিলেন আরে না মা আনোয়ার ভাইয়ের জায়গা নিতে যাম কেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 490,
+      "nominalEnd": 500,
+      "audioWindowStart": 489.0,
+      "audioWindowEnd": 501.0,
+      "text": "উনি হইলেন বটগাছ প্রত্যেক মানুষের জায়গা আলাদা আমি শুধু বারান্দার এক কোনায় একটু বৈশা থাকতে চাই মানুষটার কথায় কোনো প্যাঁচা ছিল না",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 500,
+      "nominalEnd": 510,
+      "audioWindowStart": 499.0,
+      "audioWindowEnd": 511.0,
+      "text": "পুষ্টার কথায় কোনো প্যাঁচ আসিল না তবু আমি মোহন থেকে মাইনা নিতে পারলাম না ফেরার পথে করিম সাহেবের মেয়ে শিউলির লগে দেখা হইল সে আমার আর্ধয়রা কহিল আপা",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 510,
+      "nominalEnd": 520,
+      "audioWindowStart": 509.0,
+      "audioWindowEnd": 521.0,
+      "text": "আপা আপনারও কি আব্বার বিয়া মাইনা নিতে কষ্ট হইতেছে আমি অবাক হইয়া কহিলাম তোমারও কষ্ট হইতেছে শিউলির চোখ ছলছল কইরা উঠল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 520,
+      "nominalEnd": 530,
+      "audioWindowStart": 519.0,
+      "audioWindowEnd": 531.0,
+      "text": "চোখ ছলছল কইরা উঠল কহিল আম্মা মারা যাওয়ার পর আব্বা একাই আসিল আমি চাই আব্বা ভালো থাকুক কিন্তু জানেন আপা ঘরের কোণায় আমার আম্মার সাহেব",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 530,
+      "nominalEnd": 540,
+      "audioWindowStart": 529.0,
+      "audioWindowEnd": 541.0,
+      "text": "ঘরের কোণায় আমার আম্মার একটা পুরনো সেলাই মেশিন আছে আমি বাবার বাড়িতে গেলে ঐটার পাশে বৈশা থাকি মনে হয় আম্মা এখনো বৈশা সেলাই করতেছে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 540,
+      "nominalEnd": 550,
+      "audioWindowStart": 539.0,
+      "audioWindowEnd": 551.0,
+      "text": "তোমা এখনো বৈশাস সেলাই করতেছে নতুন মানুষ আইলে যদি আমার সেই মেশিনটা ফালায় দেয় আমি চুপ কইরা রইলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 550,
+      "nominalEnd": 560,
+      "audioWindowStart": 549.0,
+      "audioWindowEnd": 561.0,
+      "text": "আমার আব্বার ভাঙা চায়ের কাপটার কথা মনে পড়ল শিউলির হাতটা ধইরা কহিলাম ফালাইব না শিউলি আমারও ঠিক একই রকম লাগে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 560,
+      "nominalEnd": 570,
+      "audioWindowStart": 559.0,
+      "audioWindowEnd": 571.0,
+      "text": "আমারও ঠিক একই রকম লাগে সেই দিন বুঝলাম হারানোর ভয়টা দুই পাশে সমান আমার বিয়ের তারিখ ঠিক হইল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 570,
+      "nominalEnd": 580,
+      "audioWindowStart": 569.0,
+      "audioWindowEnd": 581.0,
+      "text": "বিয়ের আগের দিন রাইতে আম্মা ফোন দিয়া কহিলেন মিতু কালকে সকাল সকাল একটু আসিস মা করিম সাহেব একটা নীল শাড়ি কিন্না দিছেন",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 580,
+      "nominalEnd": 590,
+      "audioWindowStart": 579.0,
+      "audioWindowEnd": 591.0,
+      "text": "মসাহেব একটা নীল শাড়ি কিন্না দিছেন নিজের হাতে পড়লে আঁচলের কুচিটা ভালো হয় না তুই আইসা একটু ঠিক কইরা দিস আমার গলাটা দলাপাকায় আসল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 590,
+      "nominalEnd": 600,
+      "audioWindowStart": 589.0,
+      "audioWindowEnd": 601.0,
+      "text": "তলাপাকায় আসল তবু কহিলাম দেখি আম্মা পরদিন সকালে আমি গেলাম না আব্বার ছবিটা সামনে বসে রইলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}

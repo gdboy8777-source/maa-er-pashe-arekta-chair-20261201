@@ -1,0 +1,96 @@
+{
+  "status": "UNREVIEWED transcription guesses; not timing alignment",
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "group": 7,
+  "sourceDuration": 947.83,
+  "windows": [
+    {
+      "nominalStart": 840,
+      "nominalEnd": 850,
+      "audioWindowStart": 839.0,
+      "audioWindowEnd": 851.0,
+      "text": "সেইদিন আমার মনে হইল আব্বার স্মৃতি আগলে রাখার জন্য আম্মারে অন্ধকারে একা থাকতে হইব না আম্মা আব্বারে মনে রাখবেন আর করিম চাচা সেই স্মৃতির জায়গাটা বুঝেই বাসায়",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 850,
+      "nominalEnd": 860,
+      "audioWindowStart": 849.0,
+      "audioWindowEnd": 861.0,
+      "text": "সেই স্মৃতির জায়গাটা বুঝেই পাশে থাকবেন বিকেলে আম্মারেনিয়া বাজারে গেলাম আব্বার ছবিটার পুরনো ফ্রেমটা ভাঙা গেছিল নতুন একটা ফ্রেম কিনে ছবিটা বাঁচবে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 860,
+      "nominalEnd": 870,
+      "audioWindowStart": 859.0,
+      "audioWindowEnd": 871.0,
+      "text": "নতুন একটা ফ্রেম কিনে ছবিটা বাঁধাই করাইলাম দোকান থেকে বাইর হইয়া আম্মা ছবিটার উপর হাত বুলায়া কহিলেন দেখ তোর আব্বারে এখন কি সুন্দর দেখা যাইতেছে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 870,
+      "nominalEnd": 880,
+      "audioWindowStart": 869.0,
+      "audioWindowEnd": 881.0,
+      "text": "এখন কী সুন্দর দেখা যাইতেছে আমি কহিলাম হ হ আম্মা এবার অনেক দিন ভালো থাকব বাড়িতে আইসার ছবিটা দেয়ালে টাঙাইলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 880,
+      "nominalEnd": 890,
+      "audioWindowStart": 879.0,
+      "audioWindowEnd": 891.0,
+      "text": "আম্মা আজকে সেই নীল শাড়িটাই পরতিলেন আমি আমার দিকে তাকাইয়া কহিলাম আম্মা বিয়ের দিন তো তোমার শাড়ির আঁচলটা ঠিক করে দিতে পারি নাই",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 890,
+      "nominalEnd": 900,
+      "audioWindowStart": 889.0,
+      "audioWindowEnd": 901.0,
+      "text": "শাড়ির আঁচলটা ঠিক করে দিতে পারি নাই মন খারাপ কইরো না আম্মা আমার গালে হাতড়াইখা হাসলেন কহিলেন তখন পারিস নাই এখন তো পারিস",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 900,
+      "nominalEnd": 910,
+      "audioWindowStart": 899.0,
+      "audioWindowEnd": 911.0,
+      "text": "এখন তো পারিস আমি যত্ন কইরা আমার শাড়ীর আঁচলটা ঠিক কইরা দিলাম আম্মা আমার হাতটা ধরিয়া কহিলেন চা খাবি মা আমি চোখ মুইছে হাসলাম",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 910,
+      "nominalEnd": 920,
+      "audioWindowStart": 909.0,
+      "audioWindowEnd": 921.0,
+      "text": "আমি চোখ মুইছা হাসলাম খৈলাম খামো তবে আব্বার কাপে দিও না কিন্তু আম্মা হাইসা ফেললেন পুরনো কাপটা তাকেই থাকল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 920,
+      "nominalEnd": 930,
+      "audioWindowStart": 919.0,
+      "audioWindowEnd": 931.0,
+      "text": "কাপটা তাকেই থাকল আমার হাতে নতুন কাপটা দিলেন সন্ধ্যা নামতেছিল চা খাইতে খাইতে আমি আব্বার ছবিটার দিকে তাকাইয়া ছিলাম আমার আব্বা ছবির ভেতরে আগে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 930,
+      "nominalEnd": 940,
+      "audioWindowStart": 929.0,
+      "audioWindowEnd": 941.0,
+      "text": "আব্বা ছবির ভেতরে আগের মতোই আছেন আর আমার আম্মা ছবির বাইরে নিজের মতো করে বাঁচতেছেন সেইদিন প্রথমবার আমার মনে হইল",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    },
+    {
+      "nominalStart": 940,
+      "nominalEnd": 947.83,
+      "audioWindowStart": 939.0,
+      "audioWindowEnd": 947.83,
+      "text": "আবার আমার মনে হইল আপার জায়গায় কেউ বসে নাই আমার একা মায়ের পাশে শুধু আরেকটা চেয়ার রাখা হইছে",
+      "status": "unreviewed; clip bounds are not word or sentence timestamps"
+    }
+  ]
+}
