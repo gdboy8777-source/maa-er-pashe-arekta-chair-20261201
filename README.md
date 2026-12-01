@@ -16,3 +16,6 @@ Actual shot timing must be measured from the narration. All visual designs and s
 A conservative helper, `scripts/propose_alignment.py`, can suggest unreviewed script-to-ASR matches after the remote transcript exists. It leaves weak matches empty and must not be used to lock shot timing without audio review; it is not phoneme alignment.
 
 When a remote transcription job completes successfully, the `Draft script and ASR candidate mapping` workflow attempts to download its draft artifact and produce provisional matches automatically. If the transcription failed or this job has not completed, there are no candidate results. Its output remains an unreviewed temporary artifact.
+
+### Quality warning
+The first complete ASR returned mostly Latin transliteration and corrupt mixed-script text, and **0 of 236** script sentences matched the cautious matcher. Treat those files as diagnostic failures, not sync data. `Compare Bengali ASR models` probes medium and large-v3-turbo on the first 90 seconds remotely before any replacement full run. No automatic system output is considered verified without audio review.

@@ -7,5 +7,5 @@
 | Shot inventory and production intake | Git history | Present in verified initial commit |
 | Research, audio-debug notes, remote audio-analysis workflow | Git history | Present in verified commit 5ea71699588f78049411750753e669b7df129fd4 |
 | Extracted source panel bodies and extraction script | Git history | Pending verification of next push |
-| Automatic transcript | Actions artifact, 30-day retention | First attempt failed; repaired job running. Not a durable backup, not yet created or reviewed |
+| Diagnostic ASR and candidate output | Git history | Compute succeeded, but 0/236 sentence candidates matched and the ASR is not trustworthy. Never use for sync. Pending remote verification of backup. |
 | Approved artwork, Remotion production, final MP4 | Not yet produced | Not applicable |
