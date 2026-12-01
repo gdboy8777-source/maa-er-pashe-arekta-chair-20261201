@@ -1,0 +1,30 @@
+name: Bengali fine-tuned transcript candidates
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU transcription runtime
+        run: python -m pip install faster-whisper==1.1.1 requests==2.32.3 huggingface-hub==0.31.4 tokenizers==0.21.1
+      - name: Generate unreviewed short-window text candidates
+        env:
+          CHUNK_INDEX: ${{ matrix.chunk }}
+        run: python scripts/transcribe_bn_review.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finetuned-bengali-candidates-${{ matrix.chunk }}
+          path: bn-review/group-*.json
+          if-no-files-found: error
+          retention-days: 30

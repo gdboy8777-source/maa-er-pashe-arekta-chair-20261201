@@ -1,0 +1,30 @@
+{
+  "model": "bytx/tugstugi-medium-bn-ct2",
+  "status": "unreviewed transcription-only probe; boundaries can cut words",
+  "windows": [
+    {
+      "audioWindowStart": 0,
+      "audioWindowEnd": 10,
+      "text": "আমি নিজের আমার দ্বিতীয় বিয়েতে যাইনি আমার বিয়ের দিন সকালবেলা আমি নিজের রান্নাঘরে দাঁড়াইয়া আবার একটা পুরোনো চাইব",
+      "status": "unreviewed text only; clip bounds are not word timestamps"
+    },
+    {
+      "audioWindowStart": 154,
+      "audioWindowEnd": 164,
+      "text": "দিন হোক বা মাঝরাত হোক আব্বার ঘরের দরজা কোন দিন তোর লাইগ্যা বন্ধ পাবি না",
+      "status": "unreviewed text only; clip bounds are not word timestamps"
+    },
+    {
+      "audioWindowStart": 164,
+      "audioWindowEnd": 174,
+      "text": "দিন আমি স্বামীর বাড়ি থেকে হাসপাতালে পৌঁছানোর আগেই সব শেষ হইয়া গেল আম্মা হাসপাতালের লম্বা বারান্দার এক কোণায় চুপ চাও",
+      "status": "unreviewed text only; clip bounds are not word timestamps"
+    },
+    {
+      "audioWindowStart": 838,
+      "audioWindowEnd": 848,
+      "text": "সেইদিন আমার মনে হইল আব্বার স্মৃতি আগলে রাখার জন্য আম্মারে অন্ধকারে একা থাকতে হইব না আম্মা আব্বারে মনে রাখবেন",
+      "status": "unreviewed text only; clip bounds are not word timestamps"
+    }
+  ]
+}
