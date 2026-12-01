@@ -31,3 +31,8 @@ jobs:
           echo 'Only intake checks performed; no motion or timing QA.'
       - name: Test cautious draft matching utility
         run: python scripts/test_propose_alignment.py
+      - name: Verify provisional script and story indexes
+        run: |
+          python scripts/build_dialogue_draft.py
+          python scripts/build_sequence_outline.py
+          git diff --exit-code production/dialogue_script_draft.json production/sequence_outline_unaligned.json
