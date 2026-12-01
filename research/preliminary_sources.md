@@ -15,3 +15,10 @@ These are initial searches only, not a finished visual research board. Image lic
 - [Her Words: Storytelling with Saris, Shahidul News](https://shahidulnews.com/her-words-storytelling-with-saris/) — photographs credited to Shahidul Alam/Drik/Majority World. Rights unverified; observation only.
 
 No research-completeness claim: mandatory coverage of each principal subject, 8–12 useful photo references per category, source-page photo inspection, and additional photo research remain outstanding.
+
+## Added exploration: rural living, women and garments
+- Bengali search: বাংলাদেশ গ্রামীণ নারী ঘরে সুতির শাড়ি ছবি প্রতিবেদন
+- English search: Bangladesh village women daily life sari photojournalism
+- [গ্রামীণ নারীর সুতার কাজে রঙিন শহুরে নারী, Prothom Alo](https://www.prothomalo.com/bangladesh/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A7%87-%E0%A6%B0%E0%A6%99%E0%A6%BF%E0%A6%A8-%E0%A6%B6%E0%A6%B9%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80) — documentary article mentions rural women embroidering and wearing salwar-kameez; photo credited Mansura Hossain; license unknown.
+- [Baby Steps in the Field: Field Site Two in Bangladesh, Notre Dame](https://keough.nd.edu/news-and-events/news/baby-steps-in-the-field-field-site-two-in-bangladesh/) — field report in coastal area including real-life rural clothing and building context; location and livelihood differ from this story, so no specific detail should be assumed without independent corroboration. License unknown.
+- [Storytelling with Saris, Monica Jahan Bose](https://monicajahanbose.com/section/440821-Storytelling-with-Saris.html) — Katakhali community art and documentation; source is specific to Patuakhali district, not a general reference for all Bangladesh. License unknown.
