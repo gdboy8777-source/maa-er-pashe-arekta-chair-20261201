@@ -1,0 +1,2122 @@
+{
+  "status": "UNREVIEWED CANDIDATES ONLY — no frame timing is locked",
+  "rows": [
+    {
+      "script": "আমি নিজের আম্মার দ্বিতীয় বিয়েতে যাইনি।",
+      "candidateStartSec": 25.98,
+      "candidateEndSec": 29.18,
+      "score": 0.8684,
+      "alternativeMargin": 0.3846,
+      "asrStartSegment": 0,
+      "asrEndSegment": 0,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মার বিয়ের দিন সকালবেলা আমি নিজের রান্নাঘরে দাঁড়াইয়া আব্বার একটা পুরোনো চায়ের কাপ ধুইতেছিলাম।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3851,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "কাপটা অনেক পুরোনো।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4324,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "একপাশে একটু ফাটলও ধরছে।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3667,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "এই কাপে কেউ চা খায় না, তবু ফালাইতে মন চায় নাই।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.375,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মাঝেমধ্যে আলমারি থেইকা বাইর কইরা ধুইয়া আবার রাইখা দেই।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3864,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মনে হইত, এই ভাঙা কাপটা যতদিন আছে, আমার আব্বাও বুঝি ততদিন আমাগো বাড়িতে আছেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5913,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "সেইদিন দুপুর বারোটার দিকে আম্মা আমারে ফোন দিছিলেন।",
+      "candidateStartSec": 33.52,
+      "candidateEndSec": 37.2,
+      "score": 0.9375,
+      "alternativeMargin": 0.5027,
+      "asrStartSegment": 2,
+      "asrEndSegment": 2,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "ফোনটা কানে দিতেই ওপাশ থেইকা আম্মার গলা শুনলাম।",
+      "candidateStartSec": 37.2,
+      "candidateEndSec": 41.04,
+      "score": 0.8571,
+      "alternativeMargin": 0.4349,
+      "asrStartSegment": 3,
+      "asrEndSegment": 3,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মিতু, তুই কি আসতেছিস না মা?",
+      "candidateStartSec": 42.26,
+      "candidateEndSec": 44.64,
+      "score": 0.8235,
+      "alternativeMargin": 0.4049,
+      "asrStartSegment": 4,
+      "asrEndSegment": 4,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি জানালা দিয়া বাইরে তাকাইয়া কইলাম, না আম্মা।",
+      "candidateStartSec": 45.54,
+      "candidateEndSec": 47.98,
+      "score": 0.8293,
+      "alternativeMargin": 0.4235,
+      "asrStartSegment": 5,
+      "asrEndSegment": 5,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আজকে শরীরটা ভালো লাগতেছে না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7119,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি যাইতে পারব না।",
+      "candidateStartSec": 51.56,
+      "candidateEndSec": 53.28,
+      "score": 0.8571,
+      "alternativeMargin": 0.3071,
+      "asrStartSegment": 7,
+      "asrEndSegment": 7,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা ওপাশে কিছুক্ষণ একদম চুপ কইরা রইলেন।",
+      "candidateStartSec": 53.28,
+      "candidateEndSec": 56.88,
+      "score": 0.8462,
+      "alternativeMargin": 0.4219,
+      "asrStartSegment": 8,
+      "asrEndSegment": 8,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তারপর খুব শান্ত গলায় কইলেন, আচ্ছা।",
+      "candidateStartSec": 56.88,
+      "candidateEndSec": 59.78,
+      "score": 0.7869,
+      "alternativeMargin": 0.414,
+      "asrStartSegment": 9,
+      "asrEndSegment": 9,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "রোদের মধ্যে বাইর হওয়ার দরকার নাই।",
+      "candidateStartSec": 59.78,
+      "candidateEndSec": 63.66,
+      "score": 0.8358,
+      "alternativeMargin": 0.429,
+      "asrStartSegment": 10,
+      "asrEndSegment": 10,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পিউরে সময়মতো খাওয়াইয়া দিস।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5385,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আর শোন, ফ্রিজে মাছ রাখা আছে, তোর জামাইরে রান্না কইরা দিস।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6565,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "ফোনটা রাইখা দেওয়ার পর আমার বুকটা হু হু কইরা উঠল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6882,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "প্রচণ্ড রাগ হইতেছিল।",
+      "candidateStartSec": 76.82,
+      "candidateEndSec": 79.06,
+      "score": 0.75,
+      "alternativeMargin": 0.369,
+      "asrStartSegment": 14,
+      "asrEndSegment": 14,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "অথচ সেই রাগটা কার ওপর, আম্মার ওপর নাকি নিজের ওপর, আমি নিজেই বুঝতেছিলাম না।",
+      "candidateStartSec": 79.06,
+      "candidateEndSec": 86.92,
+      "score": 0.8138,
+      "alternativeMargin": 0.4805,
+      "asrStartSegment": 15,
+      "asrEndSegment": 16,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার আব্বার নাম আনোয়ার হোসেন।",
+      "candidateStartSec": 86.92,
+      "candidateEndSec": 89.56,
+      "score": 0.9091,
+      "alternativeMargin": 0.4364,
+      "asrStartSegment": 17,
+      "asrEndSegment": 17,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "বাজারে উনার ছোট একটা মুদি দোকান আছিল।",
+      "candidateStartSec": 89.56,
+      "candidateEndSec": 93.0,
+      "score": 0.8108,
+      "alternativeMargin": 0.3696,
+      "asrStartSegment": 18,
+      "asrEndSegment": 18,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "দোকানে তেমন লাভ হইত না, তবু আমাগো সংসার কোনোমতে চইলা যাইত।",
+      "candidateStartSec": 93.0,
+      "candidateEndSec": 98.34,
+      "score": 0.8319,
+      "alternativeMargin": 0.4695,
+      "asrStartSegment": 19,
+      "asrEndSegment": 20,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আব্বার একটা অভ্যাস আছিল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6522,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "প্রতিদিন দোকান বন্ধ কইরা বাড়ি ফেরার সময় আমার লাইগা কিছু না কিছু আনতেন।",
+      "candidateStartSec": 100.48,
+      "candidateEndSec": 105.86,
+      "score": 0.8613,
+      "alternativeMargin": 0.4645,
+      "asrStartSegment": 22,
+      "asrEndSegment": 23,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কখনো গরম জিলাপি, কখনো কমলা, কখনো ছোট একটা চকোলেট।",
+      "candidateStartSec": 105.86,
+      "candidateEndSec": 111.62,
+      "score": 0.9263,
+      "alternativeMargin": 0.5417,
+      "asrStartSegment": 24,
+      "asrEndSegment": 25,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার ছোট ভাই রাকিব একদিন গাল ফুলাইয়া আব্বারে কইছিল, আব্বা, আপার লাইগা প্রতিদিন কিছু আনো।",
+      "candidateStartSec": 111.62,
+      "candidateEndSec": 120.48,
+      "score": 0.7732,
+      "alternativeMargin": 0.3951,
+      "asrStartSegment": 26,
+      "asrEndSegment": 27,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার লাইগা আনো না ক্যান?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4091,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আব্বা হাইসা কইছিলেন, বোকা ছেলে, তোর লাইগাও তো আনি।",
+      "candidateStartSec": 120.48,
+      "candidateEndSec": 125.58,
+      "score": 0.8261,
+      "alternativeMargin": 0.4657,
+      "asrStartSegment": 28,
+      "asrEndSegment": 28,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আগে পাঞ্জাবির পকেটটা দ্যাখ।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4231,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "রাকিব পকেটে হাত ঢুকাইয়া চকোলেট পাইয়া খুশিতে লাফ দিছিল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6917,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আব্বা মানুষটাই এমন আছিলেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3768,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মুখে বেশি আদর দেখাইতেন না, কিন্তু আমাগো ছোট ছোট আবদারগুলা মনে রাখতেন।",
+      "candidateStartSec": 132.26,
+      "candidateEndSec": 141.06,
+      "score": 0.7625,
+      "alternativeMargin": 0.3963,
+      "asrStartSegment": 30,
+      "asrEndSegment": 30,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার বিয়ের দিন বিদায় দেওয়ার সময় আব্বা রিকশার হুডটা ধইরা আমার মাথায় হাত রাইখা কইছিলেন, মা রে, কখনো যদি মনে খুব কষ্ট পাস, সোজা আব্বার কাছে চইলা আসবি।",
+      "candidateStartSec": 142.0,
+      "candidateEndSec": 154.8,
+      "score": 0.8523,
+      "alternativeMargin": 0.5298,
+      "asrStartSegment": 31,
+      "asrEndSegment": 32,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "দিন হোক বা মাঝরাত হোক, আব্বার ঘরের দরজা কোনোদিন তোর লাইগা বন্ধ পাবি না।",
+      "candidateStartSec": 154.8,
+      "candidateEndSec": 161.18,
+      "score": 0.8921,
+      "alternativeMargin": 0.4496,
+      "asrStartSegment": 33,
+      "asrEndSegment": 33,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "অথচ আব্বা মারা যাওয়ার দিন আমি স্বামীর বাড়ি থেইকা হাসপাতালে পৌঁছানোর আগেই সব শেষ হইয়া গেল।",
+      "candidateStartSec": 161.18,
+      "candidateEndSec": 169.08,
+      "score": 0.8295,
+      "alternativeMargin": 0.4647,
+      "asrStartSegment": 34,
+      "asrEndSegment": 34,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা হাসপাতালের লম্বা বারান্দার এক কোণায় চুপচাপ বইসা আছিলেন।",
+      "candidateStartSec": 170.18,
+      "candidateEndSec": 176.96,
+      "score": 0.7246,
+      "alternativeMargin": 0.3172,
+      "asrStartSegment": 35,
+      "asrEndSegment": 35,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "চোখে এক ফোঁটা পানি নাই।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3902,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি আম্মারে জড়াইয়া ধইরা পাগলের মতো কানতেছিলাম।",
+      "candidateStartSec": 177.82,
+      "candidateEndSec": 181.46,
+      "score": 0.8936,
+      "alternativeMargin": 0.4819,
+      "asrStartSegment": 36,
+      "asrEndSegment": 36,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আর আম্মা ফিসফিস কইরা কইতেছিলেন, মিতু, তোর আব্বার চশমাটা আমার ব্যাগে রাইখা দিছি মা।",
+      "candidateStartSec": 181.46,
+      "candidateEndSec": 189.08,
+      "score": 0.805,
+      "alternativeMargin": 0.358,
+      "asrStartSegment": 37,
+      "asrEndSegment": 38,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "ডাঁটিটা একটু নড়বড়ে হইয়া গেছে, তুই একটু দেইখা রাখিস।",
+      "candidateStartSec": 189.08,
+      "candidateEndSec": 193.6,
+      "score": 0.7843,
+      "alternativeMargin": 0.4207,
+      "asrStartSegment": 39,
+      "asrEndSegment": 40,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা তখনো বিশ্বাস করতে পারতেছিলেন না যে মানুষটার আর কোনোদিন চশমার দরকার হইবো না।",
+      "candidateStartSec": 193.6,
+      "candidateEndSec": 200.58,
+      "score": 0.8519,
+      "alternativeMargin": 0.4519,
+      "asrStartSegment": 41,
+      "asrEndSegment": 42,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আব্বা মারা যাওয়ার পর দোকানটা শেষ পর্যন্ত বিক্রিই কইরা দিতে হইল।",
+      "candidateStartSec": 201.34,
+      "candidateEndSec": 205.36,
+      "score": 0.7244,
+      "alternativeMargin": 0.3635,
+      "asrStartSegment": 43,
+      "asrEndSegment": 43,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "রাকিব চাকরির জন্য ঢাকায় চইলা গেল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7188,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমিও নিজের সংসার আর মেয়ে পিউরে নিয়া ব্যস্ত হইয়া পড়লাম।",
+      "candidateStartSec": 209.06,
+      "candidateEndSec": 212.42,
+      "score": 0.7818,
+      "alternativeMargin": 0.4228,
+      "asrStartSegment": 45,
+      "asrEndSegment": 45,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "গ্রামের সেই পুরোনো বাড়িতে আম্মা একদম একা হইয়া গেলেন।",
+      "candidateStartSec": 213.5,
+      "candidateEndSec": 216.46,
+      "score": 0.84,
+      "alternativeMargin": 0.4468,
+      "asrStartSegment": 46,
+      "asrEndSegment": 46,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "প্রথম দিকে আমি প্রায় প্রতি সপ্তাহেই যাইতাম।",
+      "candidateStartSec": 217.34,
+      "candidateEndSec": 220.08,
+      "score": 0.9412,
+      "alternativeMargin": 0.5111,
+      "asrStartSegment": 47,
+      "asrEndSegment": 47,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পরে মাসে একবার, কখনো দুই মাসে একবার।",
+      "candidateStartSec": 220.08,
+      "candidateEndSec": 224.0,
+      "score": 0.8986,
+      "alternativeMargin": 0.47,
+      "asrStartSegment": 48,
+      "asrEndSegment": 48,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা কখনো অভিযোগ করতেন না।",
+      "candidateStartSec": 224.0,
+      "candidateEndSec": 226.56,
+      "score": 0.766,
+      "alternativeMargin": 0.3076,
+      "asrStartSegment": 49,
+      "asrEndSegment": 49,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "শুধু বর্ষাকালে ঝড়-বৃষ্টি হইলে আম্মার লাইগা মনটা পোড়াত।",
+      "candidateStartSec": 226.56,
+      "candidateEndSec": 230.98,
+      "score": 0.7593,
+      "alternativeMargin": 0.42,
+      "asrStartSegment": 50,
+      "asrEndSegment": 50,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "এক রাতে বাইরে তুমুল বৃষ্টি।",
+      "candidateStartSec": 232.18,
+      "candidateEndSec": 233.88,
+      "score": 0.8302,
+      "alternativeMargin": 0.4199,
+      "asrStartSegment": 51,
+      "asrEndSegment": 51,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি ফোন দিয়া জিগাইলাম, আম্মা, কারেন্ট আছে?",
+      "candidateStartSec": 233.88,
+      "candidateEndSec": 239.9,
+      "score": 0.7347,
+      "alternativeMargin": 0.3229,
+      "asrStartSegment": 52,
+      "asrEndSegment": 53,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "একা অন্ধকারে কী করো?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4286,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মা কইলেন, অন্ধকারে বইসা বৃষ্টির শব্দ শুনি মা।",
+      "candidateStartSec": 239.9,
+      "candidateEndSec": 244.78,
+      "score": 0.814,
+      "alternativeMargin": 0.4062,
+      "asrStartSegment": 54,
+      "asrEndSegment": 54,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "টিনের চালে কী সুন্দর শব্দ হয়।",
+      "candidateStartSec": 244.78,
+      "candidateEndSec": 247.6,
+      "score": 0.7857,
+      "alternativeMargin": 0.4566,
+      "asrStartSegment": 55,
+      "asrEndSegment": 55,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "ভালোই আছি।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3636,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "তুই পিউয়ের গায়ের কাঁথাটা ঠিকমতো দিয়া ঘুমাইস।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6165,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "দেখতে দেখতে আট বছর চইলা গেল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4211,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "একদিন আম্মা ফোন কইরা বাড়িতে ডাকলেন।",
+      "candidateStartSec": 255.62,
+      "candidateEndSec": 258.18,
+      "score": 0.8824,
+      "alternativeMargin": 0.4824,
+      "asrStartSegment": 57,
+      "asrEndSegment": 57,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "গিয়া দেখি, উঠানে বইসা শাক বাছতেছেন।",
+      "candidateStartSec": 258.94,
+      "candidateEndSec": 261.72,
+      "score": 0.8406,
+      "alternativeMargin": 0.4722,
+      "asrStartSegment": 58,
+      "asrEndSegment": 58,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমারে চা বানাইয়া দিলেন।",
+      "candidateStartSec": 262.46,
+      "candidateEndSec": 263.84,
+      "score": 0.9091,
+      "alternativeMargin": 0.351,
+      "asrStartSegment": 59,
+      "asrEndSegment": 59,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি বারান্দায় বইসা চা খাইতেছি, এমন সময় আম্মা মেঝেতে বইসা নিচু গলায় কইলেন, মিতু, একটা কথা কইব মা।",
+      "candidateStartSec": 263.84,
+      "candidateEndSec": 273.68,
+      "score": 0.7761,
+      "alternativeMargin": 0.3903,
+      "asrStartSegment": 60,
+      "asrEndSegment": 62,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তুই রাগ করিস না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.44,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি কইলাম, কী হইছে আম্মা?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5085,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মা শাড়ির আঁচলটা আঙুলে পেঁচাইতে পেঁচাইতে কইলেন, আমি আবার বিয়া করার কথা ভাবতেছি।",
+      "candidateStartSec": 273.68,
+      "candidateEndSec": 283.52,
+      "score": 0.776,
+      "alternativeMargin": 0.3405,
+      "asrStartSegment": 63,
+      "asrEndSegment": 64,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কথাটা শুইনা আমার হাতের চায়ের কাপটা প্রায় পইড়া যাইতেছিল।",
+      "candidateStartSec": 284.62,
+      "candidateEndSec": 287.56,
+      "score": 0.8364,
+      "alternativeMargin": 0.4685,
+      "asrStartSegment": 65,
+      "asrEndSegment": 65,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি তীক্ষ্ণ গলায় কইলাম, কী কইলা তুমি?",
+      "candidateStartSec": 287.56,
+      "candidateEndSec": 290.26,
+      "score": 0.75,
+      "alternativeMargin": 0.3093,
+      "asrStartSegment": 66,
+      "asrEndSegment": 67,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা মাটির দিকে তাকাইয়া কইলেন, বাজারে স্টেশনারির দোকান আছে না?",
+      "candidateStartSec": 290.26,
+      "candidateEndSec": 295.18,
+      "score": 0.8908,
+      "alternativeMargin": 0.4398,
+      "asrStartSegment": 68,
+      "asrEndSegment": 69,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "করিম সাহেব।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "উনার স্ত্রী মারা গেছেন অনেক দিন হইছে।",
+      "candidateStartSec": 296.32,
+      "candidateEndSec": 299.34,
+      "score": 0.8,
+      "alternativeMargin": 0.3556,
+      "asrStartSegment": 71,
+      "asrEndSegment": 71,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "একটা মেয়ে আছে, বিয়া হইয়া গেছে।",
+      "candidateStartSec": 299.34,
+      "candidateEndSec": 302.08,
+      "score": 0.7541,
+      "alternativeMargin": 0.3299,
+      "asrStartSegment": 72,
+      "asrEndSegment": 72,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মানুষটা একা।",
+      "candidateStartSec": 302.08,
+      "candidateEndSec": 303.94,
+      "score": 0.9565,
+      "alternativeMargin": 0.4422,
+      "asrStartSegment": 73,
+      "asrEndSegment": 73,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তাই ভাবতেছি...",
+      "candidateStartSec": 303.94,
+      "candidateEndSec": 305.52,
+      "score": 0.8182,
+      "alternativeMargin": 0.4545,
+      "asrStartSegment": 74,
+      "asrEndSegment": 74,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি চিৎকার কইরা কইলাম, আব্বা মারা যাওয়ার পর তুমি আবার বিয়া করবা আম্মা?",
+      "candidateStartSec": 306.16,
+      "candidateEndSec": 310.18,
+      "score": 0.7591,
+      "alternativeMargin": 0.3833,
+      "asrStartSegment": 75,
+      "asrEndSegment": 76,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তোমার বয়স হইছে খেয়াল আছে?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6809,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মা শান্ত গলায় কইলেন, তোর আব্বা মারা গেছে আট বছর হইছে মা।",
+      "candidateStartSec": 311.72,
+      "candidateEndSec": 317.62,
+      "score": 0.807,
+      "alternativeMargin": 0.4028,
+      "asrStartSegment": 78,
+      "asrEndSegment": 80,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আট বছর হইছে তো কী হইছে!",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6087,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আব্বারে ভুইলা গেছ?",
+      "candidateStartSec": 333.32,
+      "candidateEndSec": 341.7,
+      "score": 0.8,
+      "alternativeMargin": 0.3625,
+      "asrStartSegment": 82,
+      "asrEndSegment": 82,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমরা কি তোমার খোঁজ রাখি না?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4255,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "রাকিব তো প্রতি মাসে বিকাশে টাকা পাঠায়।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4407,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমিও তো আসি।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5625,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মা এবার মুখ তুইলা আমার দিকে তাকাইলেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4694,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "কইলেন, বিকাশের টাকা দিয়া কি কথা কওয়া যায় মা?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4486,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মাগরিবের আজানের পর এই বাড়িটায় যখন অন্ধকার নামে, তখন ওই টাকাগুলা কি আমারে জিগায়—আমেনা, তোমার শরীরটা আজকে কেমন?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3563,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "তুই মাসে একদিন আসিস, রাকিব আসে ঈদে।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4928,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "বছরের বাকি দিনগুলা আমি এই বড় ঘরে কার লগে কথা কইয়া কাটাই, তোরা কোনোদিন হিসাব করছিস?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4691,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি কোনো উত্তর দিতে পারলাম না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6027,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "রাগ কইরা সেইদিন ভাত না খাইয়াই বাসায় চইলা আসলাম।",
+      "candidateStartSec": 357.86,
+      "candidateEndSec": 360.66,
+      "score": 0.8182,
+      "alternativeMargin": 0.3921,
+      "asrStartSegment": 85,
+      "asrEndSegment": 85,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "রাইতে আমার স্বামী মাহবুবরে সব কইলাম।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5455,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মাহবুব সবটা শুইনা কইল, মিতু, ঠান্ডা মাথায় ভাবো।",
+      "candidateStartSec": 364.36,
+      "candidateEndSec": 369.4,
+      "score": 0.809,
+      "alternativeMargin": 0.409,
+      "asrStartSegment": 87,
+      "asrEndSegment": 88,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তোমার আম্মা মানুষটারে কতদিন ধইরা চেনেন?",
+      "candidateStartSec": 369.4,
+      "candidateEndSec": 372.24,
+      "score": 0.8378,
+      "alternativeMargin": 0.4311,
+      "asrStartSegment": 89,
+      "asrEndSegment": 89,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আগে মানুষটারে একটু জানো।",
+      "candidateStartSec": 372.24,
+      "candidateEndSec": 374.22,
+      "score": 0.8085,
+      "alternativeMargin": 0.3348,
+      "asrStartSegment": 90,
+      "asrEndSegment": 90,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি রাগ কইরা কইলাম, তুমিও চাও আম্মা এই বয়সে বিয়া করুক?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5684,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মাহবুব কইল, আমি কী চাই সেইটা বড় কথা না।",
+      "candidateStartSec": 379.12,
+      "candidateEndSec": 383.24,
+      "score": 0.72,
+      "alternativeMargin": 0.2072,
+      "asrStartSegment": 93,
+      "asrEndSegment": 94,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তোমার আম্মা একজন মানুষ, উনি কী চান সেটাও একটু ভাবো।",
+      "candidateStartSec": 383.24,
+      "candidateEndSec": 387.56,
+      "score": 0.75,
+      "alternativeMargin": 0.328,
+      "asrStartSegment": 95,
+      "asrEndSegment": 96,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পরদিন ছোট ভাই রাকিবরে ঢাকায় ফোন দিলাম।",
+      "candidateStartSec": 387.56,
+      "candidateEndSec": 390.8,
+      "score": 0.8205,
+      "alternativeMargin": 0.3681,
+      "asrStartSegment": 97,
+      "asrEndSegment": 97,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সব শুইনা রাকিব কইল, আপা, আম্মারে বুঝাও।",
+      "candidateStartSec": 390.8,
+      "candidateEndSec": 395.22,
+      "score": 0.8611,
+      "alternativeMargin": 0.4502,
+      "asrStartSegment": 98,
+      "asrEndSegment": 99,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সমাজে মুখ থাকব না।",
+      "candidateStartSec": 395.22,
+      "candidateEndSec": 397.46,
+      "score": 0.9143,
+      "alternativeMargin": 0.4753,
+      "asrStartSegment": 100,
+      "asrEndSegment": 100,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি তো টাকা পাঠাইতেছি, দরকার হইলে আরও পাঠামু।",
+      "candidateStartSec": 397.46,
+      "candidateEndSec": 400.6,
+      "score": 0.8506,
+      "alternativeMargin": 0.3256,
+      "asrStartSegment": 101,
+      "asrEndSegment": 102,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "রাকিবের কথা শুইনা আমার হঠাৎ মন খারাপ হইয়া গেল।",
+      "candidateStartSec": 401.98,
+      "candidateEndSec": 405.24,
+      "score": 0.7955,
+      "alternativeMargin": 0.3955,
+      "asrStartSegment": 103,
+      "asrEndSegment": 103,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "জিগাইলাম, রাকিব, তুই শেষ কবে আম্মার লগে বইসা দুপুরের ভাত খাইছিস মনে আছে?",
+      "candidateStartSec": 405.24,
+      "candidateEndSec": 413.46,
+      "score": 0.8321,
+      "alternativeMargin": 0.4637,
+      "asrStartSegment": 104,
+      "asrEndSegment": 104,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "রাকিব চুপ হইয়া গেল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6087,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "তারপর কইল, আমি তো ঢাকায় থাকি আপা, ছুটি পাওয়া যায় না।",
+      "candidateStartSec": 417.74,
+      "candidateEndSec": 421.32,
+      "score": 0.764,
+      "alternativeMargin": 0.4004,
+      "asrStartSegment": 106,
+      "asrEndSegment": 106,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি আর কথা বাড়াইলাম না।",
+      "candidateStartSec": 422.44,
+      "candidateEndSec": 424.1,
+      "score": 0.8936,
+      "alternativeMargin": 0.3673,
+      "asrStartSegment": 107,
+      "asrEndSegment": 107,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কারণ দোষ তো আমারও।",
+      "candidateStartSec": 424.1,
+      "candidateEndSec": 426.34,
+      "score": 0.8235,
+      "alternativeMargin": 0.511,
+      "asrStartSegment": 108,
+      "asrEndSegment": 108,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমিও তো নিজের সংসার নিয়া ব্যস্ত।",
+      "candidateStartSec": 426.34,
+      "candidateEndSec": 429.06,
+      "score": 0.7869,
+      "alternativeMargin": 0.4039,
+      "asrStartSegment": 109,
+      "asrEndSegment": 109,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কিছুদিন পর করিম সাহেবরে সামনাসামনি দেখলাম।",
+      "candidateStartSec": 430.48,
+      "candidateEndSec": 433.34,
+      "score": 0.8736,
+      "alternativeMargin": 0.419,
+      "asrStartSegment": 110,
+      "asrEndSegment": 110,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মার বাড়িতে গিয়া দেখি উনি বারান্দায় বইসা আছেন।",
+      "candidateStartSec": 433.34,
+      "candidateEndSec": 436.68,
+      "score": 0.8333,
+      "alternativeMargin": 0.2984,
+      "asrStartSegment": 111,
+      "asrEndSegment": 111,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "চোখে মোটা চশমা, মাথার চুল পাকা।",
+      "candidateStartSec": 436.68,
+      "candidateEndSec": 439.58,
+      "score": 0.9123,
+      "alternativeMargin": 0.4956,
+      "asrStartSegment": 112,
+      "asrEndSegment": 112,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "উনি আমার আব্বারও পরিচিত আছিলেন।",
+      "candidateStartSec": 439.58,
+      "candidateEndSec": 442.18,
+      "score": 0.8333,
+      "alternativeMargin": 0.4103,
+      "asrStartSegment": 113,
+      "asrEndSegment": 113,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমারে দেইখা উনি একটু ঘাবড়াইয়া গেলেন।",
+      "candidateStartSec": 442.18,
+      "candidateEndSec": 444.7,
+      "score": 0.8767,
+      "alternativeMargin": 0.4076,
+      "asrStartSegment": 114,
+      "asrEndSegment": 114,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কপালের ঘাম মুছতে মুছতে কইলেন, মিতু মা, ভালো আছো?",
+      "candidateStartSec": 444.7,
+      "candidateEndSec": 449.8,
+      "score": 0.9565,
+      "alternativeMargin": 0.517,
+      "asrStartSegment": 115,
+      "asrEndSegment": 116,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি সালাম দিলাম।",
+      "candidateStartSec": 449.8,
+      "candidateEndSec": 451.78,
+      "score": 1.0,
+      "alternativeMargin": 0.6316,
+      "asrStartSegment": 117,
+      "asrEndSegment": 117,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মানুষটা কানে একটু কম শোনেন।",
+      "candidateStartSec": 451.78,
+      "candidateEndSec": 454.24,
+      "score": 0.9057,
+      "alternativeMargin": 0.4749,
+      "asrStartSegment": 118,
+      "asrEndSegment": 118,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা ভিতরে গেলে উনি অপরাধীর মতো গলায় কইলেন, মা, তোমার আম্মারে আমি খুব সম্মান করি।",
+      "candidateStartSec": 454.24,
+      "candidateEndSec": 461.56,
+      "score": 0.8987,
+      "alternativeMargin": 0.5136,
+      "asrStartSegment": 119,
+      "asrEndSegment": 120,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "বয়সকালে মানুষের একটা কথা কওয়ার সঙ্গী লাগে।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7073,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমার তো ভুলো মন, চশমা মাথায় দিয়া সারা ঘর খুঁজি।",
+      "candidateStartSec": 465.5,
+      "candidateEndSec": 470.0,
+      "score": 0.8667,
+      "alternativeMargin": 0.4348,
+      "asrStartSegment": 122,
+      "asrEndSegment": 122,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তোমার আম্মা আমারে বকাঝকা করে, আমার শুনতে ভালো লাগে।",
+      "candidateStartSec": 470.0,
+      "candidateEndSec": 474.78,
+      "score": 0.8958,
+      "alternativeMargin": 0.4361,
+      "asrStartSegment": 123,
+      "asrEndSegment": 123,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "উনি রাজি থাকলে বাকি জীবনটা একসঙ্গে কাটাইতে চাই।",
+      "candidateStartSec": 474.78,
+      "candidateEndSec": 478.9,
+      "score": 0.8817,
+      "alternativeMargin": 0.51,
+      "asrStartSegment": 124,
+      "asrEndSegment": 124,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি সরাসরি কইলাম, আমার আব্বার জায়গা কিন্তু আপনি কোনোদিন নিতে পারবেন না।",
+      "candidateStartSec": 478.9,
+      "candidateEndSec": 484.5,
+      "score": 0.9014,
+      "alternativeMargin": 0.487,
+      "asrStartSegment": 125,
+      "asrEndSegment": 125,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তিনি মৃদু হাইসা কইলেন, আরে না মা, আনোয়ার ভাইয়ের জায়গা নিতে যামু ক্যান?",
+      "candidateStartSec": 494.02,
+      "candidateEndSec": 503.92,
+      "score": 0.8777,
+      "alternativeMargin": 0.4866,
+      "asrStartSegment": 126,
+      "asrEndSegment": 126,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "উনি হইলেন বটগাছ।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3158,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "প্রত্যেক মানুষের জায়গা আলাদা।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4478,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি শুধু বারান্দার এক কোণায় একটু বইসা থাকতে চাই।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4494,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মানুষটার কথায় কোনো প্যাঁচ আছিল না, তবু আমি মন থেইকা মাইনা নিতে পারলাম না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4162,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "ফেরার পথে করিম সাহেবের মেয়ে শিউলির লগে দেখা হইল।",
+      "candidateStartSec": 504.6,
+      "candidateEndSec": 507.5,
+      "score": 0.8421,
+      "alternativeMargin": 0.4978,
+      "asrStartSegment": 127,
+      "asrEndSegment": 127,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সে আমার হাত ধইরা কইল, আপা, আপনারও কি আব্বার বিয়া মাইনা নিতে কষ্ট হইতেছে?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3867,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি অবাক হইয়া কইলাম, তোমারও কষ্ট হইতেছে?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3654,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "শিউলির চোখ ছলছল কইরা উঠল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3478,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "কইল, আম্মা মারা যাওয়ার পর আব্বা একাই আছিল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি চাই আব্বা ভালো থাকুক।",
+      "candidateStartSec": 524.28,
+      "candidateEndSec": 526.26,
+      "score": 0.8085,
+      "alternativeMargin": 0.3673,
+      "asrStartSegment": 129,
+      "asrEndSegment": 129,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কিন্তু জানেন আপা, ঘরের কোণায় আমার আম্মার একটা পুরোনো সেলাই মেশিন আছে।",
+      "candidateStartSec": 526.26,
+      "candidateEndSec": 532.76,
+      "score": 0.8636,
+      "alternativeMargin": 0.4406,
+      "asrStartSegment": 130,
+      "asrEndSegment": 130,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি বাবার বাড়িতে গেলে ওইটার পাশে বইসা থাকি।",
+      "candidateStartSec": 534.0,
+      "candidateEndSec": 536.92,
+      "score": 0.8506,
+      "alternativeMargin": 0.4458,
+      "asrStartSegment": 131,
+      "asrEndSegment": 131,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মনে হয় আম্মা এখনো বইসা সেলাই করতেছে।",
+      "candidateStartSec": 538.0,
+      "candidateEndSec": 540.76,
+      "score": 0.8056,
+      "alternativeMargin": 0.3845,
+      "asrStartSegment": 132,
+      "asrEndSegment": 132,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "নতুন মানুষ আইলে যদি আম্মার সেই মেশিনটা ফালাইয়া দেয়?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6723,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি চুপ কইরা রইলাম।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3765,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমার আব্বার ভাঙা চায়ের কাপটার কথা মনে পড়ল।",
+      "candidateStartSec": 550.35,
+      "candidateEndSec": 553.45,
+      "score": 0.8571,
+      "alternativeMargin": 0.3899,
+      "asrStartSegment": 134,
+      "asrEndSegment": 134,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "শিউলির হাতটা ধইরা কইলাম, ফালাইবো না শিউলি।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6286,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমারও ঠিক একই রকম লাগে।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4598,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "সেইদিন বুঝলাম, হারানোর ভয়টা দুই পাশেই সমান।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6486,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মার বিয়ের তারিখ ঠিক হইল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4516,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "বিয়ের আগের দিন রাইতে আম্মা ফোন দিয়া কইলেন, মিতু, কালকে সকাল সকাল একটু আসিস মা।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6979,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "করিম সাহেব একটা নীল শাড়ি কিন্যা দিছেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5179,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "নিজের হাতে পড়লে আঁচলের কুঁচিটা ভালো হয় না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5571,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "তুই আইসা একটু ঠিক কইরা দিস।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমার গলাটা দলা পাকাইয়া আসল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6071,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "তবু কইলাম, দেখি আম্মা।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3673,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "পরদিন সকালে আমি গেলাম না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6061,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আব্বার ছবিটার সামনে বইসা রইলাম।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4444,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মনে হইতেছিল, আমি যদি আম্মার বিয়েতে যাই, তাহলে আব্বারে কষ্ট দেওয়া হইবো।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5955,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "রাকিবও ঢাকা থেইকা আসল না, ফোনে শুভেচ্ছা জানাইল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4545,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "সেইদিন দুপুরে আম্মার বিয়া হইয়া গেল।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5128,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "পরে একটা ছবি দেখছিলাম।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4286,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আম্মা নীল শাড়ি পইরা বইসা আছেন, আঁচলটা অগোছালো।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4468,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "পাশে করিম সাহেব।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3529,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "ছবিতে আম্মারে একদমই হাসতে দেখা গেল না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4286,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "বিয়ের পর করিম সাহেব আম্মার এই বাড়িতেই চইলা আসলেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5111,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "মাঝখানে কিছুদিন আমি কোনো যোগাযোগ করলাম না।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4333,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "একদিন বিকেলে আমার মেয়ে পিউ আমারে জিগাইল, আম্মু, নানু এখন আর আমাগো বাসায় আসে না ক্যান?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.3858,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি কইলাম, নানুর নতুন সংসার হইছে মা।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4928,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "পিউ বড় বড় চোখ তুইলা কইল, নতুন সংসার হইলে কি পুরোনো মানুষদের ভুইলা যাইতে হয় আম্মু?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5031,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "নানু কি এখন আর আমার নানু নাই?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4571,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "বাচ্চা মেয়ের কথাটা আমার বুকে তীরের মতো বিঁধল।",
+      "candidateStartSec": 656.54,
+      "candidateEndSec": 659.5,
+      "score": 0.747,
+      "alternativeMargin": 0.3792,
+      "asrStartSegment": 145,
+      "asrEndSegment": 145,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আসলেই তো, আমি নিজেই কি সেই ভুলটা করতেছি না?",
+      "candidateStartSec": 660.3,
+      "candidateEndSec": 663.78,
+      "score": 0.8333,
+      "alternativeMargin": 0.4026,
+      "asrStartSegment": 146,
+      "asrEndSegment": 146,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পরদিন সকালেই পিউরে নিয়া আম্মার বাড়িতে গেলাম।",
+      "candidateStartSec": 664.52,
+      "candidateEndSec": 667.24,
+      "score": 0.8046,
+      "alternativeMargin": 0.3157,
+      "asrStartSegment": 147,
+      "asrEndSegment": 147,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "বারান্দায় উঠতেই দেখি, আব্বার ছবিটা আগের জায়গাতেই টাঙানো আছে।",
+      "candidateStartSec": 667.24,
+      "candidateEndSec": 672.76,
+      "score": 0.8333,
+      "alternativeMargin": 0.4032,
+      "asrStartSegment": 148,
+      "asrEndSegment": 149,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "নিচের তাকে আব্বার পুরোনো চায়ের কাপ।",
+      "candidateStartSec": 673.6,
+      "candidateEndSec": 676.42,
+      "score": 0.9254,
+      "alternativeMargin": 0.5576,
+      "asrStartSegment": 150,
+      "asrEndSegment": 150,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আর তার পাশেই নতুন একটা নীল কাপ।",
+      "candidateStartSec": 676.42,
+      "candidateEndSec": 680.9,
+      "score": 0.8525,
+      "alternativeMargin": 0.4217,
+      "asrStartSegment": 151,
+      "asrEndSegment": 151,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আমারে দেইখা তাড়াতাড়ি আগাইয়া আসলেন।",
+      "candidateStartSec": 680.9,
+      "candidateEndSec": 684.12,
+      "score": 0.8,
+      "alternativeMargin": 0.3211,
+      "asrStartSegment": 152,
+      "asrEndSegment": 152,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মুখে কোনো অভিযোগ নাই।",
+      "candidateStartSec": 684.12,
+      "candidateEndSec": 686.24,
+      "score": 0.7692,
+      "alternativeMargin": 0.4409,
+      "asrStartSegment": 153,
+      "asrEndSegment": 153,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পিউরে কোলে নিলেন, আমারে চা দিলেন।",
+      "candidateStartSec": 686.24,
+      "candidateEndSec": 689.62,
+      "score": 0.9,
+      "alternativeMargin": 0.4062,
+      "asrStartSegment": 154,
+      "asrEndSegment": 154,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি জিগাইলাম, আম্মা, আব্বার কাপটা এখনো রাখছ?",
+      "candidateStartSec": 689.62,
+      "candidateEndSec": 695.28,
+      "score": 0.8395,
+      "alternativeMargin": 0.4621,
+      "asrStartSegment": 155,
+      "asrEndSegment": 155,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা কইলেন, রাখমু না ক্যান?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5938,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "ওইটা তোর আব্বার কাপ।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.4444,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি পাশের নতুন কাপটার দিকে তাকাইলাম।",
+      "candidateStartSec": 700.68,
+      "candidateEndSec": 703.96,
+      "score": 0.9429,
+      "alternativeMargin": 0.5429,
+      "asrStartSegment": 157,
+      "asrEndSegment": 157,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা একটু লজ্জা পাইয়া হাসলেন।",
+      "candidateStartSec": 703.96,
+      "candidateEndSec": 706.5,
+      "score": 0.8475,
+      "alternativeMargin": 0.4475,
+      "asrStartSegment": 158,
+      "asrEndSegment": 158,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কইলেন, এইটা তোর চাচার।",
+      "candidateStartSec": 706.5,
+      "candidateEndSec": 709.4,
+      "score": 0.8718,
+      "alternativeMargin": 0.4507,
+      "asrStartSegment": 159,
+      "asrEndSegment": 159,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "উনার ডায়াবেটিস তো, আমার কাপ থেইকা চা খাইলেই চিল্লাপাল্লা করেন, কয় চায়ে এত চিনি দিছ ক্যান!",
+      "candidateStartSec": 709.4,
+      "candidateEndSec": 715.98,
+      "score": 0.7929,
+      "alternativeMargin": 0.4596,
+      "asrStartSegment": 160,
+      "asrEndSegment": 161,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কথাটা শুইনা আমি হাইসা ফেললাম।",
+      "candidateStartSec": 715.98,
+      "candidateEndSec": 718.64,
+      "score": 0.9123,
+      "alternativeMargin": 0.4861,
+      "asrStartSegment": 162,
+      "asrEndSegment": 162,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "অনেক দিন পর আম্মার বাড়িতে বইসা মন খুইলা হাসলাম।",
+      "candidateStartSec": 718.64,
+      "candidateEndSec": 723.22,
+      "score": 0.913,
+      "alternativeMargin": 0.4806,
+      "asrStartSegment": 163,
+      "asrEndSegment": 163,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সন্ধ্যায় করিম সাহেব বাজার থেইকা ফিরলেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7042,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "হাতে পিউয়ের লাইগা একটা ছোট পুতুল।",
+      "candidateStartSec": 726.28,
+      "candidateEndSec": 729.42,
+      "score": 0.8615,
+      "alternativeMargin": 0.4573,
+      "asrStartSegment": 165,
+      "asrEndSegment": 165,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "বাজারের ব্যাগটা রাখতেই আম্মা রান্নাঘর থেইকা কইলেন, শুনেন, বাজার থেইকা কাঁচা মরিচ আনতে কইছিলাম, আনেন নাই ক্যান?",
+      "candidateStartSec": 729.42,
+      "candidateEndSec": 737.4,
+      "score": 0.8218,
+      "alternativeMargin": 0.478,
+      "asrStartSegment": 166,
+      "asrEndSegment": 167,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "করিম সাহেব মাথা চুলকাইয়া কইলেন, হায় হায়, আজকেও ভুইলা গেছি?",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6195,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "দোকানে ভিড় আছিল তো আমেনা, মনে আছিল না।",
+      "candidateStartSec": 742.58,
+      "candidateEndSec": 746.24,
+      "score": 0.88,
+      "alternativeMargin": 0.3762,
+      "asrStartSegment": 170,
+      "asrEndSegment": 170,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা কইলেন, আপনারে দিয়া কোনো কাজই ঠিকমতো হয় না।",
+      "candidateStartSec": 746.24,
+      "candidateEndSec": 750.02,
+      "score": 0.8842,
+      "alternativeMargin": 0.3799,
+      "asrStartSegment": 171,
+      "asrEndSegment": 171,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "দুইজনের খুনসুটি দেইখা আমি হাসলাম।",
+      "candidateStartSec": 750.94,
+      "candidateEndSec": 753.08,
+      "score": 0.8308,
+      "alternativeMargin": 0.4671,
+      "asrStartSegment": 172,
+      "asrEndSegment": 172,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আব্বার লগেও আম্মা এমন করেই কথা কইতেন।",
+      "candidateStartSec": 753.08,
+      "candidateEndSec": 756.62,
+      "score": 0.9014,
+      "alternativeMargin": 0.4186,
+      "asrStartSegment": 173,
+      "asrEndSegment": 173,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সেইদিন বুঝলাম, আম্মার হাসিটা আগের মতোই আছে, শুধু মানুষটা পাশে বদলাইছে।",
+      "candidateStartSec": 756.62,
+      "candidateEndSec": 762.96,
+      "score": 0.9104,
+      "alternativeMargin": 0.5283,
+      "asrStartSegment": 174,
+      "asrEndSegment": 174,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মাসখানেক পর আব্বার মৃত্যুবার্ষিকী আসল।",
+      "candidateStartSec": 764.74,
+      "candidateEndSec": 767.24,
+      "score": 0.7778,
+      "alternativeMargin": 0.4049,
+      "asrStartSegment": 175,
+      "asrEndSegment": 175,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সকালে আম্মার বাড়িতে গিয়া দেখি, আব্বার ছবির সামনে গন্ধরাজ ফুলের মালা রাখা।",
+      "candidateStartSec": 767.24,
+      "candidateEndSec": 772.88,
+      "score": 0.8531,
+      "alternativeMargin": 0.4054,
+      "asrStartSegment": 176,
+      "asrEndSegment": 176,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "করিম সাহেব উঠানে বইসা ছিলেন।",
+      "candidateStartSec": 772.88,
+      "candidateEndSec": 775.3,
+      "score": 0.8302,
+      "alternativeMargin": 0.3812,
+      "asrStartSegment": 177,
+      "asrEndSegment": 177,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমারে দেইখা আস্তে কইলেন, মিতু মা, ভিতরে যাও।",
+      "candidateStartSec": 775.3,
+      "candidateEndSec": 779.62,
+      "score": 0.8675,
+      "alternativeMargin": 0.296,
+      "asrStartSegment": 178,
+      "asrEndSegment": 179,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তোমরা মা-মেয়ে আজকে কথা কও।",
+      "candidateStartSec": 779.62,
+      "candidateEndSec": 781.88,
+      "score": 0.8571,
+      "alternativeMargin": 0.4385,
+      "asrStartSegment": 180,
+      "asrEndSegment": 180,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি দোকানে যাইতেছি।",
+      "candidateStartSec": 781.88,
+      "candidateEndSec": 783.58,
+      "score": 0.8108,
+      "alternativeMargin": 0.3371,
+      "asrStartSegment": 181,
+      "asrEndSegment": 181,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "এই বইলা মানুষটা আস্তে কইরা বাইর হইয়া গেলেন।",
+      "candidateStartSec": 783.58,
+      "candidateEndSec": 787.5,
+      "score": 0.8989,
+      "alternativeMargin": 0.4405,
+      "asrStartSegment": 182,
+      "asrEndSegment": 182,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি আম্মার পাশে গিয়া বসলাম।",
+      "candidateStartSec": 788.4,
+      "candidateEndSec": 790.4,
+      "score": 0.8148,
+      "alternativeMargin": 0.2286,
+      "asrStartSegment": 183,
+      "asrEndSegment": 183,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আব্বার ছবির দিকে তাকাইয়া কইলেন, তোর আব্বা যেদিন মারা গেল, সকালে বাজারে যাওয়ার আগে চা চাইছিল।",
+      "candidateStartSec": 790.4,
+      "candidateEndSec": 798.66,
+      "score": 0.8125,
+      "alternativeMargin": 0.3325,
+      "asrStartSegment": 184,
+      "asrEndSegment": 186,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "চায়ে চিনি বেশি হইছিল।",
+      "candidateStartSec": 798.66,
+      "candidateEndSec": 801.04,
+      "score": 0.8,
+      "alternativeMargin": 0.4585,
+      "asrStartSegment": 187,
+      "asrEndSegment": 187,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "খাইয়া আমারে হাইসা কইছিল—আমেনা, আজকে চা এত মিষ্টি ক্যান?",
+      "candidateStartSec": 801.04,
+      "candidateEndSec": 806.64,
+      "score": 0.8491,
+      "alternativeMargin": 0.3542,
+      "asrStartSegment": 188,
+      "asrEndSegment": 189,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কথাটা কইয়া আম্মা আঁচলে চোখ মুছলেন, আমরাও একটু হাসলাম।",
+      "candidateStartSec": 806.64,
+      "candidateEndSec": 812.7,
+      "score": 0.8269,
+      "alternativeMargin": 0.4269,
+      "asrStartSegment": 190,
+      "asrEndSegment": 191,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "দুপুরের দিকে করিম সাহেব ঠিকই ফিরা আসলেন।",
+      "candidateStartSec": 814.2,
+      "candidateEndSec": 817.16,
+      "score": 0.8354,
+      "alternativeMargin": 0.4491,
+      "asrStartSegment": 192,
+      "asrEndSegment": 192,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "হোটেল থেইকা নাস্তা আনছেন।",
+      "candidateStartSec": 817.16,
+      "candidateEndSec": 819.2,
+      "score": 0.8696,
+      "alternativeMargin": 0.48,
+      "asrStartSegment": 193,
+      "asrEndSegment": 193,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মার পাশে রাইখা কইলেন, আমেনা, কিছু খাইয়া নাও।",
+      "candidateStartSec": 819.2,
+      "candidateEndSec": 823.64,
+      "score": 0.8864,
+      "alternativeMargin": 0.3297,
+      "asrStartSegment": 194,
+      "asrEndSegment": 195,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সকাল থেইকা তো কিছু খাও নাই।",
+      "candidateStartSec": 823.64,
+      "candidateEndSec": 825.56,
+      "score": 0.8571,
+      "alternativeMargin": 0.3789,
+      "asrStartSegment": 196,
+      "asrEndSegment": 196,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মা মিতু, তুমিও খাও।",
+      "candidateStartSec": 826.74,
+      "candidateEndSec": 828.34,
+      "score": 0.8824,
+      "alternativeMargin": 0.4499,
+      "asrStartSegment": 197,
+      "asrEndSegment": 197,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমারে আবার মসজিদে যাইতে হইবো, আসরের পর আনোয়ার ভাইয়ের লাইগা মিলাদের ব্যবস্থা করছি।",
+      "candidateStartSec": 828.34,
+      "candidateEndSec": 834.12,
+      "score": 0.7692,
+      "alternativeMargin": 0.3888,
+      "asrStartSegment": 198,
+      "asrEndSegment": 199,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি মানুষটার দিকে তাকাইয়া রইলাম।",
+      "candidateStartSec": 835.63,
+      "candidateEndSec": 838.05,
+      "score": 0.9062,
+      "alternativeMargin": 0.4301,
+      "asrStartSegment": 200,
+      "asrEndSegment": 200,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সেইদিন আমার মনে হইল, আব্বার স্মৃতি আগলে রাখার জন্য আম্মারে অন্ধকারে একা থাকতে হইবো না।",
+      "candidateStartSec": 838.05,
+      "candidateEndSec": 844.99,
+      "score": 0.8313,
+      "alternativeMargin": 0.3486,
+      "asrStartSegment": 201,
+      "asrEndSegment": 203,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আব্বারে মনে রাখবেন, আর করিম চাচা সেই স্মৃতির জায়গাটা বুঝেই পাশে থাকবেন।",
+      "candidateStartSec": 844.99,
+      "candidateEndSec": 851.45,
+      "score": 0.9041,
+      "alternativeMargin": 0.5215,
+      "asrStartSegment": 204,
+      "asrEndSegment": 205,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "বিকেলে আম্মারে নিয়া বাজারে গেলাম।",
+      "candidateStartSec": 852.87,
+      "candidateEndSec": 854.89,
+      "score": 0.9375,
+      "alternativeMargin": 0.5473,
+      "asrStartSegment": 206,
+      "asrEndSegment": 206,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আব্বার ছবিটার পুরোনো ফ্রেমটা ভাইঙ্গা গেছিল।",
+      "candidateStartSec": 854.89,
+      "candidateEndSec": 858.55,
+      "score": 0.8293,
+      "alternativeMargin": 0.407,
+      "asrStartSegment": 207,
+      "asrEndSegment": 207,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "নতুন একটা ফ্রেম কিনে ছবিটা বাঁধাই করাইলাম।",
+      "candidateStartSec": 858.55,
+      "candidateEndSec": 861.67,
+      "score": 0.9048,
+      "alternativeMargin": 0.4781,
+      "asrStartSegment": 208,
+      "asrEndSegment": 208,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "দোকান থেইকা বাইর হইয়া আম্মা ছবিটার ওপর হাত বুলাইয়া কইলেন, দ্যাখ, তোর আব্বারে এখন কী সুন্দর দেখা যাইতেছে।",
+      "candidateStartSec": 861.67,
+      "candidateEndSec": 871.11,
+      "score": 0.8218,
+      "alternativeMargin": 0.4002,
+      "asrStartSegment": 209,
+      "asrEndSegment": 209,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি কইলাম, হ আম্মা।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.5085,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "এবার অনেক দিন ভালো থাকব।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.7077,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "বাড়িতে আইসা ছবিটা দেয়ালে টাঙাইলাম।",
+      "candidateStartSec": 877.71,
+      "candidateEndSec": 880.07,
+      "score": 0.8406,
+      "alternativeMargin": 0.3168,
+      "asrStartSegment": 211,
+      "asrEndSegment": 211,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আজকে সেই নীল শাড়িটাই পড়ছিলেন।",
+      "candidateStartSec": null,
+      "candidateEndSec": null,
+      "score": 0.6866,
+      "status": "unmatched-review-required"
+    },
+    {
+      "script": "আমি আম্মার দিকে তাকাইয়া কইলাম, আম্মা, বিয়ের দিন তো তোমার শাড়ির আঁচলটা ঠিক কইরা দিতে পারি নাই।",
+      "candidateStartSec": 883.43,
+      "candidateEndSec": 890.87,
+      "score": 0.8475,
+      "alternativeMargin": 0.3189,
+      "asrStartSegment": 213,
+      "asrEndSegment": 213,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "মন খারাপ কইরো না।",
+      "candidateStartSec": 890.87,
+      "candidateEndSec": 892.49,
+      "score": 0.9375,
+      "alternativeMargin": 0.4931,
+      "asrStartSegment": 214,
+      "asrEndSegment": 214,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আমার গালে হাত রাইখা হাসলেন।",
+      "candidateStartSec": 893.43,
+      "candidateEndSec": 895.87,
+      "score": 0.8889,
+      "alternativeMargin": 0.2222,
+      "asrStartSegment": 215,
+      "asrEndSegment": 215,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কইলেন, তখন পারিস নাই, এখন তো পারিস।",
+      "candidateStartSec": 895.87,
+      "candidateEndSec": 900.31,
+      "score": 0.9231,
+      "alternativeMargin": 0.5287,
+      "asrStartSegment": 216,
+      "asrEndSegment": 217,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি যত্ন কইরা আম্মার শাড়ির আঁচলটা ঠিক কইরা দিলাম।",
+      "candidateStartSec": 900.31,
+      "candidateEndSec": 904.13,
+      "score": 0.8333,
+      "alternativeMargin": 0.4003,
+      "asrStartSegment": 218,
+      "asrEndSegment": 218,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা আমার হাতটা ধইরা কইলেন, চা খাবি মা?",
+      "candidateStartSec": 904.85,
+      "candidateEndSec": 908.41,
+      "score": 0.8421,
+      "alternativeMargin": 0.3787,
+      "asrStartSegment": 219,
+      "asrEndSegment": 220,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমি চোখ মুইছা হাসলাম।",
+      "candidateStartSec": 908.41,
+      "candidateEndSec": 910.97,
+      "score": 0.75,
+      "alternativeMargin": 0.35,
+      "asrStartSegment": 221,
+      "asrEndSegment": 221,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "কইলাম, খামু।",
+      "candidateStartSec": 910.97,
+      "candidateEndSec": 912.91,
+      "score": 0.7619,
+      "alternativeMargin": 0.5286,
+      "asrStartSegment": 222,
+      "asrEndSegment": 222,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "তবে আব্বার কাপে দিও না কিন্তু।",
+      "candidateStartSec": 912.91,
+      "candidateEndSec": 915.31,
+      "score": 0.9286,
+      "alternativeMargin": 0.5176,
+      "asrStartSegment": 223,
+      "asrEndSegment": 223,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আম্মা হাইসা ফেললেন।",
+      "candidateStartSec": 915.31,
+      "candidateEndSec": 917.67,
+      "score": 0.8485,
+      "alternativeMargin": 0.3485,
+      "asrStartSegment": 224,
+      "asrEndSegment": 224,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "পুরোনো কাপটা তাকেই থাকল, আমার হাতে নতুন কাপটা দিলেন।",
+      "candidateStartSec": 917.67,
+      "candidateEndSec": 922.33,
+      "score": 0.96,
+      "alternativeMargin": 0.5722,
+      "asrStartSegment": 225,
+      "asrEndSegment": 226,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সন্ধ্যা নামতেছিল।",
+      "candidateStartSec": 922.33,
+      "candidateEndSec": 924.45,
+      "score": 0.8485,
+      "alternativeMargin": 0.6567,
+      "asrStartSegment": 227,
+      "asrEndSegment": 227,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "চা খাইতে খাইতে আমি আব্বার ছবিটার দিকে তাকাইয়া আছিলাম।",
+      "candidateStartSec": 924.45,
+      "candidateEndSec": 928.21,
+      "score": 0.8627,
+      "alternativeMargin": 0.5063,
+      "asrStartSegment": 228,
+      "asrEndSegment": 228,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার আব্বা ছবির ভেতরে আগের মতোই আছেন।",
+      "candidateStartSec": 928.21,
+      "candidateEndSec": 931.89,
+      "score": 0.8889,
+      "alternativeMargin": 0.5794,
+      "asrStartSegment": 229,
+      "asrEndSegment": 229,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আর আমার আম্মা ছবির বাইরে নিজের মতো কইরা বাঁচতেছেন।",
+      "candidateStartSec": 931.89,
+      "candidateEndSec": 936.87,
+      "score": 0.8866,
+      "alternativeMargin": 0.5567,
+      "asrStartSegment": 230,
+      "asrEndSegment": 230,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "সেইদিন প্রথমবার আমার মনে হইল—আব্বার জায়গায় কেউ বসে নাই।",
+      "candidateStartSec": 937.75,
+      "candidateEndSec": 942.65,
+      "score": 0.8142,
+      "alternativeMargin": null,
+      "asrStartSegment": 231,
+      "asrEndSegment": 231,
+      "status": "unreviewed-candidate"
+    },
+    {
+      "script": "আমার একা মায়ের পাশে শুধু আরেকটা চেয়ার রাখা হইছে।",
+      "candidateStartSec": 942.65,
+      "candidateEndSec": 947.55,
+      "score": 0.8041,
+      "alternativeMargin": null,
+      "asrStartSegment": 232,
+      "asrEndSegment": 232,
+      "status": "unreviewed-candidate"
+    }
+  ]
+}

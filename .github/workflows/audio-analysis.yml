@@ -26,6 +26,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: unverified-bengali-audio-analysis
-          path: audio-analysis/
+          path: |
+            audio-analysis/whisper-draft.json
+            audio-analysis/transcript-draft.txt
           if-no-files-found: error
           retention-days: 30
