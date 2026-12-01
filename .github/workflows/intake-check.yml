@@ -29,3 +29,5 @@ jobs:
       - name: Document output
         run: |
           echo 'Only intake checks performed; no motion or timing QA.'
+      - name: Test cautious draft matching utility
+        run: python scripts/test_propose_alignment.py

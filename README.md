@@ -12,3 +12,5 @@ Actual shot timing must be measured from the narration. All visual designs and s
 
 ## Remote audio analysis draft
 `Bengali audio analysis draft` is a manually dispatched GitHub Actions CPU job. It generates an **unverified** Bengali automatic transcript with word timestamps; it is not forced alignment, and no timing should be locked without listening and checking against the supplied script. The job downloads a public speech model and Python dependencies on the runner. Results are a temporary workflow artifact; if retained for production they must be backed up and verified separately.
+
+A conservative helper, `scripts/propose_alignment.py`, can suggest unreviewed script-to-ASR matches after the remote transcript exists. It leaves weak matches empty and must not be used to lock shot timing without audio review; it is not phoneme alignment.
