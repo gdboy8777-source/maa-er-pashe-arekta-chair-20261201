@@ -18,3 +18,10 @@ The user requested a web study of Sony AATH animation and provided examples of c
 - The story is a gentle family drama, not a broad comedy; preserve restrained nuance alongside clear expressions. Settings and wardrobe reflect the project's Bangladeshi research and script, not borrowed period costumes.
 - Use the user's Shin-chan images only for broad enthusiasm for appealing colorful animation and readable acting. Do not reuse Shin-chan's identifying facial configuration, hair, costume, cheeks, gesture, character silhouette or a recognizable combination of those elements. No referenced imagery in final assets.
 - Prior black-and-white look remains unapproved and is not a style lock. Further original look development and explicit review required before full character rigs, scene production or animation.
+
+### Further indexed-image search
+
+- [Sony AATH schedule](https://sonyaath.com/schedule): viewed a publicly indexed *Gopal Bhar* full-body promotional still, useful for an open hand and a readable large silhouette. This is not an invitation to reproduce that character, outfit, or pose.
+- [SonyLIV, Gulte Mama](https://www.sonyliv.com/shows/gulte-mama-1700001200): viewed indexed cover with a long-faced adult character in a busy rural market; useful broad observations are contrast between a crisp face, open-arm gesture and more textured setting.
+- [Sony AATH home](https://www.sonyaath.com/): viewed indexed *Amader Thakurmar Jhuli* poster; varied adult face shapes and hair create a readable ensemble.
+- These indexed promotional stills are copyrighted reference material. They are not included in the Git project or final assets. No animated sequences were viewed from these images.
