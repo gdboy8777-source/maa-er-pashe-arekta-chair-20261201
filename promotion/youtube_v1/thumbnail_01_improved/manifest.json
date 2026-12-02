@@ -1,0 +1,33 @@
+{
+  "selectedOriginal": "01_Missed_Wedding.jpg",
+  "headlineUnchanged": "আম্মার বিয়েতে যাইনি আমি!",
+  "changes": [
+    "Larger, two-colour Bengali headline with stronger hierarchy",
+    "Mother face enlarged and character eye-lines refined",
+    "Brighter warm right-side wedding context against a cleaner navy text area",
+    "Removed duplicate background portrait/cups and tiny competing footer",
+    "Larger foreground cracked cup and single father portrait",
+    "Native vector rerender at both upload sizes; not a raster upscale"
+  ],
+  "outputs": [
+    {
+      "file": "Thumbnail_01_Improved_1280x720.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 286251,
+      "sha256": "a204d85a8c9424f31f71fdbb33e0909afe82095877f9ae700add12a56bd85127"
+    },
+    {
+      "file": "Thumbnail_01_Improved_1920x1080.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 475181,
+      "sha256": "5530b40c22e51bfbdc7f207e28eb3a49a64c68ccc6e840d8fecc505efc3de980"
+    }
+  ],
+  "status": "Editorial refinement, not measured CTR uplift; same film and plot; own V4 cast"
+}
