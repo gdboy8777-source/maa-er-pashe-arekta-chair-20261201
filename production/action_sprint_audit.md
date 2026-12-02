@@ -1,0 +1,11 @@
+# Mitu action test — internal sprint audit, not approved
+
+Output: `approvals/animation_tests/mitu_actions_2min_1080p.mp4`. Code: `scripts/build_action_sprint.py`. 120.0 s, 1920×1080, 24 fps, 2880 frames all decode. Silent; profile mouth shapes are not audio-driven or lip-synced. 12 ten-second movement studies. Character is original procedural SVG/cutout art, not hand-drawn frame-by-frame animation.
+
+## Sprint history and inspection
+- First pass: inspected representative rendered stills for all major actions. Chair was mostly hidden; grab reach overextended; ladder hands/feet floated; mouth overlay split into multiple marks. Corrected chair placement, hand/cup spacing, pose contacts, and mouth masking; re-rendered.
+- Second audit: inspected contact-sheet sequences of the full reel. Fixed throw anticipation formula, made held cup move with the hand, and gave ladder limbs rung-aware alternation. Fixed back-walk and jump top-of-frame/header collisions; created a clearer seated leg pose and re-rendered.
+- Third audit: decoded all frames, checked contact sheets for sit, grab, throw, jump and climbing. Contact and staging are more readable than pass one, but **not final or Disney-level**. The fall/recovery is a rigid-body rotation rather than articulated acting, the back walk can slide, jump lacks real squash, weight transfer and follow-through, sit is not convincingly anatomical, ladder transfers can still look mechanical, hand grasp is an oval overlap, and facial expression and mouth shapes are simplistic. Timing has not been reviewed with audio, and there is no real dialogue.
+
+## Next work
+Build an articulated profile/back skeleton with authored key poses (including torso lean, head overlap and individual knees), foot world-space locks and heel/toe roll. Redo seated hips and thigh, full fall/landing and get-up poses, hand grips and ladder transfers. Replace sinusoids with timed holds, anticipation, breakdowns, arcs, and follow-through; add facial acting and hand-drawn line boil. Inspect final moving shots at full and half speed; select dialogue and align phonemes against actual audio before claiming lip-sync. User expressly asked not to receive the clip before the creator is satisfied; withhold this draft.
