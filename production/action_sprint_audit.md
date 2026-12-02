@@ -9,3 +9,10 @@ Output: `approvals/animation_tests/mitu_actions_2min_1080p.mp4`. Code: `scripts/
 
 ## Next work
 Build an articulated profile/back skeleton with authored key poses (including torso lean, head overlap and individual knees), foot world-space locks and heel/toe roll. Redo seated hips and thigh, full fall/landing and get-up poses, hand grips and ladder transfers. Replace sinusoids with timed holds, anticipation, breakdowns, arcs, and follow-through; add facial acting and hand-drawn line boil. Inspect final moving shots at full and half speed; select dialogue and align phonemes against actual audio before claiming lip-sync. User expressly asked not to receive the clip before the creator is satisfied; withhold this draft.
+
+## Additional continuous revision passes
+- Replaced the single rigid whole-body fall rotation with separate torso/head rotations, independently posed legs and a bracing hand. Head timing lags the body; the hand's reach is capped to avoid the later recovery stretching.
+- Reworked back-view travel into depth recession with projected planted foot positions; added alternating swing lift. Added heel/toe shoe rotation and head counter-tilt to the profile walk. These are procedural approximations, not guaranteed anatomical or frame-perfect foot locks under all deformations.
+- Added a parabola, anticipatory compression/stretch and landing to the jump, with a corrected ground baseline. Added profile blinks, modest head motion, two different talking-gesture timings, and six genuinely different profile line-pressure variants.
+- Re-rendered complete reel after both rounds; final video decoded all 2880 frames and was confirmed 1920×1080 / 24 fps / 120 s. Reviewed sequences via extracted frame sheets and selected full-size stills; no real-time playback or audio lip-sync review was performed.
+- Remaining: acting is still visibly procedural and stiff, fingers/grasp are approximate, the back walk has limited depth articulation, and sit/stand and fall recovery need individually authored drawings and stronger body mechanics. No sound or actual lip-sync. This is not an animator-approved or studio-quality final.

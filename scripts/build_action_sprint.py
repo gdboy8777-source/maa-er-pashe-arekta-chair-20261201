@@ -32,8 +32,13 @@ def assets():
    art.INK_FRAME=i
    group=ET.fromstring('<svg>'+angled_body('mitu',view)+'</svg>')[0]; k=next(j for j,e in enumerate(group) if e.get('fill')==CLOTH)
    pieces=''.join(ET.tostring(e,encoding='unicode') for e in list(group)[k:k+4])
-   ts.append(svg(f'<g transform="{group.get("transform")}">{pieces}</g>'))
-   hs.append(svg(xform_head('mitu',view)))
+   pressure=art.pressure_arc((134,164),(137,205),(140,246),seed='profile-garment' if view=='profile' else 'back-garment',base=1.65,extra=.4)
+   ts.append(svg(f'<g transform="{group.get("transform")}">{pieces}{pressure}</g>'))
+   if view=='profile':
+    hairink=art.pressure_arc((70,65),(62,37),(80,23),seed='profile-hair-a',base=1.7,extra=.4)+art.pressure_arc((80,23),(99,12),(119,20),seed='profile-hair-b',base=1.7,extra=.4)
+    ink=f'<g transform="translate(105 149) scale(1.35) translate(-105 -120)"><g transform="translate(105 0) scale(.98 1) translate(-105 0)">{hairink}</g></g>'
+   else: ink=''
+   hs.append(svg(xform_head('mitu',view)+ink))
   result[view]=(ts,hs)
  art.INK_FRAME=0
  return result
@@ -53,7 +58,7 @@ def jointline(d,pts,col,w):
  for x,y in p:
   r=w;d.ellipse((x-r,y-r,x+r,y+r),fill=col)
 
-def person(t,view,phase=0,step=0,lower=0,arms=None,mouth=0,feet=None,seated=False):
+def person(t,view,phase=0,step=0,lower=0,arms=None,mouth=0,feet=None,seated=False,head_angle=0,blink=0):
  """Local pose. Feet and hand endpoints are held in local rig coordinates."""
  im=Image.new('RGBA',(440,640));d=ImageDraw.Draw(im); back=view=='back'; bob=-2*abs(math.sin(phase*math.pi)) if step else 0
  y=lower+bob
@@ -72,15 +77,25 @@ def person(t,view,phase=0,step=0,lower=0,arms=None,mouth=0,feet=None,seated=Fals
   jointline(d,[(hipx,245+y),knee,(footx,footy-5)],'#e5ddd5',8)
   d.ellipse(((footx-8)*2,(footy-8)*2,(footx+11)*2,footy*2),fill='#645349',outline=INK,width=3)
  ink=int(t*8)%6;torso,head=ASSETS[view]
- im.alpha_composite(torso[ink],(0,int(y*2)));im.alpha_composite(head[ink],(0,int(y*2)))
- d=ImageDraw.Draw(im)
+ im.alpha_composite(torso[ink],(0,int(y*2)))
+ headpiece=head[ink].copy();face=ImageDraw.Draw(headpiece)
  if mouth and not back:
-  # Overlay the mouth in the existing profile head; small visual phoneme shapes, no dialogue.
-  mx=141.0;my=133.3+y
-  d.ellipse(((mx-12)*2,(my-5)*2,(mx+12)*2,(my+6)*2),fill=SKIN)
-  if mouth<.22:d.line(((mx-6)*2,my*2,(mx+5)*2,my*2),fill='#a16a72',width=3)
+  # Replace the neutral mouth and draw a small number of readable visual shapes.
+  mx=141.0;my=133.3
+  face.ellipse(((mx-12)*2,(my-5)*2,(mx+12)*2,(my+6)*2),fill=SKIN)
+  if mouth<.22:face.line(((mx-6)*2,my*2,(mx+5)*2,my*2),fill='#a16a72',width=3)
   else:
-   h=1.5+mouth*3.5;d.ellipse(((mx-5)*2,(my-h)*2,(mx+5)*2,(my+h)*2),fill='#6e4149',outline='#a46b74',width=2)
+   h=1.5+mouth*3.5;face.ellipse(((mx-5)*2,(my-h)*2,(mx+5)*2,(my+h)*2),fill='#6e4149',outline='#a46b74',width=2)
+ if blink>.5 and not back:
+  # Closed eyelid retains the existing rounded eye's center and lash direction.
+  ex,ey=130,95
+  face.rounded_rectangle(((ex-15)*2,(ey-13)*2,(ex+16)*2,(ey+13)*2),radius=7,fill=SKIN)
+  face.arc(((ex-12)*2,(ey-5)*2,(ex+12)*2,(ey+7)*2),5,175,fill=INK,width=4)
+  face.line(((ex+9)*2,(ey+1)*2,(ex+13)*2,(ey-3)*2),fill=INK,width=3)
+ if head_angle:
+  stamp_rotated(im,headpiece,(105,152),(105,152+y),1,head_angle)
+ else:im.alpha_composite(headpiece,(0,int(y*2)))
+ d=ImageDraw.Draw(im)
  for j,sgn in enumerate((-1,1)):
   sx=(86 if j==0 else 124) if back else (101 if j==0 else 106)
   sy=177+y
@@ -111,6 +126,75 @@ def place(im,sp,x,ground,scale=1.36,flip=False,angle=0,rotate_test=False):
   sp=sp.resize((int(sp.width*scale),int(sp.height*scale)),Image.Resampling.LANCZOS)
   im.paste(sp,(int((x-105*scale)*2),int((ground-282*scale)*2)),sp)
 
+def profile_walk_sprite(distance,t):
+ """Independent planted feet and heel/toe roll; all local coordinates at 2x."""
+ phase=distance/70; root=180+distance;ybob=-2.3*math.sin(phase*4*math.pi)
+ im=Image.new('RGBA',(440,640));d=ImageDraw.Draw(im);walk.draw_arm(d,-1,phase,ybob)
+ for offset in (.5,0):
+  world,lift,stance=walk.foot_position(distance,offset)
+  fx=105+(world-root)/1.30; fy=282-lift/1.30
+  hip=(105,245+ybob);knee=((hip[0]+fx)/2-3,263+ybob-lift/(3*1.30))
+  jointline(d,[hip,knee,(fx,fy-4)],'#e5ddd5',8)
+  u=(phase-offset)%1
+  angle=interp(-10,12,u*2) if u<.5 else interp(12,-10,(u-.5)*2)
+  shoe=Image.new('RGBA',(60,40));sd=ImageDraw.Draw(shoe)
+  sd.ellipse((10,8,49,25),fill='#645349',outline=INK,width=3)
+  shoe=shoe.rotate(-angle,Image.Resampling.BICUBIC,expand=True)
+  box=shoe.getbbox();shoe=shoe.crop(box)
+  im.alpha_composite(shoe,(int((fx+1)*2-shoe.width/2),int(fy*2-shoe.height)))
+ ink=int(t*8)%6;torso,head=ASSETS['profile'];im.alpha_composite(torso[ink],(0,int(ybob*2)))
+ # Small counter-tilt follows the body's vertical rhythm; preserve head/shoulder pivot.
+ headangle=-1.5*math.sin(phase*4*math.pi-.35)
+ stamp_rotated(im,head[ink],(105,152),(105,152+ybob),1,headangle)
+ walk.draw_arm(ImageDraw.Draw(im),1,phase,ybob)
+ return im
+
+def stamp_rotated(im, sprite, pivot, target, scale, degrees):
+ """Rotate one component around its own joint, preserving its anchor in stage space."""
+ ow,oh=sprite.size; rad=math.radians(-degrees)
+ part=sprite.rotate(-degrees,Image.Resampling.BICUBIC,expand=True)
+ dx=pivot[0]*2-ow/2;dy=pivot[1]*2-oh/2
+ ax=part.width/2+math.cos(rad)*dx+math.sin(rad)*dy
+ ay=part.height/2-math.sin(rad)*dx+math.cos(rad)*dy
+ part=part.resize((int(part.width*scale),int(part.height*scale)),Image.Resampling.LANCZOS)
+ im.paste(part,(int(target[0]*2-ax*scale),int(target[1]*2-ay*scale)),part)
+
+def fallen_pose(im,t,u):
+ # An authored stagger, brace, hold and get-up; torso and head pivot separately.
+ trip=tr(u,1.4,2.55); rise=tr(u,5.2,8.0);q=trip*(1-rise)
+ # Head lags slightly on the way down and catches up before impact.
+ hq=tr(u,1.6,2.7)*(1-tr(u,5.4,8.1))
+ k=int(t*8)%6; torso,head=ASSETS['profile']; scale=1.30
+ theta=66*q;rad=math.radians(theta)
+ hip=(interp(430,418,q),interp(401,421,q))
+ def joint(lx,ly):
+  dx=(lx-105)*scale;dy=(ly-245)*scale
+  return (hip[0]+dx*math.cos(rad)-dy*math.sin(rad),hip[1]+dx*math.sin(rad)+dy*math.cos(rad))
+ d=ImageDraw.Draw(im)
+ for i in range(2):
+  ankle=(interp(430+i*4,372+i*14,q),interp(449,440-i*3,q))
+  knee=(interp(425+i*5,397+i*13,q),interp(425,430-i*8,q))
+  jointline(d,[hip,knee,(ankle[0],ankle[1]-4)],'#e5ddd5',8)
+  d.ellipse(((ankle[0]-8)*2,(ankle[1]-7)*2,(ankle[0]+10)*2,ankle[1]*2),fill='#645349',outline=INK,width=3)
+ stamp_rotated(im,torso[k],(105,245),hip,scale,theta)
+ neck=joint(105,152)
+ fallhead=head[k].copy()
+ if q>.2:
+  d=ImageDraw.Draw(fallhead);mx,my=141,133
+  d.rounded_rectangle(((mx-12)*2,(my-5)*2,(mx+12)*2,(my+6)*2),radius=4,fill=SKIN)
+  d.ellipse(((mx-4)*2,(my-4)*2,(mx+4)*2,(my+4)*2),fill='#6e4149',outline='#a46b74',width=2)
+ stamp_rotated(im,fallhead,(105,152),neck,scale,50*hq)
+ shoulder=joint(105,177)
+ # Forward arm reaches toward the floor before impact; separate elbow bend.
+ brace=trip*(1-tr(u,7.0,8.0)); hand=(interp(436,535,brace),interp(382,442,brace))
+ # Stop support hand stretching beyond plausible upper- and forearm reach.
+ dx,dy=hand[0]-shoulder[0],hand[1]-shoulder[1];length=math.hypot(dx,dy);limit=86
+ if length>limit:hand=(shoulder[0]+dx*limit/length,shoulder[1]+dy*limit/length)
+ elbow=(interp(shoulder[0],hand[0],.50)-4,interp(shoulder[1],hand[1],.55)-8)
+ d=ImageDraw.Draw(im);jointline(d,[shoulder,elbow,hand],CLOTH,9)
+ d.ellipse(((hand[0]-8)*2,(hand[1]-6)*2,(hand[0]+8)*2,(hand[1]+6)*2),fill=SKIN,outline=INK,width=3)
+
+
 def chair(c,x,ground):
  # Side-on chair, seat aligned with the lowered pelvis; back stays visible to left.
  seat=ground-22
@@ -133,14 +217,28 @@ def background(scene,i):
 
 def draw_frame(i):
  t=i/FPS; sc=min(11,int(t//10));u=t-sc*10
- im,c=background(sc,i);x=470;ground=449;scale=1.36;view='profile';phase=0;step=0;low=0;arms=None;mouth=0;angle=0;feet=None;profile_walk=False
+ im,c=background(sc,i);x=470;ground=449;scale=1.36;view='profile';phase=0;step=0;low=0;arms=None;mouth=0;angle=0;feet=None;profile_walk=False;head_angle=0;blink=0
  if sc==0:
   dist=walk.motion_distance(u);x=180+dist;phase=dist/70;scale=1.30;profile_walk=True
  elif sc==1:
-  view='back';a=tr(u,.8,8.8);x=interp(300,650,a);scale=interp(1.18,.82,a);ground=interp(455,410,a);phase=(x-300)/70;step=18
+  view='back';a=tr(u,.8,8.8);x=480;scale=interp(1.18,.82,a);ground=interp(455,405,a);distance=50*a;phase=distance/(50/6);step=5
+  # Hold each planted foot at a fixed floor location while the body recedes.
+  def backfoot(offset,lx):
+   stride=50/3; v=distance/stride-offset;k=math.floor(v);q=v-k
+   fy=455-(k+offset)*stride-stride/2
+   if q>=.5:
+    z=(q-.5)*2;fy-=stride*ease(z)+12*math.sin(math.pi*z)
+    lx+= (2 if offset==0 else -2)*math.sin(math.pi*z)
+   return (lx,282+(fy-ground)/scale)
+  feet=[backfoot(0,94),backfoot(.5,116)]
  elif sc in (2,10):
   x=440; cycles=math.sin(u*8)+.5*math.sin(u*13); active=(.7<u<3.3 or 4.5<u<7.9);mouth=max(.05,min(1,(cycles+1.5)/2.7)) if active else 0
-  g=tr(u,1.0,1.8)*(1-tr(u,3.1,3.7))+tr(u,5.0,5.9)*(1-tr(u,7.8,8.6));arms=[(98,229),(interp(110,148,g),interp(229,198,g))]
+  head_angle=2.4*math.sin(u*1.7)*(1 if active else .35);blink=1 if any(abs(u-b)<.09 for b in (2.9,6.4,8.7)) else 0
+  g=tr(u,1.0,1.8)*(1-tr(u,3.1,3.7))+tr(u,5.0,5.9)*(1-tr(u,7.8,8.6))
+  if sc==10:
+   g=tr(u,.8,2.0)*(1-tr(u,2.8,3.6))+.7*tr(u,5.8,6.7)*(1-tr(u,7.6,8.8))
+   head_angle+=1.8*tr(u,3.2,4.2)*(1-tr(u,4.8,5.8))
+  arms=[(98,229),(interp(110,148,g),interp(229,198,g))]
  elif sc==3:
   chair(c,480,ground);x=476;q=tr(u,1.1,2.7)*(1-tr(u,7.4,9.0));low=19*q; arms=[(97,229),(interp(110,135,q),interp(229,222,q))]
  elif sc==4:
@@ -158,11 +256,12 @@ def draw_frame(i):
   handx=x+(hx-105)*scale+7;handy=ground+(hy-282)*scale
   q=tr(u,.7,4.5);ball(c,interp(880,handx,q),interp(230,handy,q)-45*math.sin(math.pi*q))
  elif sc==7:
-  scale=1.05;ground=460
+  scale=1.05;ground=449
   crouch=tr(u,1.3,2.1)*(1-tr(u,2.2,2.55));jump=0
-  if 2.5<=u<=4.5:jump=70*math.sin(math.pi*(u-2.5)/2)
+  if 2.5<=u<=4.5:
+   z=(u-2.5)/2; jump=280*z*(1-z)
   land=tr(u,4.45,4.7)*(1-tr(u,4.7,5.4));low=23*(crouch+land);ground-=jump
-  arms=[(interp(97,80,min(1,jump/35)),interp(229,191,min(1,jump/35))),(interp(110,145,min(1,jump/35)),interp(229,188,min(1,jump/35)))]
+  arms=[(interp(97,75,min(1,jump/35)),interp(229,166,min(1,jump/35))),(interp(110,155,min(1,jump/35)),interp(229,162,min(1,jump/35)))]
  elif sc==8:
   fall=tr(u,1.5,2.8);recover=tr(u,6.2,8.5);angle=-75*fall*(1-recover);x=interp(435,485,fall*(1-recover));arms=[(96,229),(interp(110,153,fall),interp(229,192,fall))]
  elif sc==9:
@@ -179,8 +278,16 @@ def draw_frame(i):
 
  else:
   a=tr(u,.5,5.1);x=interp(180,480,a);phase=(x-180)/70;scale=1.30;profile_walk=u<5.1;chair(c,515,ground);q=tr(u,6.2,7.8);x=interp(x,510,q);low=19*q
- sp=walk.sprite(x-180,ASSETS['profile'][0][int(t*8)%6],ASSETS['profile'][1][int(t*8)%6]) if profile_walk else person(t,view,phase,step,low,arms,mouth,feet,seated=(sc in (3,11)))
- place(im,sp,x,ground,scale,angle=angle,rotate_test=(sc==8))
+ if sc==8:
+  fallen_pose(im,t,u)
+ else:
+  sp=profile_walk_sprite(x-180,t) if profile_walk else person(t,view,phase,step,low,arms,mouth,feet,seated=(sc in (3,11)),head_angle=head_angle,blink=blink)
+  if sc==7:
+   squash=1-.07*min(1,low/20)+.035*min(1,jump/35)
+   # Stretch about the sole instead of shifting the entire character off its baseline.
+   layer=sp.resize((sp.width,int(sp.height*squash)),Image.Resampling.LANCZOS)
+   altered=Image.new('RGBA',sp.size);altered.alpha_composite(layer,(0,int(282*2*(1-squash))));sp=altered
+  place(im,sp,x,ground,scale)
  c=Canvas(im);c.text((55,492),'POSE  /  TIMING  /  WEIGHT  /  CONTACT',FS,'#6b786f')
  c.text((55,513),'Original procedural animation test  ·  24 fps  ·  no dialogue audio',FS,'#76766f')
  # Quick fade only at scene boundaries.
