@@ -72,3 +72,7 @@ Commit code, vector source, timing evidence, decisions and QC receipts. Do not c
 ## Interrupted local sequence 02 recovery
 
 The first local process exited with status 137 near the end. Its finalized silent prefix was decodable: 3079 frames. `scripts/recover_interrupted_sequence.py 02` preserved those frames, rendered only the missing 89 frames, joined losslessly and muxed the original 120–252s narration. Full technical decode passed all 3168 frames; source-audio correlation was 0.9999479904. See `sequence_02/recovery.json` and `sequence_02/verification.json`. The original prefix runtime snapshot was not captured, so this remains an internal pass, not a certified canonical-release render. Final artistic/timing review is still required.
+
+## Sequence 03 render result
+
+The local sequence 03 job finished successfully: 4283 frames / 178.458333 seconds / 1920×1080 at 24fps. Full audio/video decode, zero-black-frame, motion and original-source audio-correlation checks passed; correlation 0.9998918616. Receipt: `sequence_03/verification.json`. Technical success is not independent dialogue listening or final artistic approval. Future render jobs now record source-file hashes, film commit and pinned library commit in their runtime receipt.

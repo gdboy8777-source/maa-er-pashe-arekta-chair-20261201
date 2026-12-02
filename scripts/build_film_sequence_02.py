@@ -8,6 +8,7 @@ import math,json,subprocess,argparse,xml.etree.ElementTree as ET,time
 import numpy as np
 from PIL import Image,ImageDraw
 import film_dialogue_runtime as F
+import film_sequence_io as IO
 T,A,M,E=F.T,F.A,F.M,F.E
 import build_environment_redesign_v3 as V
 R=T.ROOT;O=R/'production/full_film_v1/sequence_02';O.mkdir(exist_ok=True,parents=True)
@@ -163,6 +164,7 @@ def stills():
  contact.save(O/'Sequence_02_Contact_Sheet.jpg',quality=92)
  print('stills',len(times),'checks',len(CHECKS),flush=True)
 def movie():
+ source=IO.provenance()
  N=round((252-120)*24);silent=O/'sequence_02_silent.mp4';final=O/'Sequence_02_120_to_252s_1080p.mp4';start=time.time()
  log=open(O/'encode.log','w');p=subprocess.Popen([T.FF,'-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','24','-i','-','-an','-c:v','libx264','-threads','2','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',str(silent)],stdin=subprocess.PIPE,stdout=log,stderr=log)
  try:
@@ -172,6 +174,6 @@ def movie():
  finally:p.stdin.close()
  assert p.wait()==0;log.close()
  subprocess.run([T.FF,'-y','-i',str(silent),'-ss','120','-i',str(R/'inputs/narration.wav'),'-map','0:v:0','-map','1:a:0','-c:v','copy','-af','volume=-1.364151dB','-c:a','aac','-b:a','192k','-t','132','-movflags','+faststart',str(final)],check=True,stdout=subprocess.DEVNULL,stderr=open(O/'mux.log','w'))
- (O/'render_checks.json').write_text(json.dumps({'scope':'internal full-film sequence 02, not final film','frames':N,'sourceAudioRange':[120,252],'dialogueChecks':CHECKS,'listeningVerified':False,'phonemeAlignmentVerified':False,'userApprovalGateRequired':False},indent=2));print('DONE',final,final.stat().st_size,flush=True)
+ (O/'render_checks.json').write_text(json.dumps({'scope':'internal full-film sequence 02, not final film','frames':N,'sourceAudioRange':[120,252],'dialogueChecks':CHECKS,'listeningVerified':False,'phonemeAlignmentVerified':False,'userApprovalGateRequired':False,'sourceProvenance':source},indent=2));print('DONE',final,final.stat().st_size,flush=True)
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--render',action='store_true');args=parser.parse_args();prepare();movie() if args.render else stills()

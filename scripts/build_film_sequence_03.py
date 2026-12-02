@@ -5,6 +5,7 @@ from copy import deepcopy
 import math,json,subprocess,argparse,xml.etree.ElementTree as ET,time
 from PIL import Image,ImageDraw
 import film_dialogue_runtime as F
+import film_sequence_io as IO
 import build_environment_redesign_v3 as V
 T,A,M,E=F.T,F.A,F.M,F.E;R=T.ROOT;O=R/'production/full_film_v1/sequence_03';O.mkdir(exist_ok=True,parents=True)
 for d in ['stills','source_frames']:(O/d).mkdir(exist_ok=True)
@@ -114,6 +115,7 @@ def stills():
   im,act=render(t,True);im.save(O/'stills'/f'{t:.3f}.jpg',quality=94);im.thumbnail((640,360));x=j%3*640;y=j//3*390;contact.paste(im,(x,y));dr.text((x+10,y+364),f'{t:.3f} / {act}',fill=T.INK)
  contact.save(O/'Sequence_03_Contact_Sheet.jpg',quality=92);print('stills',len(times),'checks',len(CHECKS),flush=True)
 def movie():
+ source=IO.provenance()
  N=round((430.45-252)*24);silent=O/'sequence_03_silent.mp4';final=O/'Sequence_03_252_to_430s_1080p.mp4';start=time.time();log=open(O/'encode.log','w')
  p=subprocess.Popen([T.FF,'-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','24','-i','-','-an','-c:v','libx264','-threads','2','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',str(silent)],stdin=subprocess.PIPE,stdout=log,stderr=log)
  try:
@@ -122,6 +124,6 @@ def movie():
    if i%240==0:print(i,N,act,'elapsed',round(time.time()-start,1),flush=True)
  finally:p.stdin.close()
  assert p.wait()==0;log.close();subprocess.run([T.FF,'-y','-i',str(silent),'-ss','252','-i',str(R/'inputs/narration.wav'),'-map','0:v:0','-map','1:a:0','-c:v','copy','-af','volume=-1.364151dB','-c:a','aac','-b:a','192k','-t',str(N/24),'-movflags','+faststart',str(final)],check=True,stdout=subprocess.DEVNULL,stderr=open(O/'mux.log','w'))
- (O/'render_checks.json').write_text(json.dumps({'scope':'internal full-film sequence 03, not final film','frames':N,'sourceAudioRange':[252,252+N/24],'dialogueChecks':CHECKS,'listeningVerified':False,'phonemeAlignmentVerified':False,'userApprovalGateRequired':False},indent=2));print('DONE',final,final.stat().st_size,flush=True)
+ (O/'render_checks.json').write_text(json.dumps({'scope':'internal full-film sequence 03, not final film','frames':N,'sourceAudioRange':[252,252+N/24],'dialogueChecks':CHECKS,'listeningVerified':False,'phonemeAlignmentVerified':False,'userApprovalGateRequired':False,'sourceProvenance':source},indent=2));print('DONE',final,final.stat().st_size,flush=True)
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--render',action='store_true');args=parser.parse_args();prepare();movie() if args.render else stills()
