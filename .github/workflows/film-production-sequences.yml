@@ -1,0 +1,80 @@
+name: Render implemented film production sequences
+on:
+  workflow_dispatch:
+    inputs:
+      sequence:
+        description: Internal production sequence to render (not full film)
+        required: true
+        type: choice
+        default: all-implemented
+        options:
+          - all-implemented
+          - '02'
+          - '03'
+permissions:
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      sequences: ${{ steps.parts.outputs.sequences }}
+    steps:
+      - id: parts
+        env:
+          SELECTED: ${{ inputs.sequence }}
+        run: |
+          python - <<'PY'
+          import os,json
+          selected=os.environ['SELECTED']
+          assert selected in ['all-implemented','02','03']
+          parts=['02','03'] if selected=='all-implemented' else [selected]
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('sequences='+json.dumps(parts)+'\n')
+          PY
+  render:
+    needs: select
+    strategy:
+      fail-fast: false
+      matrix:
+        sequence: ${{ fromJSON(needs.select.outputs.sequences) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: |
+            requirements-film.txt
+            requirements-environments.txt
+            vendor/reference-assets/requirements-lock.txt
+      - name: Install SVG, Bengali shaping and video dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libcairo2
+          python -m pip install -r requirements-film.txt
+      - name: Render actual code-authored animation
+        env:
+          SEQUENCE: ${{ matrix.sequence }}
+        run: |
+          set -o pipefail
+          mkdir -p "production/full_film_v1/sequence_${SEQUENCE}"
+          python "scripts/build_film_sequence_${SEQUENCE}.py" --render 2>&1 | tee "production/full_film_v1/sequence_${SEQUENCE}/render.log"
+      - name: Decode and verify original narration sync and frame counts
+        env:
+          SEQUENCE: ${{ matrix.sequence }}
+        run: python scripts/verify_film_sequence.py "$SEQUENCE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: film-sequence-${{ matrix.sequence }}-${{ github.sha }}
+          path: |
+            production/full_film_v1/sequence_${{ matrix.sequence }}/Sequence_*.mp4
+            production/full_film_v1/sequence_${{ matrix.sequence }}/verification.json
+            production/full_film_v1/sequence_${{ matrix.sequence }}/render_checks.json
+            production/full_film_v1/sequence_${{ matrix.sequence }}/*.log
+          if-no-files-found: error
+          retention-days: 30

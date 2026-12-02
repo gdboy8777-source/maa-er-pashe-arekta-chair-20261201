@@ -1,0 +1,3007 @@
+{
+  "status": "full dialogue timing comparison; not production-locked",
+  "all_dialogues": 52,
+  "boundary_flagged_dialogues": 26,
+  "listening_verified_dialogues": 0,
+  "all_render_ready": false,
+  "policy": "Only the character assigned to a direct dialogue speaks, even though all voice audio is one narrator. Narration does not lip sync.",
+  "comparison_stats": [
+    {
+      "kind": "short-window-unreviewed",
+      "loose": false,
+      "script_chars": 8422,
+      "asr_chars": 6871,
+      "matched_chars": 5756,
+      "words": 1531
+    },
+    {
+      "kind": "short-window-unreviewed",
+      "loose": true,
+      "script_chars": 5290,
+      "asr_chars": 4140,
+      "matched_chars": 3668,
+      "words": 1531
+    },
+    {
+      "kind": "very-short-unreviewed",
+      "loose": false,
+      "script_chars": 8422,
+      "asr_chars": 8035,
+      "matched_chars": 6739,
+      "words": 1785
+    },
+    {
+      "kind": "very-short-unreviewed",
+      "loose": true,
+      "script_chars": 5290,
+      "asr_chars": 4822,
+      "matched_chars": 4263,
+      "words": 1785
+    }
+  ],
+  "source_sha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+  "rows": [
+    {
+      "paragraph": 4,
+      "speaker": "amena",
+      "startCharacter": 0,
+      "endCharacterExclusive": 27,
+      "scriptDialogue": "মিতু, তুই কি আসতেছিস না মা?",
+      "audioStartSec": 42.32,
+      "audioEndSec": 44.64,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D001",
+      "comparisonCandidates": [
+        {
+          "id": "D001",
+          "match": true,
+          "start": 42.32,
+          "end": 44.64,
+          "character_match_fraction": 0.9,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " মা"
+        },
+        {
+          "id": "D001",
+          "match": true,
+          "start": 42.32,
+          "end": 44.64,
+          "character_match_fraction": 0.917,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " মা"
+        },
+        {
+          "id": "D001",
+          "match": true,
+          "start": 41.04,
+          "end": 44.64,
+          "character_match_fraction": 0.85,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " মা"
+        },
+        {
+          "id": "D001",
+          "match": true,
+          "start": 41.04,
+          "end": 44.64,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " মা"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 5,
+      "speaker": "mitu",
+      "startCharacter": 37,
+      "endCharacterExclusive": 94,
+      "scriptDialogue": "না আম্মা। আজকে শরীরটা ভালো লাগতেছে না। আমি যাইতে পারব না।",
+      "audioStartSec": 47.98,
+      "audioEndSec": 53.3,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D002",
+      "comparisonCandidates": [
+        {
+          "id": "D002",
+          "match": true,
+          "start": 47.98,
+          "end": 53.3,
+          "character_match_fraction": 0.841,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " না",
+          "last_asr_word": " পারবোনা"
+        },
+        {
+          "id": "D002",
+          "match": true,
+          "start": 47.98,
+          "end": 53.3,
+          "character_match_fraction": 0.852,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " না",
+          "last_asr_word": " পারবোনা"
+        },
+        {
+          "id": "D002",
+          "match": true,
+          "start": 47.98,
+          "end": 53.28,
+          "character_match_fraction": 0.841,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " না",
+          "last_asr_word": " পারবোনা"
+        },
+        {
+          "id": "D002",
+          "match": true,
+          "start": 47.98,
+          "end": 53.28,
+          "character_match_fraction": 0.852,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " না",
+          "last_asr_word": " পারবোনা"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 6,
+      "speaker": "amena",
+      "startCharacter": 70,
+      "endCharacterExclusive": 195,
+      "scriptDialogue": "আচ্ছা। রোদের মধ্যে বাইর হওয়ার দরকার নাই। পিউরে সময়মতো খাওয়াইয়া দিস। আর শোন, ফ্রিজে মাছ রাখা আছে, তোর জামাইরে রান্না কইরা দিস।",
+      "audioStartSec": 59.78,
+      "audioEndSec": 71.46,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D003",
+      "comparisonCandidates": [
+        {
+          "id": "D003",
+          "match": true,
+          "start": 59.77,
+          "end": 71.45,
+          "character_match_fraction": 0.796,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আছা",
+          "last_asr_word": " দিশ"
+        },
+        {
+          "id": "D003",
+          "match": true,
+          "start": 59.77,
+          "end": 71.45,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আছা",
+          "last_asr_word": " দিশ"
+        },
+        {
+          "id": "D003",
+          "match": true,
+          "start": 59.78,
+          "end": 71.46,
+          "character_match_fraction": 0.776,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আছা",
+          "last_asr_word": " কুডাদিশ"
+        },
+        {
+          "id": "D003",
+          "match": true,
+          "start": 59.78,
+          "end": 71.46,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আছা",
+          "last_asr_word": " কুডাদিশ"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 9,
+      "speaker": "rakib_child",
+      "startCharacter": 52,
+      "endCharacterExclusive": 113,
+      "scriptDialogue": "আব্বা, আপার লাইগা প্রতিদিন কিছু আনো। আমার লাইগা আনো না ক্যান?",
+      "audioStartSec": 119.94,
+      "audioEndSec": 120.9,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D004",
+      "comparisonCandidates": [
+        {
+          "id": "D004",
+          "match": true,
+          "start": 119.94,
+          "end": 120.9,
+          "character_match_fraction": 0.146,
+          "unmatched_edge_characters": 38,
+          "first_asr_word": " আনো",
+          "last_asr_word": " নাকেন।"
+        },
+        {
+          "id": "D004",
+          "match": true,
+          "start": 119.94,
+          "end": 120.9,
+          "character_match_fraction": 0.167,
+          "unmatched_edge_characters": 24,
+          "first_asr_word": " আনো",
+          "last_asr_word": " নাকেন।"
+        },
+        {
+          "id": "D004",
+          "match": true,
+          "start": 115.6,
+          "end": 120.48,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " নাকেন"
+        },
+        {
+          "id": "D004",
+          "match": true,
+          "start": 115.6,
+          "end": 120.48,
+          "character_match_fraction": 0.733,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " নাকেন"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 10,
+      "speaker": "anwar",
+      "startCharacter": 21,
+      "endCharacterExclusive": 78,
+      "scriptDialogue": "বোকা ছেলে, তোর লাইগাও তো আনি। আগে পাঞ্জাবির পকেটটা দ্যাখ।",
+      "audioStartSec": 123.06,
+      "audioEndSec": 127.68,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D005",
+      "comparisonCandidates": [
+        {
+          "id": "D005",
+          "match": true,
+          "start": 123.06,
+          "end": 127.68,
+          "character_match_fraction": 0.822,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বকা",
+          "last_asr_word": " দেখ"
+        },
+        {
+          "id": "D005",
+          "match": true,
+          "start": 123.06,
+          "end": 127.68,
+          "character_match_fraction": 0.815,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বকা",
+          "last_asr_word": " দেখ"
+        },
+        {
+          "id": "D005",
+          "match": true,
+          "start": 122.52,
+          "end": 127.68,
+          "character_match_fraction": 0.844,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বকা",
+          "last_asr_word": " দেখ"
+        },
+        {
+          "id": "D005",
+          "match": true,
+          "start": 122.52,
+          "end": 127.68,
+          "character_match_fraction": 0.852,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বকা",
+          "last_asr_word": " দেখ"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 12,
+      "speaker": "anwar",
+      "startCharacter": 86,
+      "endCharacterExclusive": 219,
+      "scriptDialogue": "মা রে, কখনো যদি মনে খুব কষ্ট পাস, সোজা আব্বার কাছে চইলা আসবি। দিন হোক বা মাঝরাত হোক, আব্বার ঘরের দরজা কোনোদিন তোর লাইগা বন্ধ পাবি না।",
+      "audioStartSec": 148.63,
+      "audioEndSec": 161.9,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D006",
+      "comparisonCandidates": [
+        {
+          "id": "D006",
+          "match": true,
+          "start": 148.62,
+          "end": 161.18,
+          "character_match_fraction": 0.853,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মারে",
+          "last_asr_word": " পাবিনা"
+        },
+        {
+          "id": "D006",
+          "match": true,
+          "start": 148.62,
+          "end": 161.18,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মারে",
+          "last_asr_word": " পাবিনা"
+        },
+        {
+          "id": "D006",
+          "match": true,
+          "start": 148.63,
+          "end": 161.9,
+          "character_match_fraction": 0.863,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মারে",
+          "last_asr_word": " পাবিনা।"
+        },
+        {
+          "id": "D006",
+          "match": true,
+          "start": 148.63,
+          "end": 161.9,
+          "character_match_fraction": 0.848,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মারে",
+          "last_asr_word": " পাবিনা।"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 13,
+      "speaker": "amena",
+      "startCharacter": 255,
+      "endCharacterExclusive": 357,
+      "scriptDialogue": "মিতু, তোর আব্বার চশমাটা আমার ব্যাগে রাইখা দিছি মা। ডাঁটিটা একটু নড়বড়ে হইয়া গেছে, তুই একটু দেইখা রাখিস।",
+      "audioStartSec": 184.52,
+      "audioEndSec": 193.6,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D007",
+      "comparisonCandidates": [
+        {
+          "id": "D007",
+          "match": true,
+          "start": 184.52,
+          "end": 193.6,
+          "character_match_fraction": 0.802,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মে",
+          "last_asr_word": " রখিস"
+        },
+        {
+          "id": "D007",
+          "match": true,
+          "start": 184.52,
+          "end": 193.6,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মে",
+          "last_asr_word": " রখিস"
+        },
+        {
+          "id": "D007",
+          "match": true,
+          "start": 184.52,
+          "end": 193.6,
+          "character_match_fraction": 0.79,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মে",
+          "last_asr_word": " রাখিশ"
+        },
+        {
+          "id": "D007",
+          "match": true,
+          "start": 184.52,
+          "end": 193.6,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মে",
+          "last_asr_word": " রাখিশ"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 16,
+      "speaker": "mitu",
+      "startCharacter": 215,
+      "endCharacterExclusive": 255,
+      "scriptDialogue": "আম্মা, কারেন্ট আছে? একা অন্ধকারে কী করো?",
+      "audioStartSec": 235.79,
+      "audioEndSec": 239.91,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D008",
+      "comparisonCandidates": [
+        {
+          "id": "D008",
+          "match": true,
+          "start": 235.79,
+          "end": 239.91,
+          "character_match_fraction": 0.806,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমমা",
+          "last_asr_word": " করো?"
+        },
+        {
+          "id": "D008",
+          "match": true,
+          "start": 235.79,
+          "end": 239.91,
+          "character_match_fraction": 0.895,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমমা",
+          "last_asr_word": " করো?"
+        },
+        {
+          "id": "D008",
+          "match": true,
+          "start": 235.78,
+          "end": 239.9,
+          "character_match_fraction": 0.806,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " করো"
+        },
+        {
+          "id": "D008",
+          "match": true,
+          "start": 235.78,
+          "end": 239.9,
+          "character_match_fraction": 0.789,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " করো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 17,
+      "speaker": "amena",
+      "startCharacter": 13,
+      "endCharacterExclusive": 134,
+      "scriptDialogue": "অন্ধকারে বইসা বৃষ্টির শব্দ শুনি মা। টিনের চালে কী সুন্দর শব্দ হয়। ভালোই আছি। তুই পিউয়ের গায়ের কাঁথাটা ঠিকমতো দিয়া ঘুমাইস।",
+      "audioStartSec": 241.84,
+      "audioEndSec": 251.98,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D009",
+      "comparisonCandidates": [
+        {
+          "id": "D009",
+          "match": true,
+          "start": 241.84,
+          "end": 251.98,
+          "character_match_fraction": 0.876,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " অন্ধকারে",
+          "last_asr_word": " ঘুমাইস"
+        },
+        {
+          "id": "D009",
+          "match": true,
+          "start": 241.84,
+          "end": 251.98,
+          "character_match_fraction": 0.883,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " অন্ধকারে",
+          "last_asr_word": " ঘুমাইস"
+        },
+        {
+          "id": "D009",
+          "match": true,
+          "start": 241.84,
+          "end": 251.98,
+          "character_match_fraction": 0.876,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " অন্ধোকারে",
+          "last_asr_word": " ঘুমাইস"
+        },
+        {
+          "id": "D009",
+          "match": true,
+          "start": 241.84,
+          "end": 251.98,
+          "character_match_fraction": 0.883,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " অন্ধোকারে",
+          "last_asr_word": " ঘুমাইস"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 18,
+      "speaker": "amena",
+      "startCharacter": 199,
+      "endCharacterExclusive": 238,
+      "scriptDialogue": "মিতু, একটা কথা কইব মা। তুই রাগ করিস না।",
+      "audioStartSec": 269.04,
+      "audioEndSec": 273.7,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D010",
+      "comparisonCandidates": [
+        {
+          "id": "D010",
+          "match": true,
+          "start": 269.04,
+          "end": 273.7,
+          "character_match_fraction": 0.786,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " কোরিসনা"
+        },
+        {
+          "id": "D010",
+          "match": true,
+          "start": 269.04,
+          "end": 273.7,
+          "character_match_fraction": 0.737,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " কোরিসনা"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 19,
+      "speaker": "mitu",
+      "startCharacter": 11,
+      "endCharacterExclusive": 25,
+      "scriptDialogue": "কী হইছে আম্মা?",
+      "audioStartSec": 275.16,
+      "audioEndSec": 276.36,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D011",
+      "comparisonCandidates": [
+        {
+          "id": "D011",
+          "match": true,
+          "start": 275.16,
+          "end": 276.36,
+          "character_match_fraction": 0.545,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " কি",
+          "last_asr_word": " আমা"
+        },
+        {
+          "id": "D011",
+          "match": true,
+          "start": 275.16,
+          "end": 276.36,
+          "character_match_fraction": 0.571,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " কি",
+          "last_asr_word": " আমা"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 20,
+      "speaker": "amena",
+      "startCharacter": 50,
+      "endCharacterExclusive": 81,
+      "scriptDialogue": "আমি আবার বিয়া করার কথা ভাবতেছি।",
+      "audioStartSec": 280.04,
+      "audioEndSec": 283.52,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D012",
+      "comparisonCandidates": [
+        {
+          "id": "D012",
+          "match": true,
+          "start": 280.04,
+          "end": 283.52,
+          "character_match_fraction": 0.84,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " দেসি"
+        },
+        {
+          "id": "D012",
+          "match": true,
+          "start": 280.04,
+          "end": 283.075,
+          "character_match_fraction": 0.812,
+          "unmatched_edge_characters": 3,
+          "first_asr_word": " আমি",
+          "last_asr_word": " কোথভাপ"
+        },
+        {
+          "id": "D012",
+          "match": true,
+          "start": 280.04,
+          "end": 283.52,
+          "character_match_fraction": 0.92,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাপতেসি"
+        },
+        {
+          "id": "D012",
+          "match": true,
+          "start": 280.04,
+          "end": 283.4,
+          "character_match_fraction": 0.875,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাপতেসি"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 21,
+      "speaker": "mitu",
+      "startCharacter": 80,
+      "endCharacterExclusive": 93,
+      "scriptDialogue": "কী কইলা তুমি?",
+      "audioStartSec": 289.16,
+      "audioEndSec": 290.28,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D013",
+      "comparisonCandidates": [
+        {
+          "id": "D013",
+          "match": true,
+          "start": 289.16,
+          "end": 290.28,
+          "character_match_fraction": 0.9,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " কিকোইলা",
+          "last_asr_word": " তুমি"
+        },
+        {
+          "id": "D013",
+          "match": true,
+          "start": 289.16,
+          "end": 290.28,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " কিকোইলা",
+          "last_asr_word": " তুমি"
+        },
+        {
+          "id": "D013",
+          "match": true,
+          "start": 289.004,
+          "end": 290.28,
+          "character_match_fraction": 0.7,
+          "unmatched_edge_characters": 3,
+          "first_asr_word": " কোইলা",
+          "last_asr_word": " তুমি"
+        },
+        {
+          "id": "D013",
+          "match": true,
+          "start": 288.9,
+          "end": 290.28,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " কোইলা",
+          "last_asr_word": " তুমি"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 22,
+      "speaker": "amena",
+      "startCharacter": 32,
+      "endCharacterExclusive": 172,
+      "scriptDialogue": "বাজারে স্টেশনারির দোকান আছে না? করিম সাহেব। উনার স্ত্রী মারা গেছেন অনেক দিন হইছে। একটা মেয়ে আছে, বিয়া হইয়া গেছে। মানুষটা একা। তাই ভাবতেছি...",
+      "audioStartSec": 292.76,
+      "audioEndSec": 305.365,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D014",
+      "comparisonCandidates": [
+        {
+          "id": "D014",
+          "match": true,
+          "start": 292.76,
+          "end": 305.343,
+          "character_match_fraction": 0.824,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " ভাজারে",
+          "last_asr_word": " ভাপতেশে"
+        },
+        {
+          "id": "D014",
+          "match": true,
+          "start": 292.96,
+          "end": 305.365,
+          "character_match_fraction": 0.788,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " ভাজারে",
+          "last_asr_word": " ভাপতেশে"
+        },
+        {
+          "id": "D014",
+          "match": true,
+          "start": 292.56,
+          "end": 305.52,
+          "character_match_fraction": 0.787,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বাজারে",
+          "last_asr_word": " সি"
+        },
+        {
+          "id": "D014",
+          "match": true,
+          "start": 292.56,
+          "end": 305.32,
+          "character_match_fraction": 0.742,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " বাজারে",
+          "last_asr_word": " ভাপতে"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 23,
+      "speaker": "mitu",
+      "startCharacter": 23,
+      "endCharacterExclusive": 96,
+      "scriptDialogue": "আব্বা মারা যাওয়ার পর তুমি আবার বিয়া করবা আম্মা? তোমার বয়স হইছে খেয়াল আছে?",
+      "audioStartSec": 307.66,
+      "audioEndSec": 312.22,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D015",
+      "comparisonCandidates": [
+        {
+          "id": "D015",
+          "match": true,
+          "start": 307.66,
+          "end": 311.72,
+          "character_match_fraction": 0.672,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " লাসে"
+        },
+        {
+          "id": "D015",
+          "match": true,
+          "start": 307.66,
+          "end": 312.22,
+          "character_match_fraction": 0.684,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " আমা"
+        },
+        {
+          "id": "D015",
+          "match": true,
+          "start": 307.66,
+          "end": 311.72,
+          "character_match_fraction": 0.672,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " লাসে"
+        },
+        {
+          "id": "D015",
+          "match": true,
+          "start": 307.66,
+          "end": 312.22,
+          "character_match_fraction": 0.684,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপ্বা",
+          "last_asr_word": " আমা"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 24,
+      "speaker": "amena",
+      "startCharacter": 24,
+      "endCharacterExclusive": 59,
+      "scriptDialogue": "তোর আব্বা মারা গেছে আট বছর হইছে মা।",
+      "audioStartSec": 313.7,
+      "audioEndSec": 318.08,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D016",
+      "comparisonCandidates": [
+        {
+          "id": "D016",
+          "match": true,
+          "start": 313.7,
+          "end": 317.62,
+          "character_match_fraction": 0.778,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " মা"
+        },
+        {
+          "id": "D016",
+          "match": true,
+          "start": 313.7,
+          "end": 317.62,
+          "character_match_fraction": 0.722,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " মা"
+        },
+        {
+          "id": "D016",
+          "match": true,
+          "start": 313.7,
+          "end": 318.08,
+          "character_match_fraction": 0.778,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " মারে"
+        },
+        {
+          "id": "D016",
+          "match": true,
+          "start": 313.7,
+          "end": 318.08,
+          "character_match_fraction": 0.778,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " মারে"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 25,
+      "speaker": "mitu",
+      "startCharacter": 0,
+      "endCharacterExclusive": 122,
+      "scriptDialogue": "আট বছর হইছে তো কী হইছে! আব্বারে ভুইলা গেছ? আমরা কি তোমার খোঁজ রাখি না? রাকিব তো প্রতি মাসে বিকাশে টাকা পাঠায়। আমিও তো আসি।",
+      "audioStartSec": 318.68,
+      "audioEndSec": 338.82,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D017",
+      "comparisonCandidates": [
+        {
+          "id": "D017",
+          "match": true,
+          "start": 317.62,
+          "end": 338.82,
+          "character_match_fraction": 0.699,
+          "unmatched_edge_characters": 15,
+          "first_asr_word": " আড",
+          "last_asr_word": " টাকা"
+        },
+        {
+          "id": "D017",
+          "match": true,
+          "start": 317.62,
+          "end": 338.82,
+          "character_match_fraction": 0.667,
+          "unmatched_edge_characters": 9,
+          "first_asr_word": " আড",
+          "last_asr_word": " টাকা"
+        },
+        {
+          "id": "D017",
+          "match": true,
+          "start": 318.68,
+          "end": 328.527,
+          "character_match_fraction": 0.774,
+          "unmatched_edge_characters": 3,
+          "first_asr_word": " আট",
+          "last_asr_word": " কোইলেন"
+        },
+        {
+          "id": "D017",
+          "match": true,
+          "start": 318.68,
+          "end": 326.55,
+          "character_match_fraction": 0.754,
+          "unmatched_edge_characters": 4,
+          "first_asr_word": " আট",
+          "last_asr_word": " আমি"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 26,
+      "speaker": "amena",
+      "startCharacter": 48,
+      "endCharacterExclusive": 314,
+      "scriptDialogue": "বিকাশের টাকা দিয়া কি কথা কওয়া যায় মা? মাগরিবের আজানের পর এই বাড়িটায় যখন অন্ধকার নামে, তখন ওই টাকাগুলা কি আমারে জিগায়—আমেনা, তোমার শরীরটা আজকে কেমন? তুই মাসে একদিন আসিস, রাকিব আসে ঈদে। বছরের বাকি দিনগুলা আমি এই বড় ঘরে কার লগে কথা কইয়া কাটাই, তোরা কোনোদিন হিসাব করছিস?",
+      "audioStartSec": 338.82,
+      "audioEndSec": 352.76,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "Rhetorical nested quote within Amena’s speech; do not invent a second speaker.",
+      "id": "D018",
+      "comparisonCandidates": [
+        {
+          "id": "D018",
+          "match": true,
+          "start": 338.82,
+          "end": 352.76,
+          "character_match_fraction": 0.493,
+          "unmatched_edge_characters": 88,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " করছিশ"
+        },
+        {
+          "id": "D018",
+          "match": true,
+          "start": 338.82,
+          "end": 352.76,
+          "character_match_fraction": 0.489,
+          "unmatched_edge_characters": 54,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " করছিশ"
+        },
+        {
+          "id": "D018",
+          "match": true,
+          "start": 329.26,
+          "end": 352.76,
+          "character_match_fraction": 0.823,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বিকা",
+          "last_asr_word": " করছিশ"
+        },
+        {
+          "id": "D018",
+          "match": true,
+          "start": 329.26,
+          "end": 352.76,
+          "character_match_fraction": 0.781,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " বিকা",
+          "last_asr_word": " করছিশ"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 28,
+      "speaker": "mahbub",
+      "startCharacter": 60,
+      "endCharacterExclusive": 149,
+      "scriptDialogue": "মিতু, ঠান্ডা মাথায় ভাবো। তোমার আম্মা মানুষটারে কতদিন ধইরা চেনেন? আগে মানুষটারে একটু জানো।",
+      "audioStartSec": 366.73,
+      "audioEndSec": 374.26,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D019",
+      "comparisonCandidates": [
+        {
+          "id": "D019",
+          "match": true,
+          "start": 366.73,
+          "end": 374.25,
+          "character_match_fraction": 0.847,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মি",
+          "last_asr_word": " জানো"
+        },
+        {
+          "id": "D019",
+          "match": true,
+          "start": 366.73,
+          "end": 374.25,
+          "character_match_fraction": 0.884,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মি",
+          "last_asr_word": " জানো"
+        },
+        {
+          "id": "D019",
+          "match": true,
+          "start": 366.72,
+          "end": 374.26,
+          "character_match_fraction": 0.861,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " জানো"
+        },
+        {
+          "id": "D019",
+          "match": true,
+          "start": 366.72,
+          "end": 374.26,
+          "character_match_fraction": 0.884,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " জানো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 29,
+      "speaker": "mitu",
+      "startCharacter": 20,
+      "endCharacterExclusive": 54,
+      "scriptDialogue": "তুমিও চাও আম্মা এই বয়সে বিয়া করুক?",
+      "audioStartSec": 376.46,
+      "audioEndSec": 379.11,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D020",
+      "comparisonCandidates": [
+        {
+          "id": "D020",
+          "match": true,
+          "start": 376.45,
+          "end": 379.11,
+          "character_match_fraction": 0.926,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুমি",
+          "last_asr_word": " রুক"
+        },
+        {
+          "id": "D020",
+          "match": true,
+          "start": 376.45,
+          "end": 379.11,
+          "character_match_fraction": 0.944,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুমি",
+          "last_asr_word": " রুক"
+        },
+        {
+          "id": "D020",
+          "match": true,
+          "start": 376.46,
+          "end": 379.047,
+          "character_match_fraction": 0.852,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " তুমি",
+          "last_asr_word": " রুখ"
+        },
+        {
+          "id": "D020",
+          "match": true,
+          "start": 376.46,
+          "end": 379.01,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " তুমি",
+          "last_asr_word": " রুখ"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 30,
+      "speaker": "mahbub",
+      "startCharacter": 12,
+      "endCharacterExclusive": 91,
+      "scriptDialogue": "আমি কী চাই সেইটা বড় কথা না। তোমার আম্মা একজন মানুষ, উনি কী চান সেটাও একটু ভাবো।",
+      "audioStartSec": 380.76,
+      "audioEndSec": 387.56,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D021",
+      "comparisonCandidates": [
+        {
+          "id": "D021",
+          "match": true,
+          "start": 380.76,
+          "end": 387.56,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাবো"
+        },
+        {
+          "id": "D021",
+          "match": true,
+          "start": 380.76,
+          "end": 387.56,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাবো"
+        },
+        {
+          "id": "D021",
+          "match": true,
+          "start": 380.76,
+          "end": 387.56,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাবো"
+        },
+        {
+          "id": "D021",
+          "match": true,
+          "start": 380.76,
+          "end": 387.56,
+          "character_match_fraction": 0.795,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " ভাবো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 31,
+      "speaker": "rakib",
+      "startCharacter": 59,
+      "endCharacterExclusive": 143,
+      "scriptDialogue": "আপা, আম্মারে বুঝাও। সমাজে মুখ থাকব না। আমি তো টাকা পাঠাইতেছি, দরকার হইলে আরও পাঠামু।",
+      "audioStartSec": 393.06,
+      "audioEndSec": 400.6,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D022",
+      "comparisonCandidates": [
+        {
+          "id": "D022",
+          "match": true,
+          "start": 393.02,
+          "end": 400.527,
+          "character_match_fraction": 0.892,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপা",
+          "last_asr_word": " পাঠামো"
+        },
+        {
+          "id": "D022",
+          "match": true,
+          "start": 393.02,
+          "end": 400.6,
+          "character_match_fraction": 0.878,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপা",
+          "last_asr_word": " পাঠামো"
+        },
+        {
+          "id": "D022",
+          "match": true,
+          "start": 393.06,
+          "end": 400.547,
+          "character_match_fraction": 0.877,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপা",
+          "last_asr_word": " পাঠামো"
+        },
+        {
+          "id": "D022",
+          "match": true,
+          "start": 393.06,
+          "end": 400.62,
+          "character_match_fraction": 0.854,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপা",
+          "last_asr_word": " পাঠামো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 32,
+      "speaker": "mitu",
+      "startCharacter": 57,
+      "endCharacterExclusive": 119,
+      "scriptDialogue": "রাকিব, তুই শেষ কবে আম্মার লগে বইসা দুপুরের ভাত খাইছিস মনে আছে?",
+      "audioStartSec": 408.53,
+      "audioEndSec": 413.99,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D023",
+      "comparisonCandidates": [
+        {
+          "id": "D023",
+          "match": true,
+          "start": 407.04,
+          "end": 413.44,
+          "character_match_fraction": 0.837,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " রাকিব",
+          "last_asr_word": " মনেযাশে"
+        },
+        {
+          "id": "D023",
+          "match": true,
+          "start": 407.04,
+          "end": 412.95,
+          "character_match_fraction": 0.812,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " রাকিব",
+          "last_asr_word": " মনেযাশে"
+        },
+        {
+          "id": "D023",
+          "match": true,
+          "start": 408.53,
+          "end": 414.81,
+          "character_match_fraction": 0.735,
+          "unmatched_edge_characters": 5,
+          "first_asr_word": " তুই",
+          "last_asr_word": " আসে।"
+        },
+        {
+          "id": "D023",
+          "match": true,
+          "start": 408.53,
+          "end": 413.99,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 3,
+          "first_asr_word": " তুই",
+          "last_asr_word": " আসে।"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 33,
+      "speaker": "rakib",
+      "startCharacter": 31,
+      "endCharacterExclusive": 72,
+      "scriptDialogue": "আমি তো ঢাকায় থাকি আপা, ছুটি পাওয়া যায় না।",
+      "audioStartSec": 417.73,
+      "audioEndSec": 421.31,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D024",
+      "comparisonCandidates": [
+        {
+          "id": "D024",
+          "match": true,
+          "start": 417.72,
+          "end": 421.3,
+          "character_match_fraction": 0.871,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " জায়না"
+        },
+        {
+          "id": "D024",
+          "match": true,
+          "start": 417.72,
+          "end": 421.3,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " জায়না"
+        },
+        {
+          "id": "D024",
+          "match": true,
+          "start": 417.73,
+          "end": 421.31,
+          "character_match_fraction": 0.871,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " জায়না"
+        },
+        {
+          "id": "D024",
+          "match": true,
+          "start": 417.73,
+          "end": 421.31,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমি",
+          "last_asr_word": " জায়না"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 35,
+      "speaker": "karim",
+      "startCharacter": 223,
+      "endCharacterExclusive": 241,
+      "scriptDialogue": "মিতু মা, ভালো আছো?",
+      "audioStartSec": 459.8,
+      "audioEndSec": 459.908,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D025",
+      "comparisonCandidates": [
+        {
+          "id": "D025",
+          "match": true,
+          "start": 459.8,
+          "end": 459.908,
+          "character_match_fraction": 0.077,
+          "unmatched_edge_characters": 10,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " আমারে"
+        },
+        {
+          "id": "D025",
+          "match": true,
+          "start": 459.8,
+          "end": 459.98,
+          "character_match_fraction": 0.143,
+          "unmatched_edge_characters": 5,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " আমারে"
+        },
+        {
+          "id": "D025",
+          "match": true,
+          "start": 448.44,
+          "end": 449.8,
+          "character_match_fraction": 0.769,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " তুমা",
+          "last_asr_word": " ছো"
+        },
+        {
+          "id": "D025",
+          "match": true,
+          "start": 448.44,
+          "end": 449.8,
+          "character_match_fraction": 0.714,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " তুমা",
+          "last_asr_word": " ছো"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 36,
+      "speaker": "karim",
+      "startCharacter": 90,
+      "endCharacterExclusive": 318,
+      "scriptDialogue": "মা, তোমার আম্মারে আমি খুব সম্মান করি। বয়সকালে মানুষের একটা কথা কওয়ার সঙ্গী লাগে। আমার তো ভুলো মন, চশমা মাথায় দিয়া সারা ঘর খুঁজি। তোমার আম্মা আমারে বকাঝকা করে, আমার শুনতে ভালো লাগে। উনি রাজি থাকলে বাকি জীবনটা একসঙ্গে কাটাইতে চাই।",
+      "audioStartSec": 459.908,
+      "audioEndSec": 479.62,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D026",
+      "comparisonCandidates": [
+        {
+          "id": "D026",
+          "match": true,
+          "start": 459.908,
+          "end": 478.9,
+          "character_match_fraction": 0.811,
+          "unmatched_edge_characters": 10,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " জাই"
+        },
+        {
+          "id": "D026",
+          "match": true,
+          "start": 459.98,
+          "end": 478.9,
+          "character_match_fraction": 0.821,
+          "unmatched_edge_characters": 6,
+          "first_asr_word": " আমারে",
+          "last_asr_word": " জাই"
+        },
+        {
+          "id": "D026",
+          "match": true,
+          "start": 457.6,
+          "end": 479.62,
+          "character_match_fraction": 0.872,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মা",
+          "last_asr_word": " চাই।"
+        },
+        {
+          "id": "D026",
+          "match": true,
+          "start": 457.6,
+          "end": 479.62,
+          "character_match_fraction": 0.893,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মা",
+          "last_asr_word": " চাই।"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 37,
+      "speaker": "mitu",
+      "startCharacter": 18,
+      "endCharacterExclusive": 71,
+      "scriptDialogue": "আমার আব্বার জায়গা কিন্তু আপনি কোনোদিন নিতে পারবেন না।",
+      "audioStartSec": 481.4,
+      "audioEndSec": 484.52,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D027",
+      "comparisonCandidates": [
+        {
+          "id": "D027",
+          "match": true,
+          "start": 481.38,
+          "end": 484.5,
+          "character_match_fraction": 0.909,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমার",
+          "last_asr_word": " পারবেনা"
+        },
+        {
+          "id": "D027",
+          "match": true,
+          "start": 481.38,
+          "end": 484.5,
+          "character_match_fraction": 0.889,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আমার",
+          "last_asr_word": " পারবেনা"
+        },
+        {
+          "id": "D027",
+          "match": true,
+          "start": 481.4,
+          "end": 484.52,
+          "character_match_fraction": 0.932,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমার",
+          "last_asr_word": " পারবেননা"
+        },
+        {
+          "id": "D027",
+          "match": true,
+          "start": 481.4,
+          "end": 484.52,
+          "character_match_fraction": 0.926,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমার",
+          "last_asr_word": " পারবেননা"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 38,
+      "speaker": "karim",
+      "startCharacter": 23,
+      "endCharacterExclusive": 166,
+      "scriptDialogue": "আরে না মা, আনোয়ার ভাইয়ের জায়গা নিতে যামু ক্যান? উনি হইলেন বটগাছ। প্রত্যেক মানুষের জায়গা আলাদা। আমি শুধু বারান্দার এক কোণায় একটু বইসা থাকতে চাই।",
+      "audioStartSec": 487.18,
+      "audioEndSec": 497.96,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D028",
+      "comparisonCandidates": [
+        {
+          "id": "D028",
+          "match": true,
+          "start": 486.4,
+          "end": 497.96,
+          "character_match_fraction": 0.86,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আরে",
+          "last_asr_word": " চাই"
+        },
+        {
+          "id": "D028",
+          "match": true,
+          "start": 486.4,
+          "end": 497.96,
+          "character_match_fraction": 0.847,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আরে",
+          "last_asr_word": " চাই"
+        },
+        {
+          "id": "D028",
+          "match": true,
+          "start": 487.18,
+          "end": 497.96,
+          "character_match_fraction": 0.842,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আরে",
+          "last_asr_word": " চাই"
+        },
+        {
+          "id": "D028",
+          "match": true,
+          "start": 487.18,
+          "end": 497.96,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আরে",
+          "last_asr_word": " চাই"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 40,
+      "speaker": "shiuli",
+      "startCharacter": 71,
+      "endCharacterExclusive": 121,
+      "scriptDialogue": "আপা, আপনারও কি আব্বার বিয়া মাইনা নিতে কষ্ট হইতেছে?",
+      "audioStartSec": 509.32,
+      "audioEndSec": 517.42,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D029",
+      "comparisonCandidates": [
+        {
+          "id": "D029",
+          "match": true,
+          "start": 509.3,
+          "end": 517.42,
+          "character_match_fraction": 0.875,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " আপা",
+          "last_asr_word": " তেশে"
+        },
+        {
+          "id": "D029",
+          "match": true,
+          "start": 509.3,
+          "end": 517.42,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপা",
+          "last_asr_word": " তেশে"
+        },
+        {
+          "id": "D029",
+          "match": true,
+          "start": 509.32,
+          "end": 513.86,
+          "character_match_fraction": 0.9,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপা",
+          "last_asr_word": " হিতেশে"
+        },
+        {
+          "id": "D029",
+          "match": true,
+          "start": 509.32,
+          "end": 513.7,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আপা",
+          "last_asr_word": " হিতেশে"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 41,
+      "speaker": "mitu",
+      "startCharacter": 21,
+      "endCharacterExclusive": 40,
+      "scriptDialogue": "তোমারও কষ্ট হইতেছে?",
+      "audioStartSec": 517.42,
+      "audioEndSec": 517.56,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D030",
+      "comparisonCandidates": [
+        {
+          "id": "D030",
+          "match": true,
+          "start": 517.42,
+          "end": 517.56,
+          "character_match_fraction": 0.125,
+          "unmatched_edge_characters": 7,
+          "first_asr_word": " তেশে",
+          "last_asr_word": " তেশে"
+        },
+        {
+          "id": "D030",
+          "match": true,
+          "start": 517.42,
+          "end": 517.56,
+          "character_match_fraction": 0.091,
+          "unmatched_edge_characters": 5,
+          "first_asr_word": " তেশে",
+          "last_asr_word": " তেশে"
+        },
+        {
+          "id": "D030",
+          "match": true,
+          "start": 515.84,
+          "end": 517.58,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুমারো",
+          "last_asr_word": " হিতেশে"
+        },
+        {
+          "id": "D030",
+          "match": true,
+          "start": 515.84,
+          "end": 517.433,
+          "character_match_fraction": 0.727,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " তুমারো",
+          "last_asr_word": " হিতেশে"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 42,
+      "speaker": "shiuli",
+      "startCharacter": 31,
+      "endCharacterExclusive": 297,
+      "scriptDialogue": "আম্মা মারা যাওয়ার পর আব্বা একাই আছিল। আমি চাই আব্বা ভালো থাকুক। কিন্তু জানেন আপা, ঘরের কোণায় আমার আম্মার একটা পুরোনো সেলাই মেশিন আছে। আমি বাবার বাড়িতে গেলে ওইটার পাশে বইসা থাকি। মনে হয় আম্মা এখনো বইসা সেলাই করতেছে। নতুন মানুষ আইলে যদি আম্মার সেই মেশিনটা ফালাইয়া দেয়?",
+      "audioStartSec": 521.16,
+      "audioEndSec": 545.47,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D031",
+      "comparisonCandidates": [
+        {
+          "id": "D031",
+          "match": true,
+          "start": 521.16,
+          "end": 545.4,
+          "character_match_fraction": 0.448,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " দায়"
+        },
+        {
+          "id": "D031",
+          "match": true,
+          "start": 521.16,
+          "end": 545.47,
+          "character_match_fraction": 0.459,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " দায়"
+        },
+        {
+          "id": "D031",
+          "match": true,
+          "start": 521.16,
+          "end": 545.42,
+          "character_match_fraction": 0.825,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " দায়"
+        },
+        {
+          "id": "D031",
+          "match": true,
+          "start": 521.16,
+          "end": 545.47,
+          "character_match_fraction": 0.83,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " দায়"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 43,
+      "speaker": "mitu",
+      "startCharacter": 88,
+      "endCharacterExclusive": 129,
+      "scriptDialogue": "ফালাইবো না শিউলি। আমারও ঠিক একই রকম লাগে।",
+      "audioStartSec": 557.01,
+      "audioEndSec": 560.91,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D032",
+      "comparisonCandidates": [
+        {
+          "id": "D032",
+          "match": true,
+          "start": 557.0,
+          "end": 560.91,
+          "character_match_fraction": 0.875,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " ফালাই",
+          "last_asr_word": " লাগে"
+        },
+        {
+          "id": "D032",
+          "match": true,
+          "start": 557.0,
+          "end": 560.91,
+          "character_match_fraction": 0.864,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " ফালাই",
+          "last_asr_word": " লাগে"
+        },
+        {
+          "id": "D032",
+          "match": true,
+          "start": 557.01,
+          "end": 560.9,
+          "character_match_fraction": 0.875,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " ফালাই",
+          "last_asr_word": " লাগে"
+        },
+        {
+          "id": "D032",
+          "match": true,
+          "start": 557.01,
+          "end": 560.9,
+          "character_match_fraction": 0.864,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " ফালাই",
+          "last_asr_word": " লাগে"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 45,
+      "speaker": "amena",
+      "startCharacter": 71,
+      "endCharacterExclusive": 216,
+      "scriptDialogue": "মিতু, কালকে সকাল সকাল একটু আসিস মা। করিম সাহেব একটা নীল শাড়ি কিন্যা দিছেন। নিজের হাতে পড়লে আঁচলের কুঁচিটা ভালো হয় না। তুই আইসা একটু ঠিক কইরা দিস।",
+      "audioStartSec": 574.89,
+      "audioEndSec": 586.98,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D033",
+      "comparisonCandidates": [
+        {
+          "id": "D033",
+          "match": true,
+          "start": 574.89,
+          "end": 586.86,
+          "character_match_fraction": 0.85,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " দ�"
+        },
+        {
+          "id": "D033",
+          "match": true,
+          "start": 574.89,
+          "end": 586.86,
+          "character_match_fraction": 0.861,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " দ�"
+        },
+        {
+          "id": "D033",
+          "match": true,
+          "start": 574.28,
+          "end": 586.98,
+          "character_match_fraction": 0.858,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " দিস"
+        },
+        {
+          "id": "D033",
+          "match": true,
+          "start": 574.28,
+          "end": 586.98,
+          "character_match_fraction": 0.861,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মিতু",
+          "last_asr_word": " দিস"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 46,
+      "speaker": "mitu",
+      "startCharacter": 39,
+      "endCharacterExclusive": 50,
+      "scriptDialogue": "দেখি আম্মা।",
+      "audioStartSec": 592.04,
+      "audioEndSec": 593.84,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D034",
+      "comparisonCandidates": [
+        {
+          "id": "D034",
+          "match": true,
+          "start": 592.04,
+          "end": 593.82,
+          "character_match_fraction": 0.778,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেখি",
+          "last_asr_word": " আমা"
+        },
+        {
+          "id": "D034",
+          "match": true,
+          "start": 592.04,
+          "end": 593.82,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেখি",
+          "last_asr_word": " আমা"
+        },
+        {
+          "id": "D034",
+          "match": true,
+          "start": 592.04,
+          "end": 593.84,
+          "character_match_fraction": 0.889,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেখি",
+          "last_asr_word": " আমমা"
+        },
+        {
+          "id": "D034",
+          "match": true,
+          "start": 592.04,
+          "end": 593.84,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেখি",
+          "last_asr_word": " আমমা"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 50,
+      "speaker": "piu",
+      "startCharacter": 41,
+      "endCharacterExclusive": 85,
+      "scriptDialogue": "আম্মু, নানু এখন আর আমাগো বাসায় আসে না ক্যান?",
+      "audioStartSec": 638.04,
+      "audioEndSec": 642.3,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D035",
+      "comparisonCandidates": [
+        {
+          "id": "D035",
+          "match": true,
+          "start": 638.04,
+          "end": 642.28,
+          "character_match_fraction": 0.735,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমো",
+          "last_asr_word": " নাকেন"
+        },
+        {
+          "id": "D035",
+          "match": true,
+          "start": 638.04,
+          "end": 642.28,
+          "character_match_fraction": 0.818,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমো",
+          "last_asr_word": " নাকেন"
+        },
+        {
+          "id": "D035",
+          "match": true,
+          "start": 638.04,
+          "end": 642.3,
+          "character_match_fraction": 0.735,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমো",
+          "last_asr_word": " কেন?"
+        },
+        {
+          "id": "D035",
+          "match": true,
+          "start": 638.04,
+          "end": 642.3,
+          "character_match_fraction": 0.818,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমো",
+          "last_asr_word": " কেন?"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 51,
+      "speaker": "mitu",
+      "startCharacter": 11,
+      "endCharacterExclusive": 36,
+      "scriptDialogue": "নানুর নতুন সংসার হইছে মা।",
+      "audioStartSec": 644.04,
+      "audioEndSec": 646.14,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D036",
+      "comparisonCandidates": [
+        {
+          "id": "D036",
+          "match": true,
+          "start": 644.04,
+          "end": 646.14,
+          "character_match_fraction": 0.85,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নানুর",
+          "last_asr_word": " হয়সেমা"
+        },
+        {
+          "id": "D036",
+          "match": true,
+          "start": 644.04,
+          "end": 646.14,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নানুর",
+          "last_asr_word": " হয়সেমা"
+        },
+        {
+          "id": "D036",
+          "match": true,
+          "start": 644.04,
+          "end": 646.14,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নানু",
+          "last_asr_word": " হয়সেমা?"
+        },
+        {
+          "id": "D036",
+          "match": true,
+          "start": 644.04,
+          "end": 646.14,
+          "character_match_fraction": 0.692,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নানু",
+          "last_asr_word": " হয়সেমা?"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 52,
+      "speaker": "piu",
+      "startCharacter": 25,
+      "endCharacterExclusive": 111,
+      "scriptDialogue": "নতুন সংসার হইলে কি পুরোনো মানুষদের ভুইলা যাইতে হয় আম্মু? নানু কি এখন আর আমার নানু নাই?",
+      "audioStartSec": 648.82,
+      "audioEndSec": 655.38,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D037",
+      "comparisonCandidates": [
+        {
+          "id": "D037",
+          "match": true,
+          "start": 648.82,
+          "end": 655.38,
+          "character_match_fraction": 0.721,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নোতুন",
+          "last_asr_word": " নাই"
+        },
+        {
+          "id": "D037",
+          "match": true,
+          "start": 648.82,
+          "end": 655.38,
+          "character_match_fraction": 0.727,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " নোতুন",
+          "last_asr_word": " নাই"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 56,
+      "speaker": "mitu",
+      "startCharacter": 14,
+      "endCharacterExclusive": 44,
+      "scriptDialogue": "আম্মা, আব্বার কাপটা এখনো রাখছ?",
+      "audioStartSec": 691.56,
+      "audioEndSec": 695.29,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D038",
+      "comparisonCandidates": [
+        {
+          "id": "D038",
+          "match": true,
+          "start": 691.55,
+          "end": 695.14,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " ছো"
+        },
+        {
+          "id": "D038",
+          "match": true,
+          "start": 691.55,
+          "end": 695.29,
+          "character_match_fraction": 0.812,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " ছো"
+        },
+        {
+          "id": "D038",
+          "match": true,
+          "start": 691.56,
+          "end": 695.15,
+          "character_match_fraction": 0.833,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " ছো"
+        },
+        {
+          "id": "D038",
+          "match": true,
+          "start": 691.56,
+          "end": 695.3,
+          "character_match_fraction": 0.812,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " ছো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 57,
+      "speaker": "amena",
+      "startCharacter": 13,
+      "endCharacterExclusive": 49,
+      "scriptDialogue": "রাখমু না ক্যান? ওইটা তোর আব্বার কাপ।",
+      "audioStartSec": 696.91,
+      "audioEndSec": 700.69,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D039",
+      "comparisonCandidates": [
+        {
+          "id": "D039",
+          "match": true,
+          "start": 696.91,
+          "end": 700.69,
+          "character_match_fraction": 0.643,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " রাকমো",
+          "last_asr_word": " কাপ"
+        },
+        {
+          "id": "D039",
+          "match": true,
+          "start": 696.91,
+          "end": 700.69,
+          "character_match_fraction": 0.722,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " রাকমো",
+          "last_asr_word": " কাপ"
+        },
+        {
+          "id": "D039",
+          "match": true,
+          "start": 696.9,
+          "end": 700.68,
+          "character_match_fraction": 0.679,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " রাক্মু",
+          "last_asr_word": " কাপ"
+        },
+        {
+          "id": "D039",
+          "match": true,
+          "start": 696.9,
+          "end": 700.68,
+          "character_match_fraction": 0.722,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " রাক্মু",
+          "last_asr_word": " কাপ"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 58,
+      "speaker": "amena",
+      "startCharacter": 75,
+      "endCharacterExclusive": 180,
+      "scriptDialogue": "এইটা তোর চাচার। উনার ডায়াবেটিস তো, আমার কাপ থেইকা চা খাইলেই চিল্লাপাল্লা করেন, কয় চায়ে এত চিনি দিছ ক্যান!",
+      "audioStartSec": 707.62,
+      "audioEndSec": 716.76,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "Amena quotes Karim’s complaint; choose treatment after listening.",
+      "id": "D040",
+      "comparisonCandidates": [
+        {
+          "id": "D040",
+          "match": true,
+          "start": 707.61,
+          "end": 715.99,
+          "character_match_fraction": 0.747,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " এটাতুর",
+          "last_asr_word": " দিসোকেন"
+        },
+        {
+          "id": "D040",
+          "match": true,
+          "start": 707.61,
+          "end": 715.99,
+          "character_match_fraction": 0.75,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " এটাতুর",
+          "last_asr_word": " দিসোকেন"
+        },
+        {
+          "id": "D040",
+          "match": true,
+          "start": 707.62,
+          "end": 716.76,
+          "character_match_fraction": 0.759,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " এটাতুর",
+          "last_asr_word": " দিশোকেন।"
+        },
+        {
+          "id": "D040",
+          "match": true,
+          "start": 707.62,
+          "end": 716.76,
+          "character_match_fraction": 0.769,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " এটাতুর",
+          "last_asr_word": " দিশোকেন।"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 60,
+      "speaker": "amena",
+      "startCharacter": 125,
+      "endCharacterExclusive": 184,
+      "scriptDialogue": "শুনেন, বাজার থেইকা কাঁচা মরিচ আনতে কইছিলাম, আনেন নাই ক্যান?",
+      "audioStartSec": 733.12,
+      "audioEndSec": 737.38,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D041",
+      "comparisonCandidates": [
+        {
+          "id": "D041",
+          "match": true,
+          "start": 740.867,
+          "end": 741.04,
+          "character_match_fraction": 0.043,
+          "unmatched_edge_characters": 40,
+          "first_asr_word": " হাই",
+          "last_asr_word": " হাই"
+        },
+        {
+          "id": "D041",
+          "match": true,
+          "start": 733.12,
+          "end": 737.38,
+          "character_match_fraction": 0.66,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " শুনেন",
+          "last_asr_word": " কেন"
+        },
+        {
+          "id": "D041",
+          "match": true,
+          "start": 733.12,
+          "end": 737.38,
+          "character_match_fraction": 0.667,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " শুনেন",
+          "last_asr_word": " কেন"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "end-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 61,
+      "speaker": "karim",
+      "startCharacter": 32,
+      "endCharacterExclusive": 97,
+      "scriptDialogue": "হায় হায়, আজকেও ভুইলা গেছি? দোকানে ভিড় আছিল তো আমেনা, মনে আছিল না।",
+      "audioStartSec": 741.14,
+      "audioEndSec": 746.28,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D042",
+      "comparisonCandidates": [
+        {
+          "id": "D042",
+          "match": true,
+          "start": 741.14,
+          "end": 746.26,
+          "character_match_fraction": 0.714,
+          "unmatched_edge_characters": 8,
+          "first_asr_word": " আজ",
+          "last_asr_word": " না"
+        },
+        {
+          "id": "D042",
+          "match": true,
+          "start": 741.14,
+          "end": 746.26,
+          "character_match_fraction": 0.677,
+          "unmatched_edge_characters": 4,
+          "first_asr_word": " আজ",
+          "last_asr_word": " না"
+        },
+        {
+          "id": "D042",
+          "match": true,
+          "start": 740.02,
+          "end": 746.28,
+          "character_match_fraction": 0.653,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হাই",
+          "last_asr_word": " না,"
+        },
+        {
+          "id": "D042",
+          "match": true,
+          "start": 740.02,
+          "end": 746.28,
+          "character_match_fraction": 0.613,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হাই",
+          "last_asr_word": " না,"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement",
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 62,
+      "speaker": "amena",
+      "startCharacter": 13,
+      "endCharacterExclusive": 48,
+      "scriptDialogue": "আপনারে দিয়া কোনো কাজই ঠিকমতো হয় না।",
+      "audioStartSec": 747.92,
+      "audioEndSec": 760.24,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D043",
+      "comparisonCandidates": [
+        {
+          "id": "D043",
+          "match": true,
+          "start": 747.76,
+          "end": 760.24,
+          "character_match_fraction": 0.071,
+          "unmatched_edge_characters": 17,
+          "first_asr_word": " আ�",
+          "last_asr_word": " মো"
+        },
+        {
+          "id": "D043",
+          "match": true,
+          "start": 747.76,
+          "end": 761.84,
+          "character_match_fraction": 0.056,
+          "unmatched_edge_characters": 17,
+          "first_asr_word": " আ�",
+          "last_asr_word": " আ�"
+        },
+        {
+          "id": "D043",
+          "match": true,
+          "start": 747.92,
+          "end": 750.06,
+          "character_match_fraction": 0.893,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপনারে",
+          "last_asr_word": " না,"
+        },
+        {
+          "id": "D043",
+          "match": true,
+          "start": 747.92,
+          "end": 750.06,
+          "character_match_fraction": 0.944,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আপনারে",
+          "last_asr_word": " না,"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement",
+        "weak transcript match",
+        "implausibly long dialogue span"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 64,
+      "speaker": "karim",
+      "startCharacter": 167,
+      "endCharacterExclusive": 233,
+      "scriptDialogue": "মিতু মা, ভিতরে যাও। তোমরা মা-মেয়ে আজকে কথা কও। আমি দোকানে যাইতেছি।",
+      "audioStartSec": 777.22,
+      "audioEndSec": 783.58,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D044",
+      "comparisonCandidates": [
+        {
+          "id": "D044",
+          "match": true,
+          "start": 777.22,
+          "end": 783.58,
+          "character_match_fraction": 0.84,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মি",
+          "last_asr_word": " জাইতেসি"
+        },
+        {
+          "id": "D044",
+          "match": true,
+          "start": 777.22,
+          "end": 783.46,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " মি",
+          "last_asr_word": " জাইতেসি"
+        },
+        {
+          "id": "D044",
+          "match": true,
+          "start": 777.22,
+          "end": 783.6,
+          "character_match_fraction": 0.84,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " মি",
+          "last_asr_word": " জাইতেসি"
+        },
+        {
+          "id": "D044",
+          "match": true,
+          "start": 777.22,
+          "end": 783.475,
+          "character_match_fraction": 0.8,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " মি",
+          "last_asr_word": " জাইতেসি"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 66,
+      "speaker": "amena",
+      "startCharacter": 66,
+      "endCharacterExclusive": 204,
+      "scriptDialogue": "তোর আব্বা যেদিন মারা গেল, সকালে বাজারে যাওয়ার আগে চা চাইছিল। চায়ে চিনি বেশি হইছিল। খাইয়া আমারে হাইসা কইছিল—আমেনা, আজকে চা এত মিষ্টি ক্যান?",
+      "audioStartSec": 792.94,
+      "audioEndSec": 806.64,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "Nested memory: Amena reports Anwar’s words; choose treatment after listening.",
+      "id": "D045",
+      "comparisonCandidates": [
+        {
+          "id": "D045",
+          "match": true,
+          "start": 792.94,
+          "end": 806.62,
+          "character_match_fraction": 0.826,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " কেন"
+        },
+        {
+          "id": "D045",
+          "match": true,
+          "start": 792.94,
+          "end": 806.62,
+          "character_match_fraction": 0.791,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " কেন"
+        },
+        {
+          "id": "D045",
+          "match": true,
+          "start": 792.94,
+          "end": 806.64,
+          "character_match_fraction": 0.798,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " কেন"
+        },
+        {
+          "id": "D045",
+          "match": true,
+          "start": 792.94,
+          "end": 806.64,
+          "character_match_fraction": 0.791,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তুর",
+          "last_asr_word": " কেন"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 68,
+      "speaker": "karim",
+      "startCharacter": 92,
+      "endCharacterExclusive": 244,
+      "scriptDialogue": "আমেনা, কিছু খাইয়া নাও। সকাল থেইকা তো কিছু খাও নাই। মা মিতু, তুমিও খাও। আমারে আবার মসজিদে যাইতে হইবো, আসরের পর আনোয়ার ভাইয়ের লাইগা মিলাদের ব্যবস্থা করছি।",
+      "audioStartSec": 821.41,
+      "audioEndSec": 834.12,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D046",
+      "comparisonCandidates": [
+        {
+          "id": "D046",
+          "match": true,
+          "start": 821.4,
+          "end": 834.12,
+          "character_match_fraction": 0.815,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমেনা",
+          "last_asr_word": " কর্সি"
+        },
+        {
+          "id": "D046",
+          "match": true,
+          "start": 821.4,
+          "end": 834.013,
+          "character_match_fraction": 0.829,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আমেনা",
+          "last_asr_word": " কর্সি"
+        },
+        {
+          "id": "D046",
+          "match": true,
+          "start": 821.41,
+          "end": 834.12,
+          "character_match_fraction": 0.79,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমেনা",
+          "last_asr_word": " কর্সি"
+        },
+        {
+          "id": "D046",
+          "match": true,
+          "start": 821.41,
+          "end": 834.013,
+          "character_match_fraction": 0.789,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " আমেনা",
+          "last_asr_word": " কর্সি"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 70,
+      "speaker": "amena",
+      "startCharacter": 179,
+      "endCharacterExclusive": 225,
+      "scriptDialogue": "দ্যাখ, তোর আব্বারে এখন কী সুন্দর দেখা যাইতেছে।",
+      "audioStartSec": 866.4,
+      "audioEndSec": 871.1,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D047",
+      "comparisonCandidates": [
+        {
+          "id": "D047",
+          "match": true,
+          "start": 866.4,
+          "end": 871.1,
+          "character_match_fraction": 0.676,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেক",
+          "last_asr_word": " জযিতাসে"
+        },
+        {
+          "id": "D047",
+          "match": true,
+          "start": 866.4,
+          "end": 870.965,
+          "character_match_fraction": 0.739,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " দেক",
+          "last_asr_word": " জযিতাসে"
+        },
+        {
+          "id": "D047",
+          "match": true,
+          "start": 866.4,
+          "end": 871.1,
+          "character_match_fraction": 0.649,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " দেক",
+          "last_asr_word": " জযিতাসে"
+        },
+        {
+          "id": "D047",
+          "match": true,
+          "start": 866.4,
+          "end": 870.965,
+          "character_match_fraction": 0.739,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " দেক",
+          "last_asr_word": " জযিতাসে"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "weak transcript match"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 71,
+      "speaker": "mitu",
+      "startCharacter": 11,
+      "endCharacterExclusive": 44,
+      "scriptDialogue": "হ আম্মা। এবার অনেক দিন ভালো থাকব।",
+      "audioStartSec": 873.02,
+      "audioEndSec": 876.76,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D048",
+      "comparisonCandidates": [
+        {
+          "id": "D048",
+          "match": true,
+          "start": 873.02,
+          "end": 876.708,
+          "character_match_fraction": 0.92,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হং",
+          "last_asr_word": " থাকবো"
+        },
+        {
+          "id": "D048",
+          "match": true,
+          "start": 873.02,
+          "end": 876.78,
+          "character_match_fraction": 0.941,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হং",
+          "last_asr_word": " থাকবো"
+        },
+        {
+          "id": "D048",
+          "match": true,
+          "start": 873.02,
+          "end": 876.692,
+          "character_match_fraction": 0.92,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হং",
+          "last_asr_word": " থাকবো"
+        },
+        {
+          "id": "D048",
+          "match": true,
+          "start": 873.02,
+          "end": 876.76,
+          "character_match_fraction": 0.941,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " হং",
+          "last_asr_word": " থাকবো"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 72,
+      "speaker": "mitu",
+      "startCharacter": 102,
+      "endCharacterExclusive": 182,
+      "scriptDialogue": "আম্মা, বিয়ের দিন তো তোমার শাড়ির আঁচলটা ঠিক কইরা দিতে পারি নাই। মন খারাপ কইরো না।",
+      "audioStartSec": 886.05,
+      "audioEndSec": 892.52,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D049",
+      "comparisonCandidates": [
+        {
+          "id": "D049",
+          "match": true,
+          "start": 886.05,
+          "end": 892.51,
+          "character_match_fraction": 0.823,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " কোইরোনা"
+        },
+        {
+          "id": "D049",
+          "match": true,
+          "start": 886.05,
+          "end": 892.51,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " কোইরোনা"
+        },
+        {
+          "id": "D049",
+          "match": true,
+          "start": 886.04,
+          "end": 892.52,
+          "character_match_fraction": 0.839,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " কোইরোনা"
+        },
+        {
+          "id": "D049",
+          "match": true,
+          "start": 886.04,
+          "end": 892.52,
+          "character_match_fraction": 0.846,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " আমা",
+          "last_asr_word": " কোইরোনা"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 73,
+      "speaker": "amena",
+      "startCharacter": 41,
+      "endCharacterExclusive": 69,
+      "scriptDialogue": "তখন পারিস নাই, এখন তো পারিস।",
+      "audioStartSec": 897.63,
+      "audioEndSec": 900.32,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D050",
+      "comparisonCandidates": [
+        {
+          "id": "D050",
+          "match": true,
+          "start": 897.63,
+          "end": 900.3,
+          "character_match_fraction": 0.952,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তখন",
+          "last_asr_word": " পারিশ"
+        },
+        {
+          "id": "D050",
+          "match": true,
+          "start": 897.63,
+          "end": 900.3,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তখন",
+          "last_asr_word": " পারিশ"
+        },
+        {
+          "id": "D050",
+          "match": true,
+          "start": 897.12,
+          "end": 900.32,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তাখন",
+          "last_asr_word": " পারিশ"
+        },
+        {
+          "id": "D050",
+          "match": true,
+          "start": 897.12,
+          "end": 900.32,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " তাখন",
+          "last_asr_word": " পারিশ"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "start-boundary disagreement"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 74,
+      "speaker": "amena",
+      "startCharacter": 79,
+      "endCharacterExclusive": 90,
+      "scriptDialogue": "চা খাবি মা?",
+      "audioStartSec": 906.82,
+      "audioEndSec": 910.793,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D051",
+      "comparisonCandidates": [
+        {
+          "id": "D051",
+          "match": true,
+          "start": 906.82,
+          "end": 910.793,
+          "character_match_fraction": 0.625,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " চাখা",
+          "last_asr_word": " ভিম�"
+        },
+        {
+          "id": "D051",
+          "match": true,
+          "start": 906.82,
+          "end": 908.14,
+          "character_match_fraction": 0.5,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " চাখা",
+          "last_asr_word": " চাখা"
+        },
+        {
+          "id": "D051",
+          "match": true,
+          "start": 906.82,
+          "end": 910.972,
+          "character_match_fraction": 0.875,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " চাখা",
+          "last_asr_word": " ভিমাং।"
+        },
+        {
+          "id": "D051",
+          "match": true,
+          "start": 906.82,
+          "end": 908.14,
+          "character_match_fraction": 0.5,
+          "unmatched_edge_characters": 2,
+          "first_asr_word": " চাখা",
+          "last_asr_word": " চাখা"
+        }
+      ],
+      "boundaryReviewFlags": [
+        "end-boundary disagreement",
+        "weak transcript match",
+        "implausibly long dialogue span"
+      ],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    },
+    {
+      "paragraph": 75,
+      "speaker": "mitu",
+      "startCharacter": 29,
+      "endCharacterExclusive": 65,
+      "scriptDialogue": "খামু। তবে আব্বার কাপে দিও না কিন্তু।",
+      "audioStartSec": 912.18,
+      "audioEndSec": 915.32,
+      "status": "unverified comparison candidate; NOT render lock",
+      "reviewNote": "",
+      "id": "D052",
+      "comparisonCandidates": [
+        {
+          "id": "D052",
+          "match": true,
+          "start": 912.12,
+          "end": 915.251,
+          "character_match_fraction": 0.857,
+          "unmatched_edge_characters": 1,
+          "first_asr_word": " খামো",
+          "last_asr_word": " নকিন্তো"
+        },
+        {
+          "id": "D052",
+          "match": true,
+          "start": 912.12,
+          "end": 915.32,
+          "character_match_fraction": 0.938,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " খামো",
+          "last_asr_word": " নকিন্তো"
+        },
+        {
+          "id": "D052",
+          "match": true,
+          "start": 912.18,
+          "end": 915.32,
+          "character_match_fraction": 0.929,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " খামো",
+          "last_asr_word": " কিন্তু"
+        },
+        {
+          "id": "D052",
+          "match": true,
+          "start": 912.18,
+          "end": 915.32,
+          "character_match_fraction": 1.0,
+          "unmatched_edge_characters": 0,
+          "first_asr_word": " খামো",
+          "last_asr_word": " কিন্তু"
+        }
+      ],
+      "boundaryReviewFlags": [],
+      "listeningVerified": false,
+      "phonemeAligned": false
+    }
+  ]
+}

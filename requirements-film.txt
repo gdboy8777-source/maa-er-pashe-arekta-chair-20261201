@@ -1,0 +1,2 @@
+-r requirements-environments.txt
+rapidfuzz>=3.14,<4

@@ -1,0 +1,2218 @@
+{
+  "status": "full dialogue direction authored; not a completed animation or verified audio map",
+  "proofStyleUserApproved": true,
+  "newApprovalGateRequired": false,
+  "sourceScriptSha256": "7d8f47022ec2ad6d533a2fbf4f61c0c1f1fdf2b4b62ee77087f0403b0bba88a3",
+  "dialogueCount": 52,
+  "bubblePageCount": 120,
+  "dialogues": [
+    {
+      "dialogueId": "D001",
+      "speaker": "amena",
+      "text": "মিতু, তুই কি আসতেছিস না মা?",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "affection",
+        "settle": "worried"
+      },
+      "physicalActing": "Phone hand stays attached; free fingers gather sari end, then release.",
+      "gaze": "toward empty courtyard",
+      "bubblePages": [
+        {
+          "text": "মিতু, তুই কি আসতেছিস না মা?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 42.32,
+        "end": 44.64,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D002",
+      "speaker": "mitu",
+      "text": "না আম্মা। আজকে শরীরটা ভালো লাগতেছে না। আমি যাইতে পারব না।",
+      "emotionArc": {
+        "anticipation": "guilty",
+        "delivery": "worried",
+        "settle": "hurt"
+      },
+      "physicalActing": "Avoid gaze; phone grip tightens on the excuse; shoulders settle at refusal.",
+      "gaze": "window, then floor",
+      "bubblePages": [
+        {
+          "text": "না আম্মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 2,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আজকে শরীরটা ভালো লাগতেছে না।",
+          "scriptWordStart": 2,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি যাইতে পারব না।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 11,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 47.98,
+        "end": 53.28,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D003",
+      "speaker": "amena",
+      "text": "আচ্ছা। রোদের মধ্যে বাইর হওয়ার দরকার নাই। পিউরে সময়মতো খাওয়াইয়া দিস। আর শোন, ফ্রিজে মাছ রাখা আছে, তোর জামাইরে রান্না কইরা দিস।",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "affection",
+        "settle": "affection"
+      },
+      "physicalActing": "Absorb refusal, small accepting nod; palm turns toward food-storage direction.",
+      "gaze": "courtyard, then domestic task",
+      "bubblePages": [
+        {
+          "text": "আচ্ছা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 1,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "রোদের মধ্যে বাইর হওয়ার দরকার নাই।",
+          "scriptWordStart": 1,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "পিউরে সময়মতো খাওয়াইয়া দিস।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 11,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আর শোন, ফ্রিজে মাছ রাখা আছে, তোর জামাইরে রান্না কইরা দিস।",
+          "scriptWordStart": 11,
+          "scriptWordEndExclusive": 22,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 59.78,
+        "end": 71.46,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D004",
+      "speaker": "rakib_child",
+      "text": "আব্বা, আপার লাইগা প্রতিদিন কিছু আনো। আমার লাইগা আনো না ক্যান?",
+      "emotionArc": {
+        "anticipation": "curious",
+        "delivery": "annoyed",
+        "settle": "pleading"
+      },
+      "physicalActing": "Child steps beside father, looks up, opens empty palm without stamping.",
+      "gaze": "father face and pocket",
+      "bubblePages": [
+        {
+          "text": "আব্বা, আপার লাইগা প্রতিদিন কিছু আনো।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমার লাইগা আনো না ক্যান?",
+          "scriptWordStart": 6,
+          "scriptWordEndExclusive": 11,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 115.6,
+        "end": 120.48,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D005",
+      "speaker": "anwar",
+      "text": "বোকা ছেলে, তোর লাইগাও তো আনি। আগে পাঞ্জাবির পকেটটা দ্যাখ।",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "smile",
+        "settle": "affection"
+      },
+      "physicalActing": "Bend toward child; indicate own pocket; wait for child to discover gift.",
+      "gaze": "child, then pocket",
+      "bubblePages": [
+        {
+          "text": "বোকা ছেলে, তোর লাইগাও তো আনি।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আগে পাঞ্জাবির পকেটটা দ্যাখ।",
+          "scriptWordStart": 6,
+          "scriptWordEndExclusive": 10,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 123.06,
+        "end": 127.68,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D006",
+      "speaker": "anwar",
+      "text": "মা রে, কখনো যদি মনে খুব কষ্ট পাস, সোজা আব্বার কাছে চইলা আসবি। দিন হোক বা মাঝরাত হোক, আব্বার ঘরের দরজা কোনোদিন তোর লাইগা বন্ধ পাবি না।",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "determined",
+        "settle": "affection"
+      },
+      "physicalActing": "Offer reassuring hand near daughter; gentle open palm toward doorway; no repetitive pointing.",
+      "gaze": "daughter",
+      "bubblePages": [
+        {
+          "text": "মা রে, কখনো যদি মনে খুব কষ্ট পাস, সোজা আব্বার কাছে চইলা আসবি।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 13,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "দিন হোক বা মাঝরাত হোক, আব্বার ঘরের দরজা কোনোদিন তোর লাইগা বন্ধ",
+          "scriptWordStart": 13,
+          "scriptWordEndExclusive": 25,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "পাবি না।",
+          "scriptWordStart": 25,
+          "scriptWordEndExclusive": 27,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 148.63,
+        "end": 161.9,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D007",
+      "speaker": "amena",
+      "text": "মিতু, তোর আব্বার চশমাটা আমার ব্যাগে রাইখা দিছি মা। ডাঁটিটা একটু নড়বড়ে হইয়া গেছে, তুই একটু দেইখা রাখিস।",
+      "emotionArc": {
+        "anticipation": "held_tears",
+        "delivery": "worried",
+        "settle": "sad"
+      },
+      "physicalActing": "Hold glasses bag carefully; touch weak temple through cloth, then offer it.",
+      "gaze": "glasses bag, then daughter",
+      "bubblePages": [
+        {
+          "text": "মিতু, তোর আব্বার চশমাটা আমার ব্যাগে রাইখা দিছি মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "ডাঁটিটা একটু নড়বড়ে হইয়া গেছে, তুই একটু দেইখা রাখিস।",
+          "scriptWordStart": 9,
+          "scriptWordEndExclusive": 18,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 184.52,
+        "end": 193.6,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D008",
+      "speaker": "mitu",
+      "text": "আম্মা, কারেন্ট আছে? একা অন্ধকারে কী করো?",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "curious",
+        "settle": "worried"
+      },
+      "physicalActing": "Lean into phone slightly; free hand stops household work.",
+      "gaze": "dark window",
+      "bubblePages": [
+        {
+          "text": "আম্মা, কারেন্ট আছে?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "একা অন্ধকারে কী করো?",
+          "scriptWordStart": 3,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 235.78,
+        "end": 239.9,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D009",
+      "speaker": "amena",
+      "text": "অন্ধকারে বইসা বৃষ্টির শব্দ শুনি মা। টিনের চালে কী সুন্দর শব্দ হয়। ভালোই আছি। তুই পিউয়ের গায়ের কাঁথাটা ঠিকমতো দিয়া ঘুমাইস।",
+      "emotionArc": {
+        "anticipation": "sad",
+        "delivery": "affection",
+        "settle": "affection"
+      },
+      "physicalActing": "Listen to roof rain; turn softly to empty chair; blanket instruction gets a tiny nod.",
+      "gaze": "roof, empty chair",
+      "bubblePages": [
+        {
+          "text": "অন্ধকারে বইসা বৃষ্টির শব্দ শুনি মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "টিনের চালে কী সুন্দর শব্দ হয়।",
+          "scriptWordStart": 6,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "ভালোই আছি।",
+          "scriptWordStart": 12,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তুই পিউয়ের গায়ের কাঁথাটা ঠিকমতো দিয়া ঘুমাইস।",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 21,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 241.84,
+        "end": 251.98,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D010",
+      "speaker": "amena",
+      "text": "মিতু, একটা কথা কইব মা। তুই রাগ করিস না।",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "pleading",
+        "settle": "worried"
+      },
+      "physicalActing": "Gather sari at lap; pause before asking permission to speak.",
+      "gaze": "phone, lowered eyes",
+      "bubblePages": [
+        {
+          "text": "মিতু, একটা কথা কইব মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 5,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তুই রাগ করিস না।",
+          "scriptWordStart": 5,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 269.04,
+        "end": 273.7,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D011",
+      "speaker": "mitu",
+      "text": "কী হইছে আম্মা?",
+      "emotionArc": {
+        "anticipation": "curious",
+        "delivery": "worried",
+        "settle": "curious"
+      },
+      "physicalActing": "Stop hand task; chin lifts a little, not a comic shock.",
+      "gaze": "phone side",
+      "bubblePages": [
+        {
+          "text": "কী হইছে আম্মা?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 275.16,
+        "end": 276.36,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D012",
+      "speaker": "amena",
+      "text": "আমি আবার বিয়া করার কথা ভাবতেছি।",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "determined",
+        "settle": "worried"
+      },
+      "physicalActing": "Steady breath, release clenched sari; finish without triumph.",
+      "gaze": "phone side, then forward",
+      "bubblePages": [
+        {
+          "text": "আমি আবার বিয়া করার কথা ভাবতেছি।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 280.04,
+        "end": 283.52,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D013",
+      "speaker": "mitu",
+      "text": "কী কইলা তুমি?",
+      "emotionArc": {
+        "anticipation": "surprise",
+        "delivery": "disbelief",
+        "settle": "hurt"
+      },
+      "physicalActing": "Body stills before eyes widen; free hand drops, no huge flail.",
+      "gaze": "unfocused middle distance",
+      "bubblePages": [
+        {
+          "text": "কী কইলা তুমি?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 289.16,
+        "end": 290.28,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D014",
+      "speaker": "amena",
+      "text": "বাজারে স্টেশনারির দোকান আছে না? করিম সাহেব। উনার স্ত্রী মারা গেছেন অনেক দিন হইছে। একটা মেয়ে আছে, বিয়া হইয়া গেছে। মানুষটা একা। তাই ভাবতেছি...",
+      "emotionArc": {
+        "anticipation": "awkward",
+        "delivery": "thinking",
+        "settle": "worried"
+      },
+      "physicalActing": "Name the shop with a restrained directional palm; count no facts on fingers.",
+      "gaze": "courtyard/shop direction",
+      "bubblePages": [
+        {
+          "text": "বাজারে স্টেশনারির দোকান আছে না?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 5,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "করিম সাহেব।",
+          "scriptWordStart": 5,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "উনার স্ত্রী মারা গেছেন অনেক দিন হইছে।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "একটা মেয়ে আছে, বিয়া হইয়া গেছে।",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 20,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "মানুষটা একা।",
+          "scriptWordStart": 20,
+          "scriptWordEndExclusive": 22,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তাই ভাবতেছি...",
+          "scriptWordStart": 22,
+          "scriptWordEndExclusive": 24,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 292.56,
+        "end": 305.52,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D015",
+      "speaker": "mitu",
+      "text": "আব্বা মারা যাওয়ার পর তুমি আবার বিয়া করবা আম্মা? তোমার বয়স হইছে খেয়াল আছে?",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "angry",
+        "settle": "disbelief"
+      },
+      "physicalActing": "Lean forward on accusation; stop short of jabbing phone; jaw tension in silent gap.",
+      "gaze": "phone, away",
+      "bubblePages": [
+        {
+          "text": "আব্বা মারা যাওয়ার পর তুমি আবার বিয়া করবা আম্মা?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তোমার বয়স হইছে খেয়াল আছে?",
+          "scriptWordStart": 9,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 307.66,
+        "end": 311.48,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D016",
+      "speaker": "amena",
+      "text": "তোর আব্বা মারা গেছে আট বছর হইছে মা।",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "sad",
+        "settle": "determined"
+      },
+      "physicalActing": "Small lowered head, then raise chin to state eight years plainly.",
+      "gaze": "lap, then phone side",
+      "bubblePages": [
+        {
+          "text": "তোর আব্বা মারা গেছে আট বছর হইছে মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 8,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 313.7,
+        "end": 318.68,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D017",
+      "speaker": "mitu",
+      "text": "আট বছর হইছে তো কী হইছে! আব্বারে ভুইলা গেছ? আমরা কি তোমার খোঁজ রাখি না? রাকিব তো প্রতি মাসে বিকাশে টাকা পাঠায়। আমিও তো আসি।",
+      "emotionArc": {
+        "anticipation": "angry",
+        "delivery": "hurt",
+        "settle": "worried"
+      },
+      "physicalActing": "One emphatic free-hand beat, then defensive open palm; reduce motion as argument exhausts her.",
+      "gaze": "phone side",
+      "bubblePages": [
+        {
+          "text": "আট বছর হইছে তো কী হইছে!",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আব্বারে ভুইলা গেছ?",
+          "scriptWordStart": 6,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমরা কি তোমার খোঁজ রাখি না?",
+          "scriptWordStart": 9,
+          "scriptWordEndExclusive": 15,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "রাকিব তো প্রতি মাসে বিকাশে টাকা পাঠায়।",
+          "scriptWordStart": 15,
+          "scriptWordEndExclusive": 22,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমিও তো আসি।",
+          "scriptWordStart": 22,
+          "scriptWordEndExclusive": 25,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 318.68,
+        "end": 326.55,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D018",
+      "speaker": "amena",
+      "text": "বিকাশের টাকা দিয়া কি কথা কওয়া যায় মা? মাগরিবের আজানের পর এই বাড়িটায় যখন অন্ধকার নামে, তখন ওই টাকাগুলা কি আমারে জিগায়—আমেনা, তোমার শরীরটা আজকে কেমন? তুই মাসে একদিন আসিস, রাকিব আসে ঈদে। বছরের বাকি দিনগুলা আমি এই বড় ঘরে কার লগে কথা কইয়া কাটাই, তোরা কোনোদিন হিসাব করছিস?",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "sad",
+        "settle": "determined"
+      },
+      "physicalActing": "Touch empty chair once; open palm to large empty room; leave final question in stillness.",
+      "gaze": "empty chair, doorway, then phone",
+      "bubblePages": [
+        {
+          "text": "বিকাশের টাকা দিয়া কি কথা কওয়া যায় মা?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 8,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "মাগরিবের আজানের পর এই বাড়িটায় যখন অন্ধকার নামে, তখন ওই টাকাগুলা কি",
+          "scriptWordStart": 8,
+          "scriptWordEndExclusive": 20,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমারে জিগায়—আমেনা, তোমার শরীরটা আজকে কেমন?",
+          "scriptWordStart": 20,
+          "scriptWordEndExclusive": 26,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তুই মাসে একদিন আসিস, রাকিব আসে ঈদে।",
+          "scriptWordStart": 26,
+          "scriptWordEndExclusive": 33,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "বছরের বাকি দিনগুলা আমি এই বড় ঘরে কার লগে কথা কইয়া কাটাই, তোরা",
+          "scriptWordStart": 33,
+          "scriptWordEndExclusive": 46,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "কোনোদিন হিসাব করছিস?",
+          "scriptWordStart": 46,
+          "scriptWordEndExclusive": 49,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": "Keep retelling with the visible retelling character, not a portrait or imagined offscreen respondent. A separate staged flashback would require explicit sub-dialogue direction.",
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 329.26,
+        "end": 352.76,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D019",
+      "speaker": "mahbub",
+      "text": "মিতু, ঠান্ডা মাথায় ভাবো। তোমার আম্মা মানুষটারে কতদিন ধইরা চেনেন? আগে মানুষটারে একটু জানো।",
+      "emotionArc": {
+        "anticipation": "thinking",
+        "delivery": "affection",
+        "settle": "determined"
+      },
+      "physicalActing": "Sit near without crowding; one open hand invites consideration, no lecturing finger.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "মিতু, ঠান্ডা মাথায় ভাবো।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 4,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তোমার আম্মা মানুষটারে কতদিন ধইরা চেনেন?",
+          "scriptWordStart": 4,
+          "scriptWordEndExclusive": 10,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আগে মানুষটারে একটু জানো।",
+          "scriptWordStart": 10,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 366.72,
+        "end": 374.26,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D020",
+      "speaker": "mitu",
+      "text": "তুমিও চাও আম্মা এই বয়সে বিয়া করুক?",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "disbelief",
+        "settle": "worried"
+      },
+      "physicalActing": "Turn to husband; hands gather in lap before question.",
+      "gaze": "Mahbub",
+      "bubblePages": [
+        {
+          "text": "তুমিও চাও আম্মা এই বয়সে বিয়া করুক?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 376.45,
+        "end": 379.11,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D021",
+      "speaker": "mahbub",
+      "text": "আমি কী চাই সেইটা বড় কথা না। তোমার আম্মা একজন মানুষ, উনি কী চান সেটাও একটু ভাবো।",
+      "emotionArc": {
+        "anticipation": "thinking",
+        "delivery": "determined",
+        "settle": "affection"
+      },
+      "physicalActing": "Lean forward slightly; hand opens on mother as a person, then rests.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "আমি কী চাই সেইটা বড় কথা না।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তোমার আম্মা একজন মানুষ, উনি কী চান সেটাও একটু ভাবো।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 17,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 380.76,
+        "end": 387.56,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D022",
+      "speaker": "rakib",
+      "text": "আপা, আম্মারে বুঝাও। সমাজে মুখ থাকব না। আমি তো টাকা পাঠাইতেছি, দরকার হইলে আরও পাঠামু।",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "annoyed",
+        "settle": "determined"
+      },
+      "physicalActing": "Restless stance by work bed; phone hand fixed; free palm makes one money-related beat.",
+      "gaze": "phone, then cramped room",
+      "bubblePages": [
+        {
+          "text": "আপা, আম্মারে বুঝাও।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "সমাজে মুখ থাকব না।",
+          "scriptWordStart": 3,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি তো টাকা পাঠাইতেছি, দরকার হইলে আরও পাঠামু।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 15,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 393.02,
+        "end": 400.6,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D023",
+      "speaker": "mitu",
+      "text": "রাকিব, তুই শেষ কবে আম্মার লগে বইসা দুপুরের ভাত খাইছিস মনে আছে?",
+      "emotionArc": {
+        "anticipation": "thinking",
+        "delivery": "hurt",
+        "settle": "determined"
+      },
+      "physicalActing": "Look down before asking last shared meal; head lifts to hold question.",
+      "gaze": "floor, then phone side",
+      "bubblePages": [
+        {
+          "text": "রাকিব, তুই শেষ কবে আম্মার লগে বইসা দুপুরের ভাত খাইছিস মনে আছে?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 406.86,
+        "end": 414.81,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D024",
+      "speaker": "rakib",
+      "text": "আমি তো ঢাকায় থাকি আপা, ছুটি পাওয়া যায় না।",
+      "emotionArc": {
+        "anticipation": "awkward",
+        "delivery": "guilty",
+        "settle": "worried"
+      },
+      "physicalActing": "Weight shifts once; rub back of neck with free hand and stop.",
+      "gaze": "away from phone",
+      "bubblePages": [
+        {
+          "text": "আমি তো ঢাকায় থাকি আপা, ছুটি পাওয়া যায় না।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 417.73,
+        "end": 421.31,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D025",
+      "speaker": "karim",
+      "text": "মিতু মা, ভালো আছো?",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "shy",
+        "settle": "affection"
+      },
+      "physicalActing": "Give respectful small nod at safe distance; do not reach for daughter.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "মিতু মা, ভালো আছো?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 4,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 448.44,
+        "end": 449.8,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D026",
+      "speaker": "karim",
+      "text": "মা, তোমার আম্মারে আমি খুব সম্মান করি। বয়সকালে মানুষের একটা কথা কওয়ার সঙ্গী লাগে। আমার তো ভুলো মন, চশমা মাথায় দিয়া সারা ঘর খুঁজি। তোমার আম্মা আমারে বকাঝকা করে, আমার শুনতে ভালো লাগে। উনি রাজি থাকলে বাকি জীবনটা একসঙ্গে কাটাইতে চাই।",
+      "emotionArc": {
+        "anticipation": "shy",
+        "delivery": "affection",
+        "settle": "determined"
+      },
+      "physicalActing": "Touch glasses on head during self-deprecating memory; open hands for companionship; let them settle.",
+      "gaze": "Mitu, brief Amena glance",
+      "bubblePages": [
+        {
+          "text": "মা, তোমার আম্মারে আমি খুব সম্মান করি।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "বয়সকালে মানুষের একটা কথা কওয়ার সঙ্গী লাগে।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমার তো ভুলো মন, চশমা মাথায় দিয়া সারা ঘর খুঁজি।",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 24,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তোমার আম্মা আমারে বকাঝকা করে, আমার শুনতে ভালো লাগে।",
+          "scriptWordStart": 24,
+          "scriptWordEndExclusive": 33,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "উনি রাজি থাকলে বাকি জীবনটা একসঙ্গে কাটাইতে চাই।",
+          "scriptWordStart": 33,
+          "scriptWordEndExclusive": 41,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 457.6,
+        "end": 479.62,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D027",
+      "speaker": "mitu",
+      "text": "আমার আব্বার জায়গা কিন্তু আপনি কোনোদিন নিতে পারবেন না।",
+      "emotionArc": {
+        "anticipation": "hurt",
+        "delivery": "determined",
+        "settle": "hurt"
+      },
+      "physicalActing": "Feet remain planted; restrained raised palm sets boundary; no aggressive approach.",
+      "gaze": "Karim",
+      "bubblePages": [
+        {
+          "text": "আমার আব্বার জায়গা কিন্তু আপনি কোনোদিন নিতে পারবেন না।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 481.4,
+        "end": 484.52,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D028",
+      "speaker": "karim",
+      "text": "আরে না মা, আনোয়ার ভাইয়ের জায়গা নিতে যামু ক্যান? উনি হইলেন বটগাছ। প্রত্যেক মানুষের জায়গা আলাদা। আমি শুধু বারান্দার এক কোণায় একটু বইসা থাকতে চাই।",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "determined",
+        "settle": "shy"
+      },
+      "physicalActing": "Respect boundary with small nod; palm indicates veranda corner, not Anwar portrait replacement.",
+      "gaze": "Mitu, veranda corner",
+      "bubblePages": [
+        {
+          "text": "আরে না মা, আনোয়ার ভাইয়ের জায়গা নিতে যামু ক্যান?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "উনি হইলেন বটগাছ।",
+          "scriptWordStart": 9,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "প্রত্যেক মানুষের জায়গা আলাদা।",
+          "scriptWordStart": 12,
+          "scriptWordEndExclusive": 16,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি শুধু বারান্দার এক কোণায় একটু বইসা থাকতে চাই।",
+          "scriptWordStart": 16,
+          "scriptWordEndExclusive": 25,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 486.4,
+        "end": 497.96,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D029",
+      "speaker": "shiuli",
+      "text": "আপা, আপনারও কি আব্বার বিয়া মাইনা নিতে কষ্ট হইতেছে?",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "pleading",
+        "settle": "hurt"
+      },
+      "physicalActing": "Approach gently and stop; hands clasp loosely near sewing-machine table.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "আপা, আপনারও কি আব্বার বিয়া মাইনা নিতে কষ্ট হইতেছে?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 509.32,
+        "end": 513.86,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D030",
+      "speaker": "mitu",
+      "text": "তোমারও কষ্ট হইতেছে?",
+      "emotionArc": {
+        "anticipation": "surprise",
+        "delivery": "touched",
+        "settle": "worried"
+      },
+      "physicalActing": "Turn fully to Shiuli; shoulders soften; a listening pause follows.",
+      "gaze": "Shiuli",
+      "bubblePages": [
+        {
+          "text": "তোমারও কষ্ট হইতেছে?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 515.84,
+        "end": 517.58,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D031",
+      "speaker": "shiuli",
+      "text": "আম্মা মারা যাওয়ার পর আব্বা একাই আছিল। আমি চাই আব্বা ভালো থাকুক। কিন্তু জানেন আপা, ঘরের কোণায় আমার আম্মার একটা পুরোনো সেলাই মেশিন আছে। আমি বাবার বাড়িতে গেলে ওইটার পাশে বইসা থাকি। মনে হয় আম্মা এখনো বইসা সেলাই করতেছে। নতুন মানুষ আইলে যদি আম্মার সেই মেশিনটা ফালাইয়া দেয়?",
+      "emotionArc": {
+        "anticipation": "sad",
+        "delivery": "held_tears",
+        "settle": "afraid"
+      },
+      "physicalActing": "Fingertips rest on old sewing-machine edge; stroke once; withdraw hand at fear of removal.",
+      "gaze": "machine, then Mitu",
+      "bubblePages": [
+        {
+          "text": "আম্মা মারা যাওয়ার পর আব্বা একাই আছিল।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি চাই আব্বা ভালো থাকুক।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "কিন্তু জানেন আপা, ঘরের কোণায় আমার আম্মার একটা পুরোনো সেলাই মেশিন",
+          "scriptWordStart": 12,
+          "scriptWordEndExclusive": 23,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আছে।",
+          "scriptWordStart": 23,
+          "scriptWordEndExclusive": 24,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি বাবার বাড়িতে গেলে ওইটার পাশে বইসা থাকি।",
+          "scriptWordStart": 24,
+          "scriptWordEndExclusive": 32,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "মনে হয় আম্মা এখনো বইসা সেলাই করতেছে।",
+          "scriptWordStart": 32,
+          "scriptWordEndExclusive": 39,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "নতুন মানুষ আইলে যদি আম্মার সেই মেশিনটা ফালাইয়া দেয়?",
+          "scriptWordStart": 39,
+          "scriptWordEndExclusive": 48,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 521.16,
+        "end": 545.47,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D032",
+      "speaker": "mitu",
+      "text": "ফালাইবো না শিউলি। আমারও ঠিক একই রকম লাগে।",
+      "emotionArc": {
+        "anticipation": "touched",
+        "delivery": "determined",
+        "settle": "affection"
+      },
+      "physicalActing": "Offer hand to Shiuli only after eye contact; settle beside machine.",
+      "gaze": "Shiuli",
+      "bubblePages": [
+        {
+          "text": "ফালাইবো না শিউলি।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমারও ঠিক একই রকম লাগে।",
+          "scriptWordStart": 3,
+          "scriptWordEndExclusive": 8,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 557.0,
+        "end": 560.91,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D033",
+      "speaker": "amena",
+      "text": "মিতু, কালকে সকাল সকাল একটু আসিস মা। করিম সাহেব একটা নীল শাড়ি কিন্যা দিছেন। নিজের হাতে পড়লে আঁচলের কুঁচিটা ভালো হয় না। তুই আইসা একটু ঠিক কইরা দিস।",
+      "emotionArc": {
+        "anticipation": "shy",
+        "delivery": "affection",
+        "settle": "pleading"
+      },
+      "physicalActing": "Lift blue sari edge to inspect pleats; small hopeful nod into phone.",
+      "gaze": "blue sari, then phone side",
+      "bubblePages": [
+        {
+          "text": "মিতু, কালকে সকাল সকাল একটু আসিস মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "করিম সাহেব একটা নীল শাড়ি কিন্যা দিছেন।",
+          "scriptWordStart": 7,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "নিজের হাতে পড়লে আঁচলের কুঁচিটা ভালো হয় না।",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 22,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তুই আইসা একটু ঠিক কইরা দিস।",
+          "scriptWordStart": 22,
+          "scriptWordEndExclusive": 28,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 574.89,
+        "end": 586.86,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D034",
+      "speaker": "mitu",
+      "text": "দেখি আম্মা।",
+      "emotionArc": {
+        "anticipation": "guilty",
+        "delivery": "hurt",
+        "settle": "guilty"
+      },
+      "physicalActing": "Averted eyes and small ambiguous nod; no reassuring smile.",
+      "gaze": "down and away",
+      "bubblePages": [
+        {
+          "text": "দেখি আম্মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 2,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 592.04,
+        "end": 593.84,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D035",
+      "speaker": "piu",
+      "text": "আম্মু, নানু এখন আর আমাগো বাসায় আসে না ক্যান?",
+      "emotionArc": {
+        "anticipation": "curious",
+        "delivery": "worried",
+        "settle": "pleading"
+      },
+      "physicalActing": "Child pauses play; looks up; toy remains held, not teleporting away.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "আম্মু, নানু এখন আর আমাগো বাসায় আসে না ক্যান?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 638.04,
+        "end": 642.3,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D036",
+      "speaker": "mitu",
+      "text": "নানুর নতুন সংসার হইছে মা।",
+      "emotionArc": {
+        "anticipation": "awkward",
+        "delivery": "sad",
+        "settle": "guilty"
+      },
+      "physicalActing": "Crouch closer to child; avoid dismissive hand wave.",
+      "gaze": "Piu, then down",
+      "bubblePages": [
+        {
+          "text": "নানুর নতুন সংসার হইছে মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 5,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 644.04,
+        "end": 647.44,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D037",
+      "speaker": "piu",
+      "text": "নতুন সংসার হইলে কি পুরোনো মানুষদের ভুইলা যাইতে হয় আম্মু? নানু কি এখন আর আমার নানু নাই?",
+      "emotionArc": {
+        "anticipation": "curious",
+        "delivery": "hurt",
+        "settle": "pleading"
+      },
+      "physicalActing": "Child head tilt, fingers hold mother sleeve lightly; question is sincere, not sarcastic.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "নতুন সংসার হইলে কি পুরোনো মানুষদের ভুইলা যাইতে হয় আম্মু?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 10,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "নানু কি এখন আর আমার নানু নাই?",
+          "scriptWordStart": 10,
+          "scriptWordEndExclusive": 17,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 648.82,
+        "end": 655.38,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D038",
+      "speaker": "mitu",
+      "text": "আম্মা, আব্বার কাপটা এখনো রাখছ?",
+      "emotionArc": {
+        "anticipation": "surprise",
+        "delivery": "touched",
+        "settle": "worried"
+      },
+      "physicalActing": "Notice cracked cup from safe reach; stop hand before shelf; no cup relocation.",
+      "gaze": "cracked cup, then Amena",
+      "bubblePages": [
+        {
+          "text": "আম্মা, আব্বার কাপটা এখনো রাখছ?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 5,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 691.55,
+        "end": 695.29,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D039",
+      "speaker": "amena",
+      "text": "রাখমু না ক্যান? ওইটা তোর আব্বার কাপ।",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "determined",
+        "settle": "affection"
+      },
+      "physicalActing": "Follow daughter gaze to old cup; tiny matter-of-fact nod.",
+      "gaze": "cracked cup, then Mitu",
+      "bubblePages": [
+        {
+          "text": "রাখমু না ক্যান?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "ওইটা তোর আব্বার কাপ।",
+          "scriptWordStart": 3,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 696.9,
+        "end": 700.68,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D040",
+      "speaker": "amena",
+      "text": "এইটা তোর চাচার। উনার ডায়াবেটিস তো, আমার কাপ থেইকা চা খাইলেই চিল্লাপাল্লা করেন, কয় চায়ে এত চিনি দিছ ক্যান!",
+      "emotionArc": {
+        "anticipation": "smile",
+        "delivery": "affection",
+        "settle": "smile"
+      },
+      "physicalActing": "Indicate NEW blue cup without picking up old one; small amused shoulder movement.",
+      "gaze": "new blue cup, then Mitu",
+      "bubblePages": [
+        {
+          "text": "এইটা তোর চাচার।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "উনার ডায়াবেটিস তো, আমার কাপ থেইকা চা খাইলেই চিল্লাপাল্লা করেন, কয়",
+          "scriptWordStart": 3,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "চায়ে এত চিনি দিছ ক্যান!",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 19,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": "Keep retelling with the visible retelling character, not a portrait or imagined offscreen respondent. A separate staged flashback would require explicit sub-dialogue direction.",
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 707.61,
+        "end": 715.49,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D041",
+      "speaker": "amena",
+      "text": "শুনেন, বাজার থেইকা কাঁচা মরিচ আনতে কইছিলাম, আনেন নাই ক্যান?",
+      "emotionArc": {
+        "anticipation": "annoyed",
+        "delivery": "affection",
+        "settle": "annoyed"
+      },
+      "physicalActing": "Turn to arriving Karim; free palm asks about chilies; no threatening gesture.",
+      "gaze": "Karim and shopping bag",
+      "bubblePages": [
+        {
+          "text": "শুনেন, বাজার থেইকা কাঁচা মরিচ আনতে কইছিলাম, আনেন নাই ক্যান?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 10,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 733.12,
+        "end": 737.38,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D042",
+      "speaker": "karim",
+      "text": "হায় হায়, আজকেও ভুইলা গেছি? দোকানে ভিড় আছিল তো আমেনা, মনে আছিল না।",
+      "emotionArc": {
+        "anticipation": "surprise",
+        "delivery": "embarrassed",
+        "settle": "shy"
+      },
+      "physicalActing": "Inspect shopping bag, touch own forehead once; sheepish look toward Amena.",
+      "gaze": "bag, then Amena",
+      "bubblePages": [
+        {
+          "text": "হায় হায়, আজকেও ভুইলা গেছি?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 5,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "দোকানে ভিড় আছিল তো আমেনা, মনে আছিল না।",
+          "scriptWordStart": 5,
+          "scriptWordEndExclusive": 13,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 740.78,
+        "end": 746.26,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D043",
+      "speaker": "amena",
+      "text": "আপনারে দিয়া কোনো কাজই ঠিকমতো হয় না।",
+      "emotionArc": {
+        "anticipation": "annoyed",
+        "delivery": "affection",
+        "settle": "smile"
+      },
+      "physicalActing": "One short domestic scold; corners soften afterward, not rage.",
+      "gaze": "Karim",
+      "bubblePages": [
+        {
+          "text": "আপনারে দিয়া কোনো কাজই ঠিকমতো হয় না।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 747.92,
+        "end": 750.06,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D044",
+      "speaker": "karim",
+      "text": "মিতু মা, ভিতরে যাও। তোমরা মা-মেয়ে আজকে কথা কও। আমি দোকানে যাইতেছি।",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "determined",
+        "settle": "affection"
+      },
+      "physicalActing": "Open passage for mother/daughter; take shop bag and step away after speech.",
+      "gaze": "Mitu, then exit",
+      "bubblePages": [
+        {
+          "text": "মিতু মা, ভিতরে যাও।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 4,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তোমরা মা-মেয়ে আজকে কথা কও।",
+          "scriptWordStart": 4,
+          "scriptWordEndExclusive": 9,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমি দোকানে যাইতেছি।",
+          "scriptWordStart": 9,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 777.22,
+        "end": 783.6,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D045",
+      "speaker": "amena",
+      "text": "তোর আব্বা যেদিন মারা গেল, সকালে বাজারে যাওয়ার আগে চা চাইছিল। চায়ে চিনি বেশি হইছিল। খাইয়া আমারে হাইসা কইছিল—আমেনা, আজকে চা এত মিষ্টি ক্যান?",
+      "emotionArc": {
+        "anticipation": "sad",
+        "delivery": "held_tears",
+        "settle": "touched"
+      },
+      "physicalActing": "Hold tea cloth still; gaze returns to memory cup; tiny private smile through grief.",
+      "gaze": "old cup, then daughter",
+      "bubblePages": [
+        {
+          "text": "তোর আব্বা যেদিন মারা গেল, সকালে বাজারে যাওয়ার আগে চা চাইছিল।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 11,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "চায়ে চিনি বেশি হইছিল।",
+          "scriptWordStart": 11,
+          "scriptWordEndExclusive": 15,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "খাইয়া আমারে হাইসা কইছিল—আমেনা, আজকে চা এত মিষ্টি ক্যান?",
+          "scriptWordStart": 15,
+          "scriptWordEndExclusive": 24,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": "Keep retelling with the visible retelling character, not a portrait or imagined offscreen respondent. A separate staged flashback would require explicit sub-dialogue direction.",
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 792.94,
+        "end": 806.62,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D046",
+      "speaker": "karim",
+      "text": "আমেনা, কিছু খাইয়া নাও। সকাল থেইকা তো কিছু খাও নাই। মা মিতু, তুমিও খাও। আমারে আবার মসজিদে যাইতে হইবো, আসরের পর আনোয়ার ভাইয়ের লাইগা মিলাদের ব্যবস্থা করছি।",
+      "emotionArc": {
+        "anticipation": "worried",
+        "delivery": "affection",
+        "settle": "determined"
+      },
+      "physicalActing": "Set food down with table contact; offer without forcing; acknowledge portrait respectfully before leaving.",
+      "gaze": "Amena, Mitu, then Anwar portrait",
+      "bubblePages": [
+        {
+          "text": "আমেনা, কিছু খাইয়া নাও।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 4,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "সকাল থেইকা তো কিছু খাও নাই।",
+          "scriptWordStart": 4,
+          "scriptWordEndExclusive": 10,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "মা মিতু, তুমিও খাও।",
+          "scriptWordStart": 10,
+          "scriptWordEndExclusive": 14,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "আমারে আবার মসজিদে যাইতে হইবো, আসরের পর আনোয়ার ভাইয়ের লাইগা মিলাদের",
+          "scriptWordStart": 14,
+          "scriptWordEndExclusive": 25,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "ব্যবস্থা করছি।",
+          "scriptWordStart": 25,
+          "scriptWordEndExclusive": 27,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 821.4,
+        "end": 834.12,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D047",
+      "speaker": "amena",
+      "text": "দ্যাখ, তোর আব্বারে এখন কী সুন্দর দেখা যাইতেছে।",
+      "emotionArc": {
+        "anticipation": "touched",
+        "delivery": "affection",
+        "settle": "smile"
+      },
+      "physicalActing": "Inspect restored portrait with chin lifted; light fingertips on frame edge only.",
+      "gaze": "restored Anwar portrait",
+      "bubblePages": [
+        {
+          "text": "দ্যাখ, তোর আব্বারে এখন কী সুন্দর দেখা যাইতেছে।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 8,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 867.58,
+        "end": 870.56,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D048",
+      "speaker": "mitu",
+      "text": "হ আম্মা। এবার অনেক দিন ভালো থাকব।",
+      "emotionArc": {
+        "anticipation": "touched",
+        "delivery": "relief",
+        "settle": "affection"
+      },
+      "physicalActing": "Share portrait eyeline; small contented nod; hands lower after setting frame.",
+      "gaze": "portrait, then Amena",
+      "bubblePages": [
+        {
+          "text": "হ আম্মা।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 2,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "এবার অনেক দিন ভালো থাকব।",
+          "scriptWordStart": 2,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 873.02,
+        "end": 876.78,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D049",
+      "speaker": "mitu",
+      "text": "আম্মা, বিয়ের দিন তো তোমার শাড়ির আঁচলটা ঠিক কইরা দিতে পারি নাই। মন খারাপ কইরো না।",
+      "emotionArc": {
+        "anticipation": "guilty",
+        "delivery": "held_tears",
+        "settle": "touched"
+      },
+      "physicalActing": "Carefully gather sari pleats with mother consent; lower eyes at apology; do not tug body.",
+      "gaze": "sari pleats, then Amena",
+      "bubblePages": [
+        {
+          "text": "আম্মা, বিয়ের দিন তো তোমার শাড়ির আঁচলটা ঠিক কইরা দিতে পারি নাই।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 12,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "মন খারাপ কইরো না।",
+          "scriptWordStart": 12,
+          "scriptWordEndExclusive": 16,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 886.04,
+        "end": 892.52,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D050",
+      "speaker": "amena",
+      "text": "তখন পারিস নাই, এখন তো পারিস।",
+      "emotionArc": {
+        "anticipation": "touched",
+        "delivery": "affection",
+        "settle": "relief"
+      },
+      "physicalActing": "Offer sari edge into daughter hands; shoulders soften; allow a quiet shared beat.",
+      "gaze": "Mitu",
+      "bubblePages": [
+        {
+          "text": "তখন পারিস নাই, এখন তো পারিস।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 6,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 897.12,
+        "end": 900.32,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D051",
+      "speaker": "amena",
+      "text": "চা খাবি মা?",
+      "emotionArc": {
+        "anticipation": "affection",
+        "delivery": "smile",
+        "settle": "affection"
+      },
+      "physicalActing": "Turn toward tea service; offer fresh cup area, never automatically old memory cup.",
+      "gaze": "Mitu, then tea tray",
+      "bubblePages": [
+        {
+          "text": "চা খাবি মা?",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 3,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 906.82,
+        "end": 911.68,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    },
+    {
+      "dialogueId": "D052",
+      "speaker": "mitu",
+      "text": "খামু। তবে আব্বার কাপে দিও না কিন্তু।",
+      "emotionArc": {
+        "anticipation": "smile",
+        "delivery": "affection",
+        "settle": "relief"
+      },
+      "physicalActing": "Small playful head tilt toward old cup; open palm accepts fresh tea; finish beside mother, not toward camera.",
+      "gaze": "old cup, then Amena",
+      "bubblePages": [
+        {
+          "text": "খামু।",
+          "scriptWordStart": 0,
+          "scriptWordEndExclusive": 1,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        },
+        {
+          "text": "তবে আব্বার কাপে দিও না কিন্তু।",
+          "scriptWordStart": 1,
+          "scriptWordEndExclusive": 7,
+          "audioStart": null,
+          "audioEnd": null,
+          "timingPolicy": "derive from corrected dialogue word boundaries; never equal-duration pagination"
+        }
+      ],
+      "mouthPolicy": "Only assigned visible speaker. No narration lip sync. Other actors react silently. Portraits never talk.",
+      "nestedQuotePolicy": null,
+      "cameraPolicy": "Keep speaker head and bubble inside actual camera crop; bubble and pointer must avoid all visible faces including portraits.",
+      "evidenceProposal": {
+        "start": 912.18,
+        "end": 915.32,
+        "renderLocked": false
+      },
+      "directionAuthored": true,
+      "animationImplemented": false
+    }
+  ]
+}

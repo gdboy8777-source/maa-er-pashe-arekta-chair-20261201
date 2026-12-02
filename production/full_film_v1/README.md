@@ -1,0 +1,66 @@
+# Full-film production — canonical film repository
+
+Repository: `gdboy8777-source/maa-er-pashe-arekta-chair-20261201`.
+This is the film repo, NOT the standalone public character/asset library.
+
+## User authorization
+
+- The original 120-second narration/acting test was praised and full-film production authorized.
+- The user then approved the 32-second speaker-mouth/Bengali-bubble/atmosphere proof and asked to continue without another small-proof approval gate.
+- Retain the V4 cast, supplied single-narrator audio, speaker-only dialogue mouths, character-anchored face-safe bubbles, physical acting and restrained environmental life.
+- No script, storyboard or film narration is to be copied into the standalone library repo.
+
+## What is actually implemented
+
+- `scripts/film_dialogue_runtime.py`: shared mouth-pose candidates, role-dialogue gating, irregular blinks extended over the whole film, actor-specific emotions, seated/floor-seated variants and Bengali shaping. Bubble layout checks both its body and pointer against visible faces, including separately registered portrait faces.
+- `scripts/build_film_sequence_02.py`: 17 shots covering original narration 120–252 seconds: pocket/chocolate reveal, child bounce/landing, father's promise, hospital arrival/embrace, bag-to-hand glasses extraction, shop closure, family montage and storm phone call.
+- `scripts/build_film_sequence_03.py`: 20 shots covering 252–430.458333 seconds: greens sorting, tea handover, mother/daughter conflict, floor/chair staging, cup catch, Mahbub discussion, Rakib call and Mitu's self-recognition.
+- `full_dialogue_direction_v1.json`: 52 authored dialogue acting arcs and 120 exact-script bubble pages. An authored direction is not a rendered animation.
+- The first 120 seconds still need the shared dialogue runtime applied consistently. Later scenes after 430.458333 seconds are NOT implemented by these two renderers.
+
+## Reproducible local or remote sequence run
+
+```sh
+git submodule update --init --recursive
+python -m pip install -r requirements-film.txt
+python scripts/build_film_sequence_02.py          # internal stills/preflight images
+python scripts/build_film_sequence_02.py --render
+python scripts/verify_film_sequence.py 02
+python scripts/build_film_sequence_03.py --render
+python scripts/verify_film_sequence.py 03
+```
+
+Python 3.13; Cairo runtime required. Font and V4 rig come from the pinned `vendor/reference-assets` submodule. No downloaded reference photography is needed to render. Backgrounds are the original SVG files in `approvals/environment_redesign_v3/backgrounds/`.
+
+GitHub Actions workflow: `.github/workflows/film-production-sequences.yml` renders and technically checks the implemented sequences in separate runner jobs. It is prepared source, not proof that a remote workflow was dispatched. Artifact names include the source SHA. Artifacts have 30-day retention; final deliverables must additionally be backed up durably (for example a GitHub Release), not left only in artifacts.
+
+## Remotion final assembly
+
+`src/film.tsx` defines the actual `MaaErPasheArektaChair` composition with seven explicit, gap-free frame intervals at 1920×1080/24fps/22748 frames. It assembles code-generated SVG animation passes; it is not yet a direct per-frame React port of the Python character rig. The clip renderers use SVG + Cairo + FFmpeg. This distinction must not be hidden.
+
+The final composition mutes segment audio and uses the single continuous original narration, avoiding chunk AAC padding and discontinuities. `scripts/prepare_remotion_assembly.py` **refuses** to stage a full-film render if any segment, source hash, frame count, timing review or artistic QC receipt is missing. It must not manufacture placeholder scenes or call a diagnostic slate the film.
+
+```sh
+npm ci
+npm run typecheck
+python scripts/prepare_remotion_assembly.py
+# Only after the preceding full-film preflight succeeds, on a remote runner:
+npx remotion render src/index.ts MaaErPasheArektaChair final-film.mp4 --codec=h264
+```
+
+## Timing evidence: not an acoustic certification
+
+V1 compared script/ASR characters and sometimes generated implausible short medians. V2 performs global monotonic fuzzy-word matching with 1:2/2:1 token support, preserves ASR word boundaries, and retains the underlying evidence. Some early utterance starts include untrimmed pauses, ASR streams disagree, and lexical output has spelling errors.
+
+**No dialogue is independently listening-verified or phoneme-alignment-certified.** This is an unresolved full-delivery QC issue, not a reason to relabel ASR hypotheses as ground truth. `dialogue_word_evidence_v2.json` is a proposed internal timing source only. Its 42 broader lexical/boundary flags are not directly comparable with the narrower V1 26-flag count.
+
+## Known continuity/research limitations
+
+- The cracked memory cup opens in Mitu's kitchen but later appears on Amena's shelf in the supplied story. No unseen transfer is invented. The simultaneous duplicate was removed from the phone-call stages.
+- New blue cup is distinct from the cracked cream cup; steam belongs only to newly served tea.
+- V3 environment research quota and complete full-film continuity checks remain unfinished. Existing technical SVG checks do not certify those artistic criteria.
+- Local sequence renders were started before restoring remote write access. Do not claim these jobs ran on GitHub Actions.
+
+## Git hygiene
+
+Commit code, vector source, timing evidence, decisions and QC receipts. Do not commit generated frame caches, dependency trees, partial MP4s, third-party reference-photo collections or credentials. A local commit is NOT a confirmed GitHub backup; verify the remote SHA after a successful authenticated push.

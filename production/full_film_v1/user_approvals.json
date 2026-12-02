@@ -1,0 +1,12 @@
+{
+  "fullFilmAuthorized": true,
+  "dialogueBubbleFxStyleApproved": true,
+  "proofApprovalUserText": "valoi laglo clip ta so you can continue i approve this",
+  "newProofApprovalGateRequired": false,
+  "singleOriginalNarratorMustRemainUnchanged": true,
+  "directDialogueOnlyCorrectCharacterMouth": true,
+  "speechBubblesMustAvoidFacesAndPointToSpeakerHead": true,
+  "physicalActingAndRestrainedAtmosphereRequired": true,
+  "userRequestedUninterruptedProgressRatherThanStatusOnlyReplies": true,
+  "fullFilmComplete": false
+}

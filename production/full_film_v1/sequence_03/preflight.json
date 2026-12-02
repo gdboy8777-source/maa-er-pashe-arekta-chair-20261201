@@ -1,0 +1,7 @@
+{
+  "sampledFrames": 357,
+  "sampleIntervalSeconds": 0.5,
+  "speakerVisibilityAndBubbleAndPointerFaceCollisionAssertions": "passed",
+  "sourceSVGIdsAndXml": "passed",
+  "exactDialogueTimingVerified": false
+}

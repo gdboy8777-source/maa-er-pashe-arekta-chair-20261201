@@ -6,3 +6,11 @@ out/
 *.mp4
 __pycache__/
 *.pyc
+
+# Reproducible film render products (keep source and QC receipts in Git).
+public/film/
+production/full_film_v1/sequence_*/stills/
+production/full_film_v1/sequence_*/source_frames/
+production/full_film_v1/sequence_*/*.log
+production/full_film_v1/sequence_*/render_checks.json
+production/full_film_v1/sequence_*/*Contact_Sheet.jpg
