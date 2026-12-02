@@ -1,0 +1,31 @@
+{
+  "scope": "technical QC only, not final artistic or timing approval",
+  "sequence": "05",
+  "file": "Sequence_05_568_to_723s_1080p.mp4",
+  "frames": 3723,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "durationSeconds": 155.125,
+  "sourceAudioRange": [
+    568.0833333333334,
+    723.2083333333334
+  ],
+  "fullAudioVideoDecode": "passed",
+  "allblackFrames": 0,
+  "changingFramePairs": 3706,
+  "audioCorrelationToOriginalSource": 0.9999545628744866,
+  "audioPeakDbfs": -1.5074613094329834,
+  "sourceNarrationSha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+  "sha256": "8f48061a67b0798ca9b6ae5bf1f3a2aa9ab83e6b7bd72299d3d86133abbfe883",
+  "bytes": 12022943,
+  "motionMinimumFraction": 0.8,
+  "motionFraction": 0.9954337899543378,
+  "motionPassed": true,
+  "technicalPassed": true,
+  "dialogueTimingReviewed": false,
+  "artisticReviewComplete": false,
+  "finalDeliveryReady": false
+}

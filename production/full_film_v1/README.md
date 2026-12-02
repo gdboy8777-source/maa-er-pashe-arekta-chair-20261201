@@ -92,3 +92,7 @@ Sequences 05–07 now contain 50 directed shots covering the missed wedding thro
 Successful fixed sequence 04 has been downloaded, its SHA256 matched to the runner receipt: motion fraction 0.9975779594 and original-audio correlation 0.9999350415.
 
 The `Assemble full-length film review` workflow is designed to run automatically when the rendering workflow succeeds. It verifies all seven real artifacts, discards segment audio, stream-copies the complete animation and muxes the unchanged original narration once. Its output is explicitly a full-length **production review**, not an artistically certified final. The final Remotion gate remains fail-closed pending genuine timing/listening/artistic review; no review flag is fabricated.
+
+## All seven remote segment technical checks passed
+
+Render run 46961657250 completed successfully for sequences 05, 06 and 07. Downloaded MP4 SHA256 hashes match each runner verification receipt. Together with the earlier successful sequences 01–04, all seven segment renders now pass technical QC. This is not a claim of exact dialogue phonemes, listening verification or final artistic certification. Automatic full-length review assembly is run 46964906205; its completion/artifact status must be checked independently.

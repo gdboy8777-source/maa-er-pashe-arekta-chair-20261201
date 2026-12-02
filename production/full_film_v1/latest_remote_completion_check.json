@@ -1,0 +1,278 @@
+{
+  "render": {
+    "url": "https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46961657250",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "select",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python - <<'PY'",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "render (07)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install SVG, Bengali shaping and video dependencies",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Render actual code-authored animation",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Decode and verify original narration sync and frame counts",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "render (06)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install SVG, Bengali shaping and video dependencies",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Render actual code-authored animation",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Decode and verify original narration sync and frame counts",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "render (05)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install SVG, Bengali shaping and video dependencies",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Render actual code-authored animation",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Decode and verify original narration sync and frame counts",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15651215558,
+        "name": "film-sequence-05-45537e4086ffd7ffd1c7a60c7a76f263ccad1347",
+        "bytes": 11900427
+      },
+      {
+        "id": 15650054504,
+        "name": "film-sequence-06-45537e4086ffd7ffd1c7a60c7a76f263ccad1347",
+        "bytes": 8718788
+      },
+      {
+        "id": 15649219982,
+        "name": "film-sequence-07-45537e4086ffd7ffd1c7a60c7a76f263ccad1347",
+        "bytes": 6341111
+      }
+    ]
+  },
+  "assemblies": [
+    {
+      "id": 46964906205,
+      "url": "https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46964906205",
+      "status": "in_progress",
+      "conclusion": null,
+      "jobs": [
+        {
+          "id": 143762986480,
+          "name": "assemble",
+          "status": "in_progress",
+          "conclusion": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install technical verification dependencies",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify all seven artifacts and assemble one continuous narration",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "pending",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "artifacts": []
+    }
+  ]
+}
