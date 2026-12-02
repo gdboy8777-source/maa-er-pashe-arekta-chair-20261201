@@ -96,3 +96,9 @@ The `Assemble full-length film review` workflow is designed to run automatically
 ## All seven remote segment technical checks passed
 
 Render run 46961657250 completed successfully for sequences 05, 06 and 07. Downloaded MP4 SHA256 hashes match each runner verification receipt. Together with the earlier successful sequences 01–04, all seven segment renders now pass technical QC. This is not a claim of exact dialogue phonemes, listening verification or final artistic certification. Automatic full-length review assembly is run 46964906205; its completion/artifact status must be checked independently.
+
+## Full-length review export completed
+
+Assembly run 46964906205 succeeded and uploaded artifact 15652006161. Downloaded full review MP4: 63,185,493 bytes, 22,748 frames, 1920×1080 at 24fps, 947.833333s. SHA256 `cf23b6366ab5d59228f3a91539766347551a753736b95c82a3804830d07914c6` matches the remote receipt. Full audio/video decode passed, zero black frames, motion fraction 0.9492703, original-source audio correlation 0.9999383. Original narration is used once continuously without voice generation or time stretch.
+
+The full review MP4 has been presented as a downloadable workspace attachment. This is not final artistic or exact timing/phoneme certification: `dialogueTimingReviewed`, `artisticReviewComplete` and `finalDeliveryReady` remain false. See `full_review/REVIEW_NOTES.md` and `full_review/verification.json`.

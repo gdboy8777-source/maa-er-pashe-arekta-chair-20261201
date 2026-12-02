@@ -1,0 +1,84 @@
+{
+  "scope": "Full-length production REVIEW export; not artistically/listening-certified final",
+  "sequence": "FULL",
+  "file": "Maa_er_Pashe_Arekta_Chair_Full_Review_1080p.mp4",
+  "frames": 22748,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "durationSeconds": 947.8333333333334,
+  "sourceAudioRange": [
+    0,
+    947.8333333333334
+  ],
+  "fullAudioVideoDecode": "passed",
+  "allblackFrames": 0,
+  "changingFramePairs": 21594,
+  "audioCorrelationToOriginalSource": 0.9999383153108,
+  "audioPeakDbfs": -1.4957135915756226,
+  "sourceNarrationSha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+  "sha256": "cf23b6366ab5d59228f3a91539766347551a753736b95c82a3804830d07914c6",
+  "bytes": 63185493,
+  "motionMinimumFraction": 0.8,
+  "motionFraction": 0.9492702655178478,
+  "motionPassed": true,
+  "technicalPassed": true,
+  "dialogueTimingReviewed": false,
+  "artisticReviewComplete": false,
+  "finalDeliveryReady": false,
+  "segments": [
+    {
+      "sequence": "01",
+      "frames": 2880,
+      "sha256": "c11057e293004d95538d5a09b56ca18388434d48c73aba126ed7948e3972a175",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "02",
+      "frames": 3168,
+      "sha256": "783cff7484f036c0affd94cfe0ec9ae88512882d5ef57557cb5308b5bbe7d519",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "03",
+      "frames": 4283,
+      "sha256": "335a705af213d73e3e5fff1c5a472f4f610f9d11c166b3f1bc50ce27856efd7b",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "04",
+      "frames": 3303,
+      "sha256": "870a07ebb038f6c337f77ca2f9715393a260da7641216d1b978252197ed1d92c",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "05",
+      "frames": 3723,
+      "sha256": "8f48061a67b0798ca9b6ae5bf1f3a2aa9ab83e6b7bd72299d3d86133abbfe883",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "06",
+      "frames": 3113,
+      "sha256": "f1f1a5b0dd1097d068433cb5b39283e9b7f3fb9a50160f6acb9e82a0e1f2d921",
+      "technicalPassed": true
+    },
+    {
+      "sequence": "07",
+      "frames": 2278,
+      "sha256": "5617d7d58d5a87638e28ee6bf2d4db3ffbc5ca844f131a77a9ba8f91f677ce9f",
+      "technicalPassed": true
+    }
+  ],
+  "sourceNarrationUsedOnceContinuously": true,
+  "voiceRegenerated": false,
+  "voiceTimeStretched": false,
+  "reviewNeeded": [
+    "Full continuous visual and listening review",
+    "Dialogue word timings and phoneme accuracy",
+    "All critical prop/cloth/body contacts",
+    "Environment research quota and geography continuity"
+  ]
+}
