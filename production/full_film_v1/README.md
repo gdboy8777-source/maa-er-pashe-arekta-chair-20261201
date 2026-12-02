@@ -76,3 +76,7 @@ The first local process exited with status 137 near the end. Its finalized silen
 ## Sequence 03 render result
 
 The local sequence 03 job finished successfully: 4283 frames / 178.458333 seconds / 1920×1080 at 24fps. Full audio/video decode, zero-black-frame, motion and original-source audio-correlation checks passed; correlation 0.9998918616. Receipt: `sequence_03/verification.json`. Technical success is not independent dialogue listening or final artistic approval. Future render jobs now record source-file hashes, film commit and pinned library commit in their runtime receipt.
+
+## Authenticated GitHub production resumed
+
+User-supplied temporary authentication succeeded. The source commits through `e007ca8384ae7fb453f04d2f10c9b7b77022b8b8` were pushed and independently checked against the remote `main` ref. The repository is public. GitHub Actions run [46948380971](https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46948380971) has four separate production jobs for sequences 01, 02, 03 and 04. All four completed dependency setup and reached the actual SVG animation rendering step when checked. This supersedes the earlier authentication blocker, but is NOT a claim that the jobs finished, that all seven film parts exist, or that the full film passed final QA. No credential is included in source, receipts or workflow files.

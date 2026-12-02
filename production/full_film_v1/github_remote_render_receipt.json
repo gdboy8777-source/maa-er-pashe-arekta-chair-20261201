@@ -1,0 +1,51 @@
+{
+  "workflowId": 438720298,
+  "dispatchAccepted": true,
+  "sourceCommit": "e007ca8384ae7fb453f04d2f10c9b7b77022b8b8",
+  "sequences": [
+    "01",
+    "02",
+    "03",
+    "04"
+  ],
+  "fullFilmRender": false,
+  "run": {
+    "id": 46948380971,
+    "html_url": "https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46948380971",
+    "status": "in_progress",
+    "conclusion": null,
+    "head_sha": "e007ca8384ae7fb453f04d2f10c9b7b77022b8b8"
+  },
+  "jobs": [
+    {
+      "id": 143702800252,
+      "name": "select",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143702879200,
+      "name": "render (04)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 143702879260,
+      "name": "render (03)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 143702879561,
+      "name": "render (01)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 143702879658,
+      "name": "render (02)",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ]
+}
