@@ -6,8 +6,8 @@ import torch, torchaudio
 from transformers import Wav2Vec2ForCTC,Wav2Vec2Processor
 
 MODEL='tanmoyio/wav2vec2-large-xlsr-bengali'
-CASES=[(0,4,'আমি নিজের আম্মার দ্বিতীয় বিয়েতে যাইনি।'),
-       (161,175,'অথচ আব্বা মারা যাওয়ার দিন আমি স্বামীর বাড়ি থেইকা হাসপাতালে পৌঁছানোর আগেই সব শেষ হইয়া গেল।')]
+CASES=[(0,9,'আমি নিজের আম্মার দ্বিতীয় বিয়েতে যাইনি।'),
+       (157,173,'অথচ আব্বা মারা যাওয়ার দিন আমি স্বামীর বাড়ি থেইকা হাসপাতালে পৌঁছানোর আগেই সব শেষ হইয়া গেল।')]
 processor=Wav2Vec2Processor.from_pretrained(MODEL)
 model=Wav2Vec2ForCTC.from_pretrained(MODEL).eval()
 torch.set_num_threads(4)

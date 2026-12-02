@@ -1,0 +1,31 @@
+name: Prepare coarse narration review clips
+on:
+  workflow_dispatch:
+    inputs:
+      sentence_ids:
+        description: 'Up to 12 comma-separated IDs, e.g. T001,T010,T037'
+        required: true
+        default: T001,T010,T037,T101,T151,T201,T236
+permissions:
+  contents: read
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate clip builder
+        run: PYTHONPATH=scripts python -m unittest scripts/test_audio_review_clips.py
+      - name: Extract coarse review clips without re-encoding
+        env:
+          REVIEW_IDS: ${{ inputs.sentence_ids }}
+        run: python scripts/build_audio_review_clips.py --ids "$REVIEW_IDS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unreviewed-audio-review-clips
+          path: audio-review-clips/
+          if-no-files-found: error
+          retention-days: 30
