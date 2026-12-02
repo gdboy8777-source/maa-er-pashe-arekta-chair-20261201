@@ -9,8 +9,10 @@ on:
         default: all-implemented
         options:
           - all-implemented
+          - '01'
           - '02'
           - '03'
+          - '04'
 permissions:
   contents: read
 jobs:
@@ -26,8 +28,8 @@ jobs:
           python - <<'PY'
           import os,json
           selected=os.environ['SELECTED']
-          assert selected in ['all-implemented','02','03']
-          parts=['02','03'] if selected=='all-implemented' else [selected]
+          assert selected in ['all-implemented','01','02','03','04']
+          parts=['01','02','03','04'] if selected=='all-implemented' else [selected]
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('sequences='+json.dumps(parts)+'\n')
           PY

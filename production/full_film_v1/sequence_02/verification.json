@@ -1,0 +1,28 @@
+{
+  "scope": "technical QC only, not final artistic or timing approval",
+  "sequence": "02",
+  "file": "Sequence_02_120_to_252s_1080p.mp4",
+  "frames": 3168,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "durationSeconds": 132.0,
+  "sourceAudioRange": [
+    120,
+    252.0
+  ],
+  "fullAudioVideoDecode": "passed",
+  "allblackFrames": 0,
+  "changingFramePairs": 2851,
+  "audioCorrelationToOriginalSource": 0.9999479904035595,
+  "audioPeakDbfs": -1.895010232925415,
+  "sourceNarrationSha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+  "sha256": "eeaa3957d80101da96575c5e82202826b71b18caf313b1849753593760970f52",
+  "bytes": 6180914,
+  "technicalPassed": true,
+  "dialogueTimingReviewed": false,
+  "artisticReviewComplete": false,
+  "finalDeliveryReady": false
+}

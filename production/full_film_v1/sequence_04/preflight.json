@@ -1,0 +1,8 @@
+{
+  "sampledFrames": 80,
+  "speakerVisibilityAndBubbleAndPointerFaceCollisionAssertions": "passed",
+  "sourceSVGIdsAndXml": "passed",
+  "exactDialogueTimingVerified": false,
+  "animationImplemented": true,
+  "renderCompleted": false
+}

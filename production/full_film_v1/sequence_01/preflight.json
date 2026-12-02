@@ -1,0 +1,8 @@
+{
+  "targetedSamples": 21,
+  "allShotMidpointsRendered": true,
+  "speakerVisibilityBubbleBodyAndPointerFaceAssertions": "passed",
+  "sourceSvgIdsAndXml": "passed",
+  "renderCompleted": false,
+  "exactDialogueTimingVerified": false
+}

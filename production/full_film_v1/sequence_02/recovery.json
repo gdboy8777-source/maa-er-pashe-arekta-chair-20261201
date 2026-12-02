@@ -1,0 +1,11 @@
+{
+  "status": "internal production render recovered; verification still required",
+  "sequence": "02",
+  "prefixFramesPreserved": 3079,
+  "tailFramesRendered": 89,
+  "totalFrames": 3168,
+  "prefixSourceSnapshotWasNotRecorded": true,
+  "currentTailRuntimeSha256": "254eda0b950bd130129cc774515ad7305e1290e8b6077bb7509f10d4e19a64b6",
+  "sourceAudioIsContinuousOriginal": true,
+  "finalDeliveryReady": false
+}

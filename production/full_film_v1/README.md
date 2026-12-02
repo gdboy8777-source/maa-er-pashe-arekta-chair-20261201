@@ -12,11 +12,13 @@ This is the film repo, NOT the standalone public character/asset library.
 
 ## What is actually implemented
 
+- `scripts/build_film_sequence_01.py`: reapplies the approved shared dialogue/bubble/FX runtime to the praised 0–120s acting pass. All 16 shot midpoints and 21 targeted dialogue/contact samples rendered with speaker/face/pointer assertions passing. Source implementation exists; the updated complete 120s pass has not yet been rendered.
 - `scripts/film_dialogue_runtime.py`: shared mouth-pose candidates, role-dialogue gating, irregular blinks extended over the whole film, actor-specific emotions, seated/floor-seated variants and Bengali shaping. Bubble layout checks both its body and pointer against visible faces, including separately registered portrait faces.
 - `scripts/build_film_sequence_02.py`: 17 shots covering original narration 120–252 seconds: pocket/chocolate reveal, child bounce/landing, father's promise, hospital arrival/embrace, bag-to-hand glasses extraction, shop closure, family montage and storm phone call.
 - `scripts/build_film_sequence_03.py`: 20 shots covering 252–430.458333 seconds: greens sorting, tea handover, mother/daughter conflict, floor/chair staging, cup catch, Mahbub discussion, Rakib call and Mitu's self-recognition.
+- `scripts/build_film_sequence_04.py`: 15 shots covering 430.458333–568.083333 seconds: Karim explains companionship without replacing Anwar; Shiuli and Mitu share fear around the old sewing machine and cracked cup. Eighty sampled preflight frames passed; render not yet started.
 - `full_dialogue_direction_v1.json`: 52 authored dialogue acting arcs and 120 exact-script bubble pages. An authored direction is not a rendered animation.
-- The first 120 seconds still need the shared dialogue runtime applied consistently. Later scenes after 430.458333 seconds are NOT implemented by these two renderers.
+- The first 120-second updated pass and sequence 04 still need rendering. Later scenes after 568.083333 seconds are NOT yet implemented. Sequence 04 is implemented and preflighted but not rendered.
 
 ## Reproducible local or remote sequence run
 
@@ -28,6 +30,8 @@ python scripts/build_film_sequence_02.py --render
 python scripts/verify_film_sequence.py 02
 python scripts/build_film_sequence_03.py --render
 python scripts/verify_film_sequence.py 03
+python scripts/build_film_sequence_04.py --render
+python scripts/verify_film_sequence.py 04
 ```
 
 Python 3.13; Cairo runtime required. Font and V4 rig come from the pinned `vendor/reference-assets` submodule. No downloaded reference photography is needed to render. Backgrounds are the original SVG files in `approvals/environment_redesign_v3/backgrounds/`.
@@ -64,3 +68,7 @@ V1 compared script/ASR characters and sometimes generated implausible short medi
 ## Git hygiene
 
 Commit code, vector source, timing evidence, decisions and QC receipts. Do not commit generated frame caches, dependency trees, partial MP4s, third-party reference-photo collections or credentials. A local commit is NOT a confirmed GitHub backup; verify the remote SHA after a successful authenticated push.
+
+## Interrupted local sequence 02 recovery
+
+The first local process exited with status 137 near the end. Its finalized silent prefix was decodable: 3079 frames. `scripts/recover_interrupted_sequence.py 02` preserved those frames, rendered only the missing 89 frames, joined losslessly and muxed the original 120–252s narration. Full technical decode passed all 3168 frames; source-audio correlation was 0.9999479904. See `sequence_02/recovery.json` and `sequence_02/verification.json`. The original prefix runtime snapshot was not captured, so this remains an internal pass, not a certified canonical-release render. Final artistic/timing review is still required.

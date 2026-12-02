@@ -1,0 +1,15 @@
+{
+  "repository": "gdboy8777-source/maa-er-pashe-arekta-chair-20261201",
+  "localCommit": "51361e539b43bcbf2df75d2dbdda466684cbc981",
+  "localCommitVerified": true,
+  "remotePushSucceeded": false,
+  "remoteWorkflowDispatched": false,
+  "pushErrorSanitized": "error: unable to read askpass response from '/bin/false'\nfatal: could not read Username for 'https://github.com': terminal prompts disabled",
+  "blocker": "No usable GitHub push authentication available in this environment",
+  "activeProductionSequenceProcesses": [
+    "film-sequence-02-production-rend-e96e1b12",
+    "film-sequence-03-production-rend-bf7e0bf2"
+  ],
+  "verifiedRemoteMain": "b2caff28d4982e12ebca3bfb2c5fba3c5b2cec33",
+  "localCommitIsOnRemote": false
+}
