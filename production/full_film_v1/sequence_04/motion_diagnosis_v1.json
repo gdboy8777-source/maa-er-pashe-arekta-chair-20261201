@@ -1,0 +1,113 @@
+{
+  "decodedFrames": 3303,
+  "metadata": {
+    "ffmpeg_version": "n9.0.2-17-g2a571b6068-20260930 built with gcc 16.2.0 (crosstool-NG 1.29.0.7_b1a94f6)",
+    "codec": "h264",
+    "pix_fmt": "yuv420p(progressive)",
+    "audio_codec": "aac",
+    "fps": 24.0,
+    "source_size": [
+      1920,
+      1080
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "rotate": 0,
+    "duration": 137.63
+  },
+  "perShot": {
+    "meeting-karim": {
+      "totalPairs": 228,
+      "movingPairs": 204,
+      "maxStillRun": 2,
+      "movingFraction": 0.895
+    },
+    "respectful-greeting": {
+      "totalPairs": 245,
+      "movingPairs": 245,
+      "maxStillRun": 0,
+      "movingFraction": 1.0
+    },
+    "mother-gives-space": {
+      "totalPairs": 175,
+      "movingPairs": 154,
+      "maxStillRun": 7,
+      "movingFraction": 0.88
+    },
+    "karim-companion": {
+      "totalPairs": 281,
+      "movingPairs": 280,
+      "maxStillRun": 1,
+      "movingFraction": 0.996
+    },
+    "glasses-on-head-memory": {
+      "totalPairs": 251,
+      "movingPairs": 213,
+      "maxStillRun": 6,
+      "movingFraction": 0.849
+    },
+    "father-boundary": {
+      "totalPairs": 119,
+      "movingPairs": 117,
+      "maxStillRun": 1,
+      "movingFraction": 0.983
+    },
+    "veranda-corner": {
+      "totalPairs": 321,
+      "movingPairs": 304,
+      "maxStillRun": 6,
+      "movingFraction": 0.947
+    },
+    "not-yet-accepting": {
+      "totalPairs": 146,
+      "movingPairs": 97,
+      "maxStillRun": 10,
+      "movingFraction": 0.664
+    },
+    "shiuli-meeting": {
+      "totalPairs": 238,
+      "movingPairs": 176,
+      "maxStillRun": 16,
+      "movingFraction": 0.739
+    },
+    "shared-question": {
+      "totalPairs": 88,
+      "movingPairs": 39,
+      "maxStillRun": 39,
+      "movingFraction": 0.443
+    },
+    "machine-memory": {
+      "totalPairs": 352,
+      "movingPairs": 205,
+      "maxStillRun": 20,
+      "movingFraction": 0.582
+    },
+    "fear-of-removal": {
+      "totalPairs": 364,
+      "movingPairs": 250,
+      "maxStillRun": 24,
+      "movingFraction": 0.687
+    },
+    "remember-cracked-cup": {
+      "totalPairs": 123,
+      "movingPairs": 1,
+      "maxStillRun": 122,
+      "movingFraction": 0.008
+    },
+    "hands-and-promise": {
+      "totalPairs": 201,
+      "movingPairs": 110,
+      "maxStillRun": 27,
+      "movingFraction": 0.547
+    },
+    "equal-fear": {
+      "totalPairs": 170,
+      "movingPairs": 14,
+      "maxStillRun": 112,
+      "movingFraction": 0.082
+    }
+  },
+  "verificationThresholdUnchanged": 0.8
+}

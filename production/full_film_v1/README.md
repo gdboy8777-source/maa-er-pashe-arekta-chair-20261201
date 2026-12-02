@@ -80,3 +80,7 @@ The local sequence 03 job finished successfully: 4283 frames / 178.458333 second
 ## Authenticated GitHub production resumed
 
 User-supplied temporary authentication succeeded. The source commits through `e007ca8384ae7fb453f04d2f10c9b7b77022b8b8` were pushed and independently checked against the remote `main` ref. The repository is public. GitHub Actions run [46948380971](https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46948380971) has four separate production jobs for sequences 01, 02, 03 and 04. All four completed dependency setup and reached the actual SVG animation rendering step when checked. This supersedes the earlier authentication blocker, but is NOT a claim that the jobs finished, that all seven film parts exist, or that the full film passed final QA. No credential is included in source, receipts or workflow files.
+
+## Remote run result and sequence 04 correction
+
+Run 46948380971 finished: sequences 01, 02 and 03 passed render plus technical QC; sequence 04 finished rendering but failed the unchanged motion gate (2409/3303 changing frames, 72.93% vs required 80%). The passed remote artifacts have been downloaded and their video SHA256 hashes checked against the runner receipts. The sequence 04 artifact was inspected and its weak-motion shots measured individually; see `sequence_04/Motion_Fix_Review.md`. The motion correction passed targeted encoded tests, but a new full sequence-04 render/QC is still needed. Do not label the original red workflow as successful.

@@ -20,7 +20,17 @@ def render(t,save=False):
  i=next(i for i,s in enumerate(SHOTS) if s[0]<=t<s[1]);a,b,code,act=SHOTS[i];u=t-a;dur=b-a;im=BG[code].copy() if code!='insert' else Image.new('RGB',(1920,1080),'#dec99c');f='';cast=[];camera=(960,540,1);extra=[]
  def actor(n,x,g=1000,k=1.1,po=None,em='neutral',**kw):
   nonlocal f
-  s,m=F.render_actor(n,t,x,g,k,po,emotion_name=em,seed={'mitu':1,'amena':2,'karim':9,'shiuli':10}.get(n,11),**kw);f+=s;cast.append(m)
+  seed={'mitu':1,'amena':2,'karim':9,'shiuli':10}.get(n,11)
+  # Independent sub-pixel breathing keeps a listening character alive without moving planted soles.
+  # Counter-transform elbow/wrist controls: held hands and machine-edge contact stay in world space.
+  breath=.82*math.sin(t*(1.15+seed*.017)+seed*.79)
+  po=deepcopy(po or A.POSES['rest'])
+  po=[((el[0],el[1]-breath*.55),(wr[0],wr[1]-breath),kind,ang) for el,wr,kind,ang in po]
+  kw['dy']=kw.get('dy',0)+breath
+  if act=='equal-fear':
+   nodbeat=A.pulse(u,.4,1.7,3.5) if n=='mitu' else A.pulse(u,3.1,4.4,6.2)
+   kw['nod']=kw.get('nod',0)+1.7*nodbeat
+  s,m=F.render_actor(n,t,x,g,k,po,emotion_name=em,seed=seed,**kw);f+=s;cast.append(m)
  if code=='E04':
   extra=[[1138,310,1275,442]];kx,kg,kk=1255,1055,1.10;dx,dg,dk=828,1000,1.1
   if act=='meeting-karim':
@@ -62,7 +72,7 @@ def render(t,save=False):
  elif act=='remember-cracked-cup':
   f+=E.rect(0,744,1920,336,'#8d6845',0,'none')+E.cup(960,740,4.5,crack=True)
   # A memory insert, not an invented transfer between homes; no steam or new blue cup.
-  camera=(960,540,1.02)
+  camera=(960,620,1.02+.075*A.ramp(u,0,dur))
  if code!='insert':
   for j in range(7):
    xx=360+(j*151%1090)+8*math.sin(t*.26+j);yy=390+((j*83+t*(5+j%3))%490);f+=f'<circle cx="{xx:.2f}" cy="{yy:.2f}" r="1.5" fill="#ffe2a8" opacity=".17" stroke="none"/>'
