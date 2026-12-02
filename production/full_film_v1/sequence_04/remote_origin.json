@@ -1,0 +1,8 @@
+{
+  "runId": 46955533520,
+  "sourceCommit": "7cc4946e97145d2379423a3e3865d13a4cd07f74",
+  "artifactId": 15648346228,
+  "sha256MatchesRunnerReceipt": true,
+  "transport": "nightly.link public GitHub artifact mirror",
+  "technicalPassed": true
+}

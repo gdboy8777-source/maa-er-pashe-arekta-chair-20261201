@@ -4,7 +4,7 @@ import argparse,json,hashlib,subprocess,wave
 import numpy as np
 import imageio_ffmpeg
 R=Path(__file__).resolve().parents[1]
-P={'01':(0,2880,'Sequence_01_0_to_120s_1080p.mp4'),'02':(120,3168,'Sequence_02_120_to_252s_1080p.mp4'),'03':(252,4283,'Sequence_03_252_to_430s_1080p.mp4'),'04':(10331/24,3303,'Sequence_04_430_to_568s_1080p.mp4')}
+P={'01':(0,2880,'Sequence_01_0_to_120s_1080p.mp4'),'02':(120,3168,'Sequence_02_120_to_252s_1080p.mp4'),'03':(252,4283,'Sequence_03_252_to_430s_1080p.mp4'),'04':(10331/24,3303,'Sequence_04_430_to_568s_1080p.mp4'),'05':(13634/24,3723,'Sequence_05_568_to_723s_1080p.mp4'),'06':(17357/24,3113,'Sequence_06_723_to_852s_1080p.mp4'),'07':(20470/24,2278,'Sequence_07_852_to_947s_1080p.mp4')}
 def verify(sequence, video_path=None, report_dir=None):
  start,count,name=P[sequence];O=Path(report_dir) if report_dir else R/'production/full_film_v1'/f'sequence_{sequence}';O.mkdir(exist_ok=True,parents=True);path=Path(video_path) if video_path else O/name;FF=imageio_ffmpeg.get_ffmpeg_exe();assert path.is_file(),path
  decode=subprocess.run([FF,'-v','error','-i',str(path),'-f','null','-'],capture_output=True);assert decode.returncode==0 and not decode.stderr,decode.stderr.decode()

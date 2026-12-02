@@ -13,6 +13,10 @@ on:
           - '02'
           - '03'
           - '04'
+          - '05'
+          - '06'
+          - '07'
+          - remaining-05-07
 permissions:
   contents: read
 jobs:
@@ -28,8 +32,8 @@ jobs:
           python - <<'PY'
           import os,json
           selected=os.environ['SELECTED']
-          assert selected in ['all-implemented','01','02','03','04']
-          parts=['01','02','03','04'] if selected=='all-implemented' else [selected]
+          assert selected in ['all-implemented','remaining-05-07','01','02','03','04','05','06','07']
+          parts=['01','02','03','04','05','06','07'] if selected=='all-implemented' else (['05','06','07'] if selected=='remaining-05-07' else [selected])
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('sequences='+json.dumps(parts)+'\n')
           PY

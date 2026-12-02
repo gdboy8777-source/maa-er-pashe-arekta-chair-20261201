@@ -1,0 +1,97 @@
+{
+  "runUrl": "https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46955533520",
+  "status": "completed",
+  "conclusion": "success",
+  "sourceCommit": "7cc4946e97145d2379423a3e3865d13a4cd07f74",
+  "jobs": [
+    {
+      "id": 143728656465,
+      "name": "select",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python - <<'PY'",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 143728713043,
+      "name": "render (04)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install SVG, Bengali shaping and video dependencies",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Render actual code-authored animation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Decode and verify original narration sync and frame counts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15648346228,
+      "name": "film-sequence-04-7cc4946e97145d2379423a3e3865d13a4cd07f74",
+      "bytes": 7136029,
+      "expired": false
+    }
+  ]
+}

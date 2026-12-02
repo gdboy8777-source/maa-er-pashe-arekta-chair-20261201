@@ -13,7 +13,7 @@ def stills(module,times=None):
  contact.save(O/f'Sequence_{module.SEQUENCE}_Contact_Sheet.jpg',quality=92);print('stills',len(times),'checks',len(module.CHECKS),flush=True)
 
 def provenance():
- R=T.ROOT;paths=[R/'scripts'/n for n in ['film_dialogue_runtime.py','film_sequence_io.py','build_narration_test_v1.py','build_film_sequence_01.py','build_film_sequence_02.py','build_film_sequence_03.py','build_film_sequence_04.py']]
+ R=T.ROOT;paths=[R/'scripts'/n for n in ['film_dialogue_runtime.py','film_sequence_io.py','build_narration_test_v1.py','build_film_sequence_01.py','build_film_sequence_02.py','build_film_sequence_03.py','build_film_sequence_04.py','film_late_stage.py','build_film_sequence_05.py','build_film_sequence_06.py','build_film_sequence_07.py']]
  paths+=sorted((R/'approvals/environment_redesign_v3/backgrounds').glob('*.svg'))
  paths+=[R/'production/full_film_v1/dialogue_word_evidence_v2.json',R/'production/full_film_v1/full_dialogue_direction_v1.json']
  def commit(path):
