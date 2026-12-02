@@ -1,0 +1,540 @@
+[
+  {
+    "id": "E01",
+    "family": "kitchen",
+    "title": "মিতুর রান্নাঘর · দিনের master",
+    "en": "Mitu kitchen / daylight",
+    "shots": [
+      "S01",
+      "S03",
+      "S04",
+      "S06",
+      "S08"
+    ],
+    "note": "Window right; memory cup shelf centre-left. Clear standing lane between fridge and counter.",
+    "characters": [
+      "mitu"
+    ],
+    "svg": "svg/E01-kitchen.svg",
+    "background_svg": "backgrounds/E01-kitchen.svg",
+    "preview": "previews/E01-kitchen.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E02",
+    "family": "kitchen",
+    "title": "রান্নাঘর · কাপ ও কাউন্টার insert stage",
+    "en": "Kitchen / cup insert axis",
+    "shots": [
+      "S02"
+    ],
+    "note": "Same room axis. Enlarged cracked cup is in the near foreground, not a second cup on the shelf.",
+    "characters": [
+      "mitu"
+    ],
+    "svg": "svg/E02-kitchen.svg",
+    "background_svg": "backgrounds/E02-kitchen.svg",
+    "preview": "previews/E02-kitchen.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E03",
+    "family": "homestead",
+    "title": "আমেনার বাড়ি · উঠান ও প্রবেশপথ",
+    "en": "Amena homestead / courtyard day",
+    "shots": [
+      "S19",
+      "S20",
+      "S24",
+      "S25",
+      "S33",
+      "S51",
+      "S56",
+      "S66",
+      "S75"
+    ],
+    "note": "Persistent geography: gate left, veranda centre, door right, roof/gutters fixed in storm variant.",
+    "characters": [
+      "amena",
+      "mitu"
+    ],
+    "svg": "svg/E03-homestead.svg",
+    "background_svg": "backgrounds/E03-homestead.svg",
+    "preview": "previews/E03-homestead.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E04",
+    "family": "veranda",
+    "title": "বারান্দা · চা ও কথোপকথন",
+    "en": "Veranda / daytime conversation",
+    "shots": [
+      "S05",
+      "S07",
+      "S26",
+      "S27",
+      "S28",
+      "S29",
+      "S30",
+      "S31",
+      "S32",
+      "S39",
+      "S40",
+      "S41",
+      "S42"
+    ],
+    "note": "Closer courtyard axis: window left, doorway right. The spare chair remains a real physical object.",
+    "characters": [
+      "mitu",
+      "amena"
+    ],
+    "svg": "svg/E04-veranda.svg",
+    "background_svg": "backgrounds/E04-veranda.svg",
+    "preview": "previews/E04-veranda.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E05",
+    "family": "childhood-room",
+    "title": "শৈশবের ঘর · আব্বা ও দুই ভাইবোন",
+    "en": "Childhood room / family memory",
+    "shots": [
+      "S11",
+      "S12"
+    ],
+    "note": "Warm flat memory palette, not a glow/filter. Same family-home door/window design language.",
+    "characters": [
+      "mitu_child",
+      "rakib_child",
+      "anwar"
+    ],
+    "svg": "svg/E05-childhood-room.svg",
+    "background_svg": "backgrounds/E05-childhood-room.svg",
+    "preview": "previews/E05-childhood-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E06",
+    "family": "grocery",
+    "title": "আনোয়ারের ছোট মুদি দোকান",
+    "en": "Anwar grocery / stocked shop",
+    "shots": [
+      "S09",
+      "S10"
+    ],
+    "note": "Jars, biscuit stock, hanging sachets, scale and ledger. Counter intentionally masks lower body.",
+    "characters": [
+      "anwar"
+    ],
+    "svg": "svg/E06-grocery.svg",
+    "background_svg": "backgrounds/E06-grocery.svg",
+    "preview": "previews/E06-grocery.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E07",
+    "family": "grocery",
+    "title": "একই মুদি দোকান · বিক্রির পর",
+    "en": "Same grocery / closure variant",
+    "shots": [
+      "S18"
+    ],
+    "note": "Exact same façade and shelf coordinates; depleted stock and lowered shutter, no redesign.",
+    "characters": [
+      "rakib"
+    ],
+    "svg": "svg/E07-grocery.svg",
+    "background_svg": "backgrounds/E07-grocery.svg",
+    "preview": "previews/E07-grocery.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E08",
+    "family": "gate",
+    "title": "বাড়ির গেট · বিদায়ের রিকশা",
+    "en": "Home gate / farewell staging",
+    "shots": [
+      "S13",
+      "S14"
+    ],
+    "note": "Environment/scale review only. Mitu retains baseline outfit here; period bridal costume is not designed or approved.",
+    "characters": [
+      "anwar",
+      "mitu"
+    ],
+    "svg": "svg/E08-gate.svg",
+    "background_svg": "backgrounds/E08-gate.svg",
+    "preview": "previews/E08-gate.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E09",
+    "family": "hospital",
+    "title": "জেলা হাসপাতালের অপেক্ষার বারান্দা",
+    "en": "Hospital / waiting corridor",
+    "shots": [
+      "S15",
+      "S16",
+      "S17"
+    ],
+    "note": "Quiet waiting bench, muted cool walls and real corridor depth. No body, blood or graphic medical imagery.",
+    "characters": [
+      "mitu",
+      "amena"
+    ],
+    "svg": "svg/E09-hospital.svg",
+    "background_svg": "backgrounds/E09-hospital.svg",
+    "preview": "previews/E09-hospital.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E10",
+    "family": "living",
+    "title": "মিতুর বসার ঘর · দিনের আলো",
+    "en": "Mitu living room / day",
+    "shots": [
+      "S38",
+      "S52",
+      "S53",
+      "S54",
+      "S55"
+    ],
+    "note": "Window left, practical lamp right, child bag and low table; faces remain against quiet wall.",
+    "characters": [
+      "mitu",
+      "piu"
+    ],
+    "svg": "svg/E10-living.svg",
+    "background_svg": "backgrounds/E10-living.svg",
+    "preview": "previews/E10-living.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E11",
+    "family": "living",
+    "title": "একই বসার ঘর · রাতের আলাপ",
+    "en": "Same living room / night",
+    "shots": [
+      "S34",
+      "S35",
+      "S47"
+    ],
+    "note": "Furniture and architecture unchanged. Flat night palette; characters retain reference colours for this fit review.",
+    "characters": [
+      "mitu",
+      "mahbub"
+    ],
+    "svg": "svg/E11-living.svg",
+    "background_svg": "backgrounds/E11-living.svg",
+    "preview": "previews/E11-living.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E12",
+    "family": "dhaka-room",
+    "title": "রাকিবের ঢাকার ছোট ঘর ও কাজের কোণ",
+    "en": "Rakib Dhaka / rented work corner",
+    "shots": [
+      "S36",
+      "S37",
+      "S49"
+    ],
+    "note": "Compact rack, desk, work bag and bed. No generic skyline or invented city montage.",
+    "characters": [
+      "rakib"
+    ],
+    "svg": "svg/E12-dhaka-room.svg",
+    "background_svg": "backgrounds/E12-dhaka-room.svg",
+    "preview": "previews/E12-dhaka-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E13",
+    "family": "homestead",
+    "title": "একই বাড়ি · ঝড়বৃষ্টির রাত",
+    "en": "Same homestead / storm night",
+    "shots": [
+      "S21"
+    ],
+    "note": "Roof, door, windows, gate and veranda match E03 exactly. Weather marks are static review keys, not animation.",
+    "characters": [
+      "amena"
+    ],
+    "svg": "svg/E13-homestead.svg",
+    "background_svg": "backgrounds/E13-homestead.svg",
+    "preview": "previews/E13-homestead.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E14",
+    "family": "veranda",
+    "title": "আমেনার বারান্দা · অন্ধকারে বৃষ্টি শোনা",
+    "en": "Same veranda / power-cut rain night",
+    "shots": [
+      "S22"
+    ],
+    "note": "Same veranda as E04, before the new blue cup appears. This is the sheltered rain-listening axis, not a new bedroom.",
+    "characters": [
+      "amena"
+    ],
+    "svg": "svg/E14-veranda.svg",
+    "background_svg": "backgrounds/E14-veranda.svg",
+    "preview": "previews/E14-veranda.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E15",
+    "family": "village-lane",
+    "title": "শিউলির সঙ্গে দেখা · বাড়িফেরা গলি",
+    "en": "Village lane / Mitu meets Shiuli",
+    "shots": [
+      "S43",
+      "S45",
+      "S46"
+    ],
+    "note": "Gate/wall rhythm supports a two-shot and hand-contact close-up later. No new anonymous foreground cast.",
+    "characters": [
+      "mitu",
+      "shiuli"
+    ],
+    "svg": "svg/E15-village-lane.svg",
+    "background_svg": "backgrounds/E15-village-lane.svg",
+    "preview": "previews/E15-village-lane.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E16",
+    "family": "sewing-room",
+    "title": "শিউলির মায়ের সেলাই-মেশিনের কোণ",
+    "en": "Shiuli family room / sewing machine",
+    "shots": [
+      "S44"
+    ],
+    "note": "Dark manual machine, hand wheel, treadle and draped cloth. Machine stays here; not replaced by décor.",
+    "characters": [
+      "shiuli"
+    ],
+    "svg": "svg/E16-sewing-room.svg",
+    "background_svg": "backgrounds/E16-sewing-room.svg",
+    "preview": "previews/E16-sewing-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E17",
+    "family": "veranda",
+    "title": "ছোট ঘরোয়া বিয়ে · বারান্দার variant",
+    "en": "Veranda / modest wedding setup",
+    "shots": [
+      "S50"
+    ],
+    "note": "Same veranda; restrained flower string only. Blue sari is the established palette variant, not a new costume.",
+    "characters": [
+      "amena",
+      "karim"
+    ],
+    "svg": "svg/E17-veranda.svg",
+    "background_svg": "backgrounds/E17-veranda.svg",
+    "preview": "previews/E17-veranda.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E18",
+    "family": "living",
+    "title": "মিতুর নিজের ঘর · আব্বার আলাদা ছবি",
+    "en": "Mitu living room / her own family photograph",
+    "shots": [
+      "S48"
+    ],
+    "note": "Same Mitu living-room geometry as E10. A separate smaller family photograph stays here; Amena's wall photo and cup shelf are not relocated.",
+    "characters": [
+      "mitu"
+    ],
+    "svg": "svg/E18-living.svg",
+    "background_svg": "backgrounds/E18-living.svg",
+    "preview": "previews/E18-living.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E19",
+    "family": "photo-room",
+    "title": "ফিরে আসা · পুরোনো কাপের পাশে নীল কাপ",
+    "en": "Same photo room / return after wedding",
+    "shots": [
+      "S57"
+    ],
+    "note": "The new blue cup appears only now. Photo and old cup retain the exact E18 coordinates.",
+    "characters": [
+      "amena",
+      "mitu",
+      "piu"
+    ],
+    "svg": "svg/E19-photo-room.svg",
+    "background_svg": "backgrounds/E19-photo-room.svg",
+    "preview": "previews/E19-photo-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E20",
+    "family": "photo-room",
+    "title": "মৃত্যুবার্ষিকী · ছবির সামনে গন্ধরাজ",
+    "en": "Same photo room / remembrance morning",
+    "shots": [
+      "S65",
+      "S67",
+      "S68",
+      "S69",
+      "S70",
+      "S71"
+    ],
+    "note": "Same photo/shelf; white garland is an additive state. New blue cup retained; memory object never used for drinking.",
+    "characters": [
+      "amena",
+      "mitu"
+    ],
+    "svg": "svg/E20-photo-room.svg",
+    "background_svg": "backgrounds/E20-photo-room.svg",
+    "preview": "previews/E20-photo-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E21",
+    "family": "bazaar",
+    "title": "স্থানীয় বাজার · দুই দোকানের geography",
+    "en": "Local bazaar / stationery and frame shop",
+    "shots": [
+      "S72"
+    ],
+    "note": "Karim stationery on left, framing shop on right. Kept as a consistent lane map, not interchangeable shop fronts.",
+    "characters": [
+      "mitu",
+      "amena"
+    ],
+    "svg": "svg/E21-bazaar.svg",
+    "background_svg": "backgrounds/E21-bazaar.svg",
+    "preview": "previews/E21-bazaar.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E22",
+    "family": "frame-shop",
+    "title": "ছবি বাঁধাইয়ের দোকান",
+    "en": "Frame shop / new-frame counter",
+    "shots": [
+      "S73",
+      "S74"
+    ],
+    "note": "New frame appears after purchase. Shop interior matches the right-hand framing shop in E21.",
+    "characters": [
+      "mitu",
+      "amena"
+    ],
+    "svg": "svg/E22-frame-shop.svg",
+    "background_svg": "backgrounds/E22-frame-shop.svg",
+    "preview": "previews/E22-frame-shop.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E23",
+    "family": "veranda",
+    "title": "বারান্দা · সন্ধ্যার সংসার ও বাড়তি চেয়ার",
+    "en": "Same veranda / dusk and spare chair",
+    "shots": [
+      "S62",
+      "S63",
+      "S64",
+      "S81",
+      "S84"
+    ],
+    "note": "Same door/window/photo/shelf and chair locations as E04. E84 uses a reframing of the spare chair, not a second house.",
+    "characters": [
+      "amena",
+      "karim",
+      "piu"
+    ],
+    "svg": "svg/E23-veranda.svg",
+    "background_svg": "backgrounds/E23-veranda.svg",
+    "preview": "previews/E23-veranda.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E24",
+    "family": "photo-room",
+    "title": "শেষ দৃশ্য · নতুন ফ্রেম ও নীল শাড়ি",
+    "en": "Same photo room / final frame and sari",
+    "shots": [
+      "S76",
+      "S77",
+      "S78",
+      "S79",
+      "S80",
+      "S83"
+    ],
+    "note": "Only frame state changes; photograph and shelf anchors are unchanged. Old cup remains on shelf, new cup is for serving.",
+    "characters": [
+      "mitu",
+      "amena"
+    ],
+    "svg": "svg/E24-photo-room.svg",
+    "background_svg": "backgrounds/E24-photo-room.svg",
+    "preview": "previews/E24-photo-room.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E25",
+    "family": "homestead",
+    "title": "একই বাড়ি · শান্ত সন্ধ্যার exterior",
+    "en": "Same homestead / calm evening exterior",
+    "shots": [
+      "S82"
+    ],
+    "note": "Same E03/E13 house with no storm or rain marks. Evening settles calmly; veranda scale references stay under the roof.",
+    "characters": [
+      "amena",
+      "karim"
+    ],
+    "svg": "svg/E25-homestead.svg",
+    "background_svg": "backgrounds/E25-homestead.svg",
+    "preview": "previews/E25-homestead.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E26",
+    "family": "mitu-sleeping-area",
+    "title": "মিতুর ঘর · ঘুমন্ত পিউ ও কাঁথা",
+    "en": "Mitu home / Piu sleeping area at night",
+    "shots": [
+      "S23"
+    ],
+    "note": "Separate domestic sleeping-area axis for the quilt phone call. Piu is a static closed-eye fit drawing with face uncovered, not a sleeping animation.",
+    "characters": [
+      "mitu",
+      "piu"
+    ],
+    "svg": "svg/E26-mitu-sleeping-area.svg",
+    "background_svg": "backgrounds/E26-mitu-sleeping-area.svg",
+    "preview": "previews/E26-mitu-sleeping-area.jpg",
+    "status": "pending-user-approval"
+  },
+  {
+    "id": "E27",
+    "family": "veranda",
+    "title": "ফিরে আসার বারান্দা · চা ও রান্নাঘরের দরজা",
+    "en": "Same veranda / post-wedding tea and kitchen threshold",
+    "shots": [
+      "S58",
+      "S59",
+      "S60",
+      "S61"
+    ],
+    "note": "Same E04 structural anchors. Post-wedding blue cup is added to the shelf; practical kitchen appears through the same right-hand doorway. Active service cup is ivory, not a duplicate P05.",
+    "characters": [
+      "mitu",
+      "amena",
+      "piu"
+    ],
+    "svg": "svg/E27-veranda.svg",
+    "background_svg": "backgrounds/E27-veranda.svg",
+    "preview": "previews/E27-veranda.jpg",
+    "status": "pending-user-approval"
+  }
+]

@@ -1,0 +1,504 @@
+{
+  "passed": true,
+  "stages": 27,
+  "set_families": 15,
+  "panels_mapped": 84,
+  "svg_render_checks": 54,
+  "all_ten_character_designs_used": true,
+  "shared_geometry_pairs": [
+    "house day/calm night",
+    "veranda day/night",
+    "living day/night"
+  ],
+  "hero_prop_state_assertions": 4,
+  "video_rendered": false,
+  "user_approval": "pending",
+  "checks": [
+    {
+      "file": "svg/E04-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "49ccd06703dc91b69a9900c110b7d789341f5a134224c518585df631157435db"
+    },
+    {
+      "file": "svg/E14-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e6ef63bd6d06df8ec1249c7f30abf85cb1cab0d1957269a976d04051f9013e7f"
+    },
+    {
+      "file": "svg/E05-childhood-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "7ae7eae5eeeb8228d37be30467b7c2b25c6794f1adf9fe3a974425cc1d6810b5"
+    },
+    {
+      "file": "svg/E12-dhaka-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "aa3046f2b0e13d84497c08332802ae75554618abd36e876c530c63d8994a61a0"
+    },
+    {
+      "file": "svg/E20-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "4bb5f913501bc7d45cddb0dc2b7c2d921a977ce6bcf647af3fc4ceb2c02e745c"
+    },
+    {
+      "file": "svg/E06-grocery.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "b556823356bec34b7f41a97a048a8487e3136190ec51f4df8ff76e117d0c6397"
+    },
+    {
+      "file": "svg/E09-hospital.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "2292f54735a901e62fbb431c02cb0a0aad9e3a1bd5133fc9db84408883169e73"
+    },
+    {
+      "file": "svg/E13-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "31bd7c4d86c66efcbad46214ac51225ea87dbe6bf323d8320c8698a771a4e1a5"
+    },
+    {
+      "file": "svg/E26-mitu-sleeping-area.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e10c2e5bf9a51f9595217070b1cea69ac2abd06fa5ae9a1def3f28a2eebdc39b"
+    },
+    {
+      "file": "svg/E18-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "c5bd64ac241f63d05b1da74f336d4b26423a43245d025ee6ff60b909da2ba3ee"
+    },
+    {
+      "file": "svg/E02-kitchen.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "d0feedc8577a3ae9170ced877a4067b66a90ba6a8399968a6b513c2eb0212a64"
+    },
+    {
+      "file": "svg/E23-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "3d3717b382e1b8142262169537d6fd441038914f0f847036cdae12415a8811e0"
+    },
+    {
+      "file": "svg/E08-gate.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "fc5f0e528fe1dcf573ad786c41152eda404421e55aedda5e3e8e1b29b290fe97"
+    },
+    {
+      "file": "svg/E15-village-lane.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "9752edef61343be097ad68b23554eb1f73c7f3b8dd22eb8190f249e2c0870316"
+    },
+    {
+      "file": "svg/E22-frame-shop.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "3a937a702c589ac6a55589e86d37a9c5f0c6feaefeeb81141d4a65af88172b51"
+    },
+    {
+      "file": "svg/E11-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "c19aecc87507d7fba5721b227cd84c185c7164c1a6c2b8ec446fd562549456ff"
+    },
+    {
+      "file": "svg/E16-sewing-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "806ff0bb570fc18a407ec21ad34f65dea585b2e8238a3910a66f02afbee19712"
+    },
+    {
+      "file": "svg/E24-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "a464d4de6ec8f9738cf25efbee13c76ca3ac89053c6a72dce57594f4be3b8020"
+    },
+    {
+      "file": "svg/E19-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "8aca9d6edca3518e9e6b0f9333dc8a85be2ead5b255ee2db099a3e92828fb4aa"
+    },
+    {
+      "file": "svg/E21-bazaar.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "defef28fe287780573cc5f58ec08db4fcddb153e49d6e794f9e640f7b4e3b803"
+    },
+    {
+      "file": "svg/E07-grocery.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "633b88c32e2dc624e2900dbff832cff9421fae5efb622860029f6147d159438f"
+    },
+    {
+      "file": "svg/E17-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "817ce81fcceb711fe6da3a9239f901e0306b3383d0c5e3978b429f636c009617"
+    },
+    {
+      "file": "svg/E03-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e3abb8e8382fbb13e4f156e0bbfdae83ed706057c56e16060caec64db1d9d114"
+    },
+    {
+      "file": "svg/E01-kitchen.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e181ece51340da5249be3261e20352c1a1482749a9ca48797aec1204bc342aba"
+    },
+    {
+      "file": "svg/E10-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "f11b09f584252d732fac2eaf25e2bacd132c503ff06e048d3dcffeae9d094949"
+    },
+    {
+      "file": "svg/E25-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "8ac027a885231b6cd5560928e3881a5f5b280245538578118cec7dcfd951139e"
+    },
+    {
+      "file": "svg/E27-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "8e964cb334a12e821738457e4f5074bc91b6dba80cbbedc20d21bc46c71d4d20"
+    },
+    {
+      "file": "backgrounds/E04-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "9a2341de7ba359fce80bd4a24fd472ea5756dd0dabe9e27e8f49af42ac3734f3"
+    },
+    {
+      "file": "backgrounds/E14-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "f9d293565591778727bb555b856c013a338ac4738f67f32274eac2e790f0c492"
+    },
+    {
+      "file": "backgrounds/E05-childhood-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "14ec1bf738466c475201b76e80672f3049f517f24efa93e21dae035699c5de6a"
+    },
+    {
+      "file": "backgrounds/E12-dhaka-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "02ecc8ee66cc45d02297cef5a4f6ebb4c0ca99dc564200a7634362cacc2fb3a4"
+    },
+    {
+      "file": "backgrounds/E20-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "aff87b8fa93277bb2f235fa581b19b3a0a5d2b758de7e85a1e133238914e7098"
+    },
+    {
+      "file": "backgrounds/E06-grocery.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e13f78de0eb2ffec7b6e979ed0b33fc131f4ce70eb15ef4928295cc6480b4ef7"
+    },
+    {
+      "file": "backgrounds/E09-hospital.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "6cf316291d9049d0aeba2e0abadc2b092dfa768dfecd560b055652a3da308f72"
+    },
+    {
+      "file": "backgrounds/E13-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "b0252c96ae1f3b22fff830d761853c909332debc9e4cfcd7143ca4a6b81145ee"
+    },
+    {
+      "file": "backgrounds/E26-mitu-sleeping-area.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "636ec3411c49edaba562b12b7af97571adacacdee50f662934701da34c4cfd6e"
+    },
+    {
+      "file": "backgrounds/E18-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "e6d0cf88acdf20e9dc525f177d098dae8649c10c18de0283854264cb0e779a05"
+    },
+    {
+      "file": "backgrounds/E02-kitchen.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "3221cc4348ee146b4b52ee13b579cc451590efc3141f325dcf35fd90e6ce64f7"
+    },
+    {
+      "file": "backgrounds/E23-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "ba2519c2edece0687c614156f782b6719a97920ff754892c729e35df7a352269"
+    },
+    {
+      "file": "backgrounds/E08-gate.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "84b27635f30716ce3d4645cfdf31f87d2a775c9ad76263d8584542384b830d09"
+    },
+    {
+      "file": "backgrounds/E15-village-lane.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "27c276838cfb85a50687b21bf617a77caaa99285b33d8ebdd355fe45cf45f202"
+    },
+    {
+      "file": "backgrounds/E22-frame-shop.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "efb29ae830a100a5acfc7f8357d6f3eb1408eaba1eb7935338214d0e7500d60c"
+    },
+    {
+      "file": "backgrounds/E11-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "dbaa3d1597c075f7f831739a9188f25e96c21a84addc664c40c07f19c84d0e9e"
+    },
+    {
+      "file": "backgrounds/E16-sewing-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "8fdf9ce12a23a6bb450bf2f409443d3babdb52ea3e86d678b1e18bcb51803210"
+    },
+    {
+      "file": "backgrounds/E24-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "c70ce6994fb536d96c7fdaab25c553ceba33722bd2d7c0634d5114364749b5fe"
+    },
+    {
+      "file": "backgrounds/E19-photo-room.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "db61042e1e3c427c6f179a6b8191b2cb66c4f18d362562871811879f922e2754"
+    },
+    {
+      "file": "backgrounds/E21-bazaar.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "d0b99112482305e44240c8194f1edfd74f4d663581c6eaa2bb77ac9fc7fe1e6b"
+    },
+    {
+      "file": "backgrounds/E07-grocery.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "94307f0893cd24e01e2929a67cdaabc5c112373c37c919ecd3bde1ddc4719491"
+    },
+    {
+      "file": "backgrounds/E17-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "8480e6b22bd15b3e3eb8861ea55e2352b9ed18e0bd7e8b64cdf88a356e18621d"
+    },
+    {
+      "file": "backgrounds/E03-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "a64c86a687bdd93423a536b7eea0758693f445c7631c66cf19ffc69fb5dffcb4"
+    },
+    {
+      "file": "backgrounds/E01-kitchen.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "9f11ba18f9de54f41476572ab8e1c629ddb09c339d521cb357df63fdcf89200a"
+    },
+    {
+      "file": "backgrounds/E10-living.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "bf8971642302727d9e417916e3cf58313e484a19dcc298307edecc5874a305ab"
+    },
+    {
+      "file": "backgrounds/E25-homestead.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "7e5b8e5784e3a66487887f27e2501a0c41f17d8e476e1805382bda455d07ee51"
+    },
+    {
+      "file": "backgrounds/E27-veranda.svg",
+      "xml": true,
+      "unique_ids": true,
+      "refs_resolved": true,
+      "flat_vector_only": true,
+      "rendered": true,
+      "sha256": "4578e5c86dd1d81ea2663c857b26d2a66d9453bf8339a6ddc39118cb7f5021ac"
+    }
+  ]
+}

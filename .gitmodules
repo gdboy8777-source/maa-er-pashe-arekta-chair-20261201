@@ -1,0 +1,3 @@
+[submodule "reference-assets"]
+	path = vendor/reference-assets
+	url = https://github.com/gdboy8777-source/assets-library-and-reference-style.git

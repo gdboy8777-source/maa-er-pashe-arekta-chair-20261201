@@ -1,0 +1,17 @@
+{
+  "stage_count": 27,
+  "master_families": 15,
+  "all_84_panels_mapped": true,
+  "model_reference_commit": "55c97f82fd83e3b0c06d363da41139a610aa74c9",
+  "video_rendered": false,
+  "user_approval": "pending",
+  "svg_files": 54,
+  "artwork": "code-authored flat vector",
+  "limitations": [
+    "Character placements are scale/style fixtures, not final shot blocking or approved acting.",
+    "Mitu bridal costume not designed; E08 uses baseline outfit for environment review.",
+    "Old cup location inconsistency between opening kitchen and later village shelf remains a source-script issue; no transfer invented.",
+    "No seated/contact/cloth animation certified.",
+    "Reverse/OTS/detail camera plates will be derived only after stage approval."
+  ]
+}
