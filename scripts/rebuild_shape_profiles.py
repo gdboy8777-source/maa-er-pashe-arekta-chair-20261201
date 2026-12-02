@@ -64,6 +64,7 @@ def separate(n,v):
   elements.append(e)
  parts=''.join(ET.tostring(e,encoding='unicode') for e in elements)
  return svg_img(f'<g transform="{g.get("transform")}">{parts}</g>')
+LEG={'mitu':'#e5ddd5','amena':art.cast['amena']['skin'],'anwar':'#56636e','karim':'#747c79'}
 def make_assets():
  return {(n,v):{'torso':separate(n,v),'head':svg_img(shape_head(n,v)), 'open':svg_img(shape_head(n,v,'open'))} for n in art.cast for v in ('profile','back')}
 def line(d,pts,col,w):
@@ -89,7 +90,7 @@ def sprite(A,n,v,phase=0,move=0,gest=0,mouth=False,sit=0,distance=None):
   if sit:fx=fx*(1-sit)+(133+j*10)*sit
   knee=((hx+fx)/2,(245+down+fy)/2)
   if sit:knee=(knee[0]*(1-sit)+(fx-3)*sit,knee[1]*(1-sit)+(250+down)*sit)
-  line(d,[(hx,245+down),knee,(fx,fy-5)],'#e5ddd5',7)
+  line(d,[(hx,245+down),knee,(fx,fy-5)],LEG[n],7)
   d.ellipse(((fx-8)*D,(fy-7)*D,(fx+10)*D,fy*D),fill='#645349',outline=INK,width=3)
  # Rear arms go BEHIND clothing; back-view shoulders sit at outside edges, not on the back.
  if v=='back':
@@ -126,7 +127,7 @@ def ease(x):
  x=max(0,min(1,x));return x*x*(3-2*x)
 def lerp(a,b,q):return a+(b-a)*q
 def trans(t,a,b):return ease((t-a)/(b-a))
-def render_test(i,A):
+def render_test(i,A,n='mitu'):
  t=i/24;scene=min(4,int(t//6));u=t-scene*6
  W,H=1920,1080;im=Image.new('RGB',(W,H),'#f0ece6');d=ImageDraw.Draw(im)
  def R(v):return tuple(round(x*2) for x in v)
@@ -134,7 +135,7 @@ def render_test(i,A):
  small=ImageFont.truetype(font+'DejaVuSans.ttf',25);title=ImageFont.truetype(font+'DejaVuSerif.ttf',48)
  d.rectangle(R((0,400,960,540)),fill='#e1d9cf');d.line(R((0,400,960,400)),fill='#cbbfae',width=2)
  d.rounded_rectangle(R((35,25,925,91)),radius=20,fill='#fcfaf7',outline='#d8cec0',width=2)
- d.text((105,66),'MITU  /  REBUILT SHAPE RIG  /  NO BOIL',font=small,fill='#748078')
+ d.text((105,66),f'{art.cast[n]["name"]}  /  REBUILT SHAPE RIG  /  NO BOIL',font=small,fill='#748078')
  names=['SIDE WALK','SIDE TALK / ONE VISIBLE NEAR ARM','BACK WALK / ARMS AT SIDES','SIT AND STAND','REACH AND PICK UP']
  d.text((105,108),f'{scene+1:02d} / {names[scene]}',font=title,fill=INK)
  d.line(R((65,449,895,449)),fill='#afa699',width=2)
@@ -159,7 +160,7 @@ def render_test(i,A):
   held=trans(u,1.8,2.1)*(1-trans(u,4.4,4.8));bx=lerp(471,hx+6,held);by=lerp(343,hy-4,held)
   d.rounded_rectangle(R((bx-10,by-13,bx+10,by+5)),radius=5,fill='#e6ad67',outline=INK,width=3)
   d.ellipse(R((bx+7,by-10,bx+15,by-1)),outline=INK,width=3)
- sp=sprite(A,'mitu',view,phase,move,gest,mouth,sit,distance)
+ sp=sprite(A,n,view,phase,move,gest,mouth,sit,distance)
  sp=sp.resize((int(sp.width*SCALE),int(sp.height*SCALE)),Image.Resampling.LANCZOS)
  im.paste(sp,(round((x-105*SCALE)*2),round((ground-282*SCALE)*2)),sp)
  d=ImageDraw.Draw(im);d.text((105,1000),'Working rig test  ·  fixed line  ·  silent',font=small,fill='#6b786f')
@@ -168,12 +169,12 @@ def render_test(i,A):
  return im
 
 def render():
- A=sheet();path=O/'shape_rig_motion_test_30s.mp4';exe=imageio_ffmpeg.get_ffmpeg_exe()
+ A=make_assets();path=O/'shape_rig_cast_test_120s.mp4';exe=imageio_ffmpeg.get_ffmpeg_exe()
  enc=subprocess.Popen([exe,'-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','24','-i','-','-an','-c:v','libx264','-preset','ultrafast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(path)],stdin=subprocess.PIPE)
  try:
-  for i in range(720):
-   enc.stdin.write(render_test(i,A).tobytes())
-   if i%144==0:print(i,'/720',flush=True)
+  for i in range(2880):
+   enc.stdin.write(render_test(i%720,A,('mitu','amena','anwar','karim')[i//720]).tobytes())
+   if i%144==0:print(i,'/2880',flush=True)
   enc.stdin.close()
   if enc.wait()!=0:raise RuntimeError('render failed')
  except BaseException:enc.kill();raise

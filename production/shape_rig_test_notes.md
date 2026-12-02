@@ -1,8 +1,14 @@
-# Shape-rig motion test — corrective rebuild (status, not approval)
+# Shape-rig cast test — corrective rebuild (status, not approval)
 
-File: `approvals/animation_tests/shape_rig_motion_test_30s.mp4`
-Source: `scripts/rebuild_shape_profiles.py` · 1920×1080 · 24 fps · 720 frames · 30 s · silent
-Rendered/verified 2026-12-02: full decode, all 720 frames, contact sheets inspected per scene.
+File: `approvals/animation_tests/shape_rig_cast_test_120s.mp4`
+Source: `scripts/rebuild_shape_profiles.py` · 1920×1080 · 24 fps · 2,880 frames · 120 s · silent
+Rendered/verified 2026-12-02: full decode, all 2,880 frames, per-character contact sheets inspected.
+
+Cast gauntlet: 4 × 30 s — Mitu 0–30, Amena 30–60, Anwar 60–90, Karim 90–120.
+Each runs the same five scenes: side walk / side talk / back walk / sit & stand / cup pick-up.
+Per-character parameters now include leg colour (Amena barefoot with anklets, Anwar grey
+trousers, Karim grey trousers). All four keep their distinct geometric head shapes in
+side and back view; back arms stay behind/outside the torso; side view shows one arm.
 
 ## Defects in the rejected reel this rig removes
 - **Back view arms on the back** → back arms are separate limbs placed behind and
