@@ -1,0 +1,72 @@
+{
+  "status": "Original code/SVG artwork using own cast; no competitor characters, logos or copied layouts",
+  "thumbnails": [
+    {
+      "id": 1,
+      "file": "01_Missed_Wedding.jpg",
+      "editable": "01_Missed_Wedding.svg",
+      "headline": "আম্মার বিয়েতে যাইনি আমি!",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 225091,
+      "sha256": "7913b563c8db06e277a2184475331a124140da79a77807c005f04d45009bdfc3",
+      "editorialNote": "Primary recommendation: truthful first-person conflict, clear topic and two distinct emotional faces."
+    },
+    {
+      "id": 2,
+      "file": "02_Fathers_Place.jpg",
+      "editable": "02_Fathers_Place.svg",
+      "headline": "বাবার জায়গায় অন্য কেউ?",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 218322,
+      "sha256": "7932ba4755b382a2cab4ac22feacfeaf8f656363edd573d015022e0714128453",
+      "editorialNote": "Curiosity hook; portrait plus ordinary empty chair, not a false replacement claim."
+    },
+    {
+      "id": 3,
+      "file": "03_Remarriage_Shock.jpg",
+      "editable": "03_Remarriage_Shock.svg",
+      "headline": "মা আবার বিয়ে করবে?!",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 203414,
+      "sha256": "5434255e88c3635fbf90d6c358c19ccad236ddcbbb724395d4faf7d283765a74",
+      "editorialNote": "Most confrontational variant; the daughter questions the mother, with no fabricated violence or tears."
+    },
+    {
+      "id": 4,
+      "file": "04_Two_Cups.jpg",
+      "editable": "04_Two_Cups.svg",
+      "headline": "আব্বার কাপটা এখনও আছে!",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 248189,
+      "sha256": "7b5879c573c1df45238381e9b9f6f477a8e00987e8effbe8296010af6d9b3bff",
+      "editorialNote": "Emotional/prop-led alternative, featuring the genuine cracked-memory/new-blue-cup contrast."
+    },
+    {
+      "id": 5,
+      "file": "05_Another_Chair.jpg",
+      "editable": "05_Another_Chair.svg",
+      "headline": "মায়ের পাশে আরেকটা চেয়ার",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 222740,
+      "sha256": "e188ed06c6ecb86d589f0d652239d54594545c623ce95032d16250c67d143e76",
+      "editorialNote": "Story-title/brand variant: Anwar in the portrait, mother living, another ordinary chair."
+    }
+  ],
+  "recommendedFirstTest": 1,
+  "alternativeDramaTest": 3
+}
