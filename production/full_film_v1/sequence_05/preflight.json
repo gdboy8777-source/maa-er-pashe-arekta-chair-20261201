@@ -1,0 +1,13 @@
+{
+  "sequence": "05",
+  "samples": 227,
+  "dialogueChecks": 81,
+  "frames": 3723,
+  "shotCount": 19,
+  "coverage": "shot joins, 1.5-second samples, every dialogue and word-page transition",
+  "speakerMouthGatingPassed": true,
+  "bubbleFaceAndPointerChecksPassed": true,
+  "fullEncodedMovieVerified": false,
+  "listeningVerified": false,
+  "elapsedSeconds": 50.25
+}

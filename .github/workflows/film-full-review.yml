@@ -1,0 +1,44 @@
+name: Assemble full-length film review
+on:
+  workflow_run:
+    workflows: ['Render implemented film production sequences']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      render_run_id:
+        description: Successful rendering run supplying sequences 05, 06, 07 (or all seven)
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install technical verification dependencies
+        run: python -m pip install 'numpy>=2,<3' 'imageio-ffmpeg>=0.6,<1'
+      - name: Verify all seven artifacts and assemble one continuous narration
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RENDER_RUN: ${{ inputs.render_run_id || github.event.workflow_run.id }}
+        run: python scripts/assemble_film_review.py --download-run "$RENDER_RUN"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-film-production-review-${{ github.run_id }}
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            production/full_film_v1/full_review/Maa_er_Pashe_Arekta_Chair_Full_Review_1080p.mp4
+            production/full_film_v1/full_review/verification.json
+            production/full_film_v1/full_review/REVIEW_NOTES.md

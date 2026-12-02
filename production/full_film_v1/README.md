@@ -84,3 +84,11 @@ User-supplied temporary authentication succeeded. The source commits through `e0
 ## Remote run result and sequence 04 correction
 
 Run 46948380971 finished: sequences 01, 02 and 03 passed render plus technical QC; sequence 04 finished rendering but failed the unchanged motion gate (2409/3303 changing frames, 72.93% vs required 80%). The passed remote artifacts have been downloaded and their video SHA256 hashes checked against the runner receipts. The sequence 04 artifact was inspected and its weak-motion shots measured individually; see `sequence_04/Motion_Fix_Review.md`. The motion correction passed targeted encoded tests, but a new full sequence-04 render/QC is still needed. Do not label the original red workflow as successful.
+
+## Remaining sequences implemented and remote rendering launched
+
+Sequences 05–07 now contain 50 directed shots covering the missed wedding through the final second chair. Local preflight visited 581 samples and 215 dialogue layouts, including shot joins, silent acting and all dialogue/page transitions. These are preflight checks, not full movie/listening certification. Sources and workflow were pushed and independently verified at `45537e4086ffd7ffd1c7a60c7a76f263ccad1347`. Actual remote render run: https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201/actions/runs/46961657250 .
+
+Successful fixed sequence 04 has been downloaded, its SHA256 matched to the runner receipt: motion fraction 0.9975779594 and original-audio correlation 0.9999350415.
+
+The `Assemble full-length film review` workflow is designed to run automatically when the rendering workflow succeeds. It verifies all seven real artifacts, discards segment audio, stream-copies the complete animation and muxes the unchanged original narration once. Its output is explicitly a full-length **production review**, not an artistically certified final. The final Remotion gate remains fail-closed pending genuine timing/listening/artistic review; no review flag is fabricated.

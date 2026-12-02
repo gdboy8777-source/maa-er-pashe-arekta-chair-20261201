@@ -17,3 +17,8 @@ production/full_film_v1/sequence_*/*Contact_Sheet.jpg
 
 # Downloaded remote job artifact caches, not source assets.
 production/full_film_v1/remote_run_*/
+
+# Full-length assembly intermediates; source, workflow and final receipts are versioned separately.
+production/full_film_v1/full_review/downloads/
+production/full_film_v1/full_review/*.zip
+production/full_film_v1/full_review/*.ffconcat
